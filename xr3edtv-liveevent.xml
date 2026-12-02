@@ -204,6 +204,16 @@
     <display-name>🔴 [S1] EPL</display-name>
     <icon src="https://s.312977.com/data/ca5ce6ff7ba3f104182b5f189ae878f3.png" />
   </channel>
+  <channel id="kltra_liveevents_44200370_s1">
+    <display-name lang="id">🔴 [S1] Men Setka Cup</display-name>
+    <display-name>🔴 [S1] Men Setka Cup</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_44222373_s1">
+    <display-name lang="id">🔴 [S1] Men Setka Cup</display-name>
+    <display-name>🔴 [S1] Men Setka Cup</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_af0a63f6-53b0-4811-ba6a-6143778_s1">
     <display-name lang="id">🔴 [S1] Paraguayan First Division</display-name>
     <display-name>🔴 [S1] Paraguayan First Division</display-name>
@@ -219,30 +229,15 @@
     <display-name>🔴 [S1] Men Setka Cup</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44223466_s1">
-    <display-name lang="id">🔴 [S1] Liga Pro</display-name>
-    <display-name>🔴 [S1] Liga Pro</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
-  <channel id="kltra_liveevents_44223612_s1">
-    <display-name lang="id">🔴 [S1] Liga Pro</display-name>
-    <display-name>🔴 [S1] Liga Pro</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
-  <channel id="kltra_liveevents_44223467_s1">
-    <display-name lang="id">🔴 [S1] Liga Pro</display-name>
-    <display-name>🔴 [S1] Liga Pro</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="od_tsdb-2631691_s1">
     <display-name lang="id">🔴 [S1] Copa Chile</display-name>
     <display-name>🔴 [S1] Copa Chile</display-name>
     <icon src="/img/cards/m/87e8c5ffd0eb5562.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="kltra_liveevents_44200322_s1">
-    <display-name lang="id">🔴 [S1] Men Setka Cup</display-name>
-    <display-name>🔴 [S1] Men Setka Cup</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  <channel id="od_mm-mot-dl-4fa5834662_s1">
+    <display-name lang="id">🔴 [S1] Motorsport</display-name>
+    <display-name>🔴 [S1] Motorsport</display-name>
+    <icon src="/img/chlogos/mot2-bdd681cdc92c.jpg" />
   </channel>
   <channel id="kltra_379e9bd0-805c-4c92-a927-6144203_s1">
     <display-name lang="id">🔴 [S1] Central and North American Women's Football Champ</display-name>
@@ -352,6 +347,11 @@
     <display-name lang="id">⏳ 06:30 [S1] NCAA Women's Basketball</display-name>
     <display-name>⏳ 06:30 [S1] NCAA Women's Basketball</display-name>
     <icon src="/img/cards/m/9268b941af235d13.jpg?v=3nf.t4l" />
+  </channel>
+  <channel id="od_mm-mot-dl-cfed8512d7_s1">
+    <display-name lang="id">⏳ 06:30 [S1] Motorsport</display-name>
+    <display-name>⏳ 06:30 [S1] Motorsport</display-name>
+    <icon src="/img/chlogos/mot2-2de917c4ccb8.jpg" />
   </channel>
   <channel id="od_espn-401910076_s1">
     <display-name lang="id">⏳ 07:00 [S1] NBA</display-name>
@@ -518,16 +518,6 @@
     <display-name>⏳ 08:00 [S2] NBA</display-name>
     <icon src="/img/cards/nba/401910081.jpg?v=ghst2nf" />
   </channel>
-  <channel id="od_espn-401910082_s1">
-    <display-name lang="id">⏳ 08:00 [S1] NBA</display-name>
-    <display-name>⏳ 08:00 [S1] NBA</display-name>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
-  </channel>
-  <channel id="od_espn-401910082_s2">
-    <display-name lang="id">⏳ 08:00 [S2] NBA</display-name>
-    <display-name>⏳ 08:00 [S2] NBA</display-name>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
-  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -573,7 +563,7 @@
     <display-name>[S1] Sky Sports Golf</display-name>
     <icon src="/img/cards/247/247-dl-70.jpg?v=6" />
   </channel>
-  <programme start="20261203030713 +0700" stop="20261205083000 +0700" channel="od_mm-own-59bb794308_s1">
+  <programme start="20261203031149 +0700" stop="20261205083000 +0700" channel="od_mm-own-59bb794308_s1">
     <title lang="id">⏳ Kickoff 08:30 WIB: Universitario vs Sport Huancayo</title>
     <title>⏳ Kickoff 08:30 WIB: Universitario vs Sport Huancayo</title>
     <desc lang="id">🏆 Kompetisi: Liga 1 Peru
@@ -595,7 +585,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/08fc5fbea6dade4e.jpg?v=3nf.t4s" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261205213000 +0700" channel="od_mm-own-d18114f75f_s1">
+  <programme start="20261203031149 +0700" stop="20261205213000 +0700" channel="od_mm-own-d18114f75f_s1">
     <title lang="id">⏳ Kickoff 21:30 WIB: 1. FC Union Berlin vs Hamburg SV</title>
     <title>⏳ Kickoff 21:30 WIB: 1. FC Union Berlin vs Hamburg SV</title>
     <desc lang="id">🏆 Kompetisi: Bundesliga
@@ -617,7 +607,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/ger.1/401884712.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261205213000 +0700" channel="od_mm-own-d18114f75f_s2">
+  <programme start="20261203031149 +0700" stop="20261205213000 +0700" channel="od_mm-own-d18114f75f_s2">
     <title lang="id">⏳ Kickoff 21:30 WIB: 1. FC Union Berlin vs Hamburg SV</title>
     <title>⏳ Kickoff 21:30 WIB: 1. FC Union Berlin vs Hamburg SV</title>
     <desc lang="id">🏆 Kompetisi: Bundesliga
@@ -701,7 +691,7 @@
 ⚔️ Pertandingan: Brentford vs Arsenal
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:15 WIB
-📡 Jalur: [S2] - Beesport - Sky Sports Football</desc>
+📡 Jalur: [S2] - Server 2 (SD | Stan Sport EN-AU)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/QOUce0WQBYqnkSmN6_TxGA_96x96.png" />
   </programme>
@@ -723,7 +713,7 @@
 ⚔️ Pertandingan: AFC Bournemouth vs Brighton &amp; Hove Albion
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:15 WIB
-📡 Jalur: [S2] - Beesport - Sky Sports Tennis</desc>
+📡 Jalur: [S2] - Server 2 (SD | Stan Sport EN-AU)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/IcOt-hrK04B-RlRwI3R0yA_96x96.png" />
   </programme>
@@ -975,7 +965,7 @@
 ⚔️ Pertandingan: Manchester City vs Leeds United
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:30 WIB
-📡 Jalur: [S2] - Beesport - Sky Sports Premier League</desc>
+📡 Jalur: [S2] - Server 2 (SD | Premier League EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/z44l-a0W1v5FmgPnemV6Xw_96x96.png" />
   </programme>
@@ -1052,9 +1042,31 @@
 ⚔️ Pertandingan: HSK Zrinjski Mostar vs FK Borac Banja Luka
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/ca5ce6ff7ba3f104182b5f189ae878f3.png" />
+  </programme>
+  <programme start="20261203050500 +0700" stop="20261203083500 +0700" channel="kltra_liveevents_44200370_s1">
+    <title lang="id">Yevhenii Sokoltsov vs Mykhailo Skliar</title>
+    <title>Yevhenii Sokoltsov vs Mykhailo Skliar</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Yevhenii Sokoltsov vs Mykhailo Skliar
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 05:05 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261203050500 +0700" stop="20261203083500 +0700" channel="kltra_liveevents_44222373_s1">
+    <title lang="id">Tomas Hanke vs Premysl Rucky</title>
+    <title>Tomas Hanke vs Premysl Rucky</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Tomas Hanke vs Premysl Rucky
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 05:05 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="kltra_af0a63f6-53b0-4811-ba6a-6143778_s1">
     <title lang="id">CD Recoleta vs Sportivo Luqueno</title>
@@ -1089,39 +1101,6 @@
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="kltra_liveevents_44223466_s1">
-    <title lang="id">Rostislav Hasmanda vs miroslav barta</title>
-    <title>Rostislav Hasmanda vs miroslav barta</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Rostislav Hasmanda vs miroslav barta
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="kltra_liveevents_44223612_s1">
-    <title lang="id">Daniel Tuma vs Tomas Janata</title>
-    <title>Daniel Tuma vs Tomas Janata</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Daniel Tuma vs Tomas Janata
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="kltra_liveevents_44223467_s1">
-    <title lang="id">Vlastimil Kolar vs Mark Robin Wagner</title>
-    <title>Vlastimil Kolar vs Mark Robin Wagner</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Vlastimil Kolar vs Mark Robin Wagner
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="od_tsdb-2631691_s1">
     <title lang="id">O'Higgins vs Colo-Colo</title>
     <title>O'Higgins vs Colo-Colo</title>
@@ -1133,16 +1112,16 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/87e8c5ffd0eb5562.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203044500 +0700" stop="20261203081500 +0700" channel="kltra_liveevents_44200322_s1">
-    <title lang="id">Volodymyr Korobko vs Mykola Slozka</title>
-    <title>Volodymyr Korobko vs Mykola Slozka</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Volodymyr Korobko vs Mykola Slozka
+  <programme start="20261203050000 +0700" stop="20261203083000 +0700" channel="od_mm-mot-dl-4fa5834662_s1">
+    <title lang="id">Eibach Gateway Dirt Nationals Kickoff Show</title>
+    <title>Eibach Gateway Dirt Nationals Kickoff Show</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Eibach Gateway Dirt Nationals Kickoff Show
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 04:45 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
+⏰ Kickoff: 05:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+    <icon src="/img/chlogos/mot2-bdd681cdc92c.jpg" />
   </programme>
   <programme start="20261203043000 +0700" stop="20261203080000 +0700" channel="kltra_379e9bd0-805c-4c92-a927-6144203_s1">
     <title lang="id">Panama (W) vs Haiti (W)</title>
@@ -1331,7 +1310,7 @@
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/2deeb293e12f163e78cea32b86482a65.png" />
   </programme>
-  <programme start="20261202200000 +0700" stop="20261203083713 +0700" channel="od_tsdb-2633080_s1">
+  <programme start="20261202200000 +0700" stop="20261203084149 +0700" channel="od_tsdb-2633080_s1">
     <title lang="id">World Snooker Leasing Options UK Championship, Round 2, day 1</title>
     <title>World Snooker Leasing Options UK Championship, Round 2, day 1</title>
     <desc lang="id">🏆 Kompetisi: World Snooker
@@ -1341,7 +1320,7 @@
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203062000 +0700" channel="od_mm-own-6b5223b05c_s1">
+  <programme start="20261203031149 +0700" stop="20261203062000 +0700" channel="od_mm-own-6b5223b05c_s1">
     <title lang="id">⏳ Kickoff 06:20 WIB: Once Caldas vs Independiente Medellín</title>
     <title>⏳ Kickoff 06:20 WIB: Once Caldas vs Independiente Medellín</title>
     <desc lang="id">🏆 Kompetisi: Liga BetPlay Colombia
@@ -1363,7 +1342,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/1684f4203b347b91.jpg?v=3nf.t4s" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203063000 +0700" channel="od_espn-401921877_s1">
+  <programme start="20261203031149 +0700" stop="20261203063000 +0700" channel="od_espn-401921877_s1">
     <title lang="id">⏳ Kickoff 06:30 WIB: Michigan State Spartans vs Minnesota Golden Gophers</title>
     <title>⏳ Kickoff 06:30 WIB: Michigan State Spartans vs Minnesota Golden Gophers</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1385,7 +1364,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401921877.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203063000 +0700" channel="od_espn-401921877_s2">
+  <programme start="20261203031149 +0700" stop="20261203063000 +0700" channel="od_espn-401921877_s2">
     <title lang="id">⏳ Kickoff 06:30 WIB: Michigan State Spartans vs Minnesota Golden Gophers</title>
     <title>⏳ Kickoff 06:30 WIB: Michigan State Spartans vs Minnesota Golden Gophers</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1407,7 +1386,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401921877.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203063000 +0700" channel="od_espn-401911742_s1">
+  <programme start="20261203031149 +0700" stop="20261203063000 +0700" channel="od_espn-401911742_s1">
     <title lang="id">⏳ Kickoff 06:30 WIB: UConn Huskies vs UNLV Lady Rebels</title>
     <title>⏳ Kickoff 06:30 WIB: UConn Huskies vs UNLV Lady Rebels</title>
     <desc lang="id">🏆 Kompetisi: NCAA Women's Basketball
@@ -1429,7 +1408,29 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/9268b941af235d13.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_espn-401910076_s1">
+  <programme start="20261203031149 +0700" stop="20261203063000 +0700" channel="od_mm-mot-dl-cfed8512d7_s1">
+    <title lang="id">⏳ Kickoff 06:30 WIB: Snowball Derby Five Flags</title>
+    <title>⏳ Kickoff 06:30 WIB: Snowball Derby Five Flags</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Snowball Derby Five Flags
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/chlogos/mot2-2de917c4ccb8.jpg" />
+  </programme>
+  <programme start="20261203063000 +0700" stop="20261203100000 +0700" channel="od_mm-mot-dl-cfed8512d7_s1">
+    <title lang="id">Snowball Derby Five Flags</title>
+    <title>Snowball Derby Five Flags</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Snowball Derby Five Flags
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/chlogos/mot2-2de917c4ccb8.jpg" />
+  </programme>
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_espn-401910076_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: Detroit Pistons vs Memphis Grizzlies</title>
     <title>⏳ Kickoff 07:00 WIB: Detroit Pistons vs Memphis Grizzlies</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1451,7 +1452,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910076.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_espn-401910076_s2">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_espn-401910076_s2">
     <title lang="id">⏳ Kickoff 07:00 WIB: Detroit Pistons vs Memphis Grizzlies</title>
     <title>⏳ Kickoff 07:00 WIB: Detroit Pistons vs Memphis Grizzlies</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1473,7 +1474,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910076.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_espn-401910077_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_espn-401910077_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: Philadelphia 76ers vs Denver Nuggets</title>
     <title>⏳ Kickoff 07:00 WIB: Philadelphia 76ers vs Denver Nuggets</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1495,7 +1496,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910077.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_espn-401910077_s2">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_espn-401910077_s2">
     <title lang="id">⏳ Kickoff 07:00 WIB: Philadelphia 76ers vs Denver Nuggets</title>
     <title>⏳ Kickoff 07:00 WIB: Philadelphia 76ers vs Denver Nuggets</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1517,7 +1518,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910077.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2595928_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2595928_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: Loyola-Maryland vs Dayton</title>
     <title>⏳ Kickoff 07:00 WIB: Loyola-Maryland vs Dayton</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -1539,7 +1540,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/56c158f9aad87305.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621442_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621442_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: Northeastern vs Holy Cross</title>
     <title>⏳ Kickoff 07:00 WIB: Northeastern vs Holy Cross</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -1561,7 +1562,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/2967a882623c6a85.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621450_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621450_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: USC Upstate vs Georgia Southern</title>
     <title>⏳ Kickoff 07:00 WIB: USC Upstate vs Georgia Southern</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -1583,7 +1584,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/644413b27097e39a.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621450_s2">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2621450_s2">
     <title lang="id">⏳ Kickoff 07:00 WIB: USC Upstate vs Georgia Southern</title>
     <title>⏳ Kickoff 07:00 WIB: USC Upstate vs Georgia Southern</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -1605,7 +1606,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/644413b27097e39a.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2499635_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2499635_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: PGA Tour of Australasia Capital.com Australian Open</title>
     <title>⏳ Kickoff 07:00 WIB: PGA Tour of Australasia Capital.com Australian Open</title>
     <desc lang="id">🏆 Kompetisi: PGA Tour of Australasia
@@ -1627,7 +1628,7 @@
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/6doyk11782386769.jpg/preview" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_tsdb-2590080_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_tsdb-2590080_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: PGA Tour Hero World Challenge</title>
     <title>⏳ Kickoff 07:00 WIB: PGA Tour Hero World Challenge</title>
     <desc lang="id">🏆 Kompetisi: PGA Tour
@@ -1649,7 +1650,7 @@
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/4cpcwb1787682573.jpg/preview" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_mm-own-62c46b4897_s1">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_mm-own-62c46b4897_s1">
     <title lang="id">⏳ Kickoff 07:00 WIB: New England Revolution vs Philadelphia Union</title>
     <title>⏳ Kickoff 07:00 WIB: New England Revolution vs Philadelphia Union</title>
     <desc lang="id">🏆 Kompetisi: MLS
@@ -1671,7 +1672,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/usa.1/401933719.jpg?v=flag2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203070000 +0700" channel="od_mm-own-62c46b4897_s2">
+  <programme start="20261203031149 +0700" stop="20261203070000 +0700" channel="od_mm-own-62c46b4897_s2">
     <title lang="id">⏳ Kickoff 07:00 WIB: New England Revolution vs Philadelphia Union</title>
     <title>⏳ Kickoff 07:00 WIB: New England Revolution vs Philadelphia Union</title>
     <desc lang="id">🏆 Kompetisi: MLS
@@ -1693,7 +1694,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/usa.1/401933719.jpg?v=flag2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203071500 +0700" channel="od_espn-401920430_s1">
+  <programme start="20261203031149 +0700" stop="20261203071500 +0700" channel="od_espn-401920430_s1">
     <title lang="id">⏳ Kickoff 07:15 WIB: Virginia Cavaliers vs Kentucky Wildcats</title>
     <title>⏳ Kickoff 07:15 WIB: Virginia Cavaliers vs Kentucky Wildcats</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1715,7 +1716,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401920430.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203071500 +0700" channel="od_espn-401920430_s2">
+  <programme start="20261203031149 +0700" stop="20261203071500 +0700" channel="od_espn-401920430_s2">
     <title lang="id">⏳ Kickoff 07:15 WIB: Virginia Cavaliers vs Kentucky Wildcats</title>
     <title>⏳ Kickoff 07:15 WIB: Virginia Cavaliers vs Kentucky Wildcats</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1737,7 +1738,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401920430.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203071500 +0700" channel="od_espn-401921647_s1">
+  <programme start="20261203031149 +0700" stop="20261203071500 +0700" channel="od_espn-401921647_s1">
     <title lang="id">⏳ Kickoff 07:15 WIB: Notre Dame Fighting Irish vs Vanderbilt Commodores</title>
     <title>⏳ Kickoff 07:15 WIB: Notre Dame Fighting Irish vs Vanderbilt Commodores</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1759,7 +1760,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401921647.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203071500 +0700" channel="od_espn-401921647_s2">
+  <programme start="20261203031149 +0700" stop="20261203071500 +0700" channel="od_espn-401921647_s2">
     <title lang="id">⏳ Kickoff 07:15 WIB: Notre Dame Fighting Irish vs Vanderbilt Commodores</title>
     <title>⏳ Kickoff 07:15 WIB: Notre Dame Fighting Irish vs Vanderbilt Commodores</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -1781,7 +1782,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401921647.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203071500 +0700" channel="od_espn-401906097_s1">
+  <programme start="20261203031149 +0700" stop="20261203071500 +0700" channel="od_espn-401906097_s1">
     <title lang="id">⏳ Kickoff 07:15 WIB: North Carolina Tar Heels vs LSU Tigers</title>
     <title>⏳ Kickoff 07:15 WIB: North Carolina Tar Heels vs LSU Tigers</title>
     <desc lang="id">🏆 Kompetisi: NCAA Women's Basketball
@@ -1803,7 +1804,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/b5f60d239732adc8.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401841340_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401841340_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Cruzeiro vs Internacional</title>
     <title>⏳ Kickoff 07:30 WIB: Cruzeiro vs Internacional</title>
     <desc lang="id">🏆 Kompetisi: Brazilian Serie A
@@ -1825,7 +1826,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/bra.1/401841340.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401841343_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401841343_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Palmeiras vs Coritiba</title>
     <title>⏳ Kickoff 07:30 WIB: Palmeiras vs Coritiba</title>
     <desc lang="id">🏆 Kompetisi: Brazilian Serie A
@@ -1847,7 +1848,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/bra.1/401841343.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401841343_s2">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401841343_s2">
     <title lang="id">⏳ Kickoff 07:30 WIB: Palmeiras vs Coritiba</title>
     <title>⏳ Kickoff 07:30 WIB: Palmeiras vs Coritiba</title>
     <desc lang="id">🏆 Kompetisi: Brazilian Serie A
@@ -1869,7 +1870,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/bra.1/401841343.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401841346_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401841346_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Santos vs Botafogo</title>
     <title>⏳ Kickoff 07:30 WIB: Santos vs Botafogo</title>
     <desc lang="id">🏆 Kompetisi: Brazilian Serie A
@@ -1891,7 +1892,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/bra.1/401841346.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401910078_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401910078_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Boston Celtics vs Charlotte Hornets</title>
     <title>⏳ Kickoff 07:30 WIB: Boston Celtics vs Charlotte Hornets</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1913,7 +1914,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910078.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401910078_s2">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401910078_s2">
     <title lang="id">⏳ Kickoff 07:30 WIB: Boston Celtics vs Charlotte Hornets</title>
     <title>⏳ Kickoff 07:30 WIB: Boston Celtics vs Charlotte Hornets</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -1935,7 +1936,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910078.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401892840_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401892840_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Montreal Canadiens vs Tampa Bay Lightning</title>
     <title>⏳ Kickoff 07:30 WIB: Montreal Canadiens vs Tampa Bay Lightning</title>
     <desc lang="id">🏆 Kompetisi: National Hockey League
@@ -1957,7 +1958,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nhl/401892840.jpg?v=spl2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_espn-401892840_s2">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_espn-401892840_s2">
     <title lang="id">⏳ Kickoff 07:30 WIB: Montreal Canadiens vs Tampa Bay Lightning</title>
     <title>⏳ Kickoff 07:30 WIB: Montreal Canadiens vs Tampa Bay Lightning</title>
     <desc lang="id">🏆 Kompetisi: National Hockey League
@@ -1979,7 +1980,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nhl/401892840.jpg?v=spl2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_mm-own-b5bda3b476_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_mm-own-b5bda3b476_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Inter Miami CF vs Columbus Crew</title>
     <title>⏳ Kickoff 07:30 WIB: Inter Miami CF vs Columbus Crew</title>
     <desc lang="id">🏆 Kompetisi: MLS
@@ -2001,7 +2002,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/usa.1/401933720.jpg?v=flag2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203073000 +0700" channel="od_mm-own-b6f36f7012_s1">
+  <programme start="20261203031149 +0700" stop="20261203073000 +0700" channel="od_mm-own-b6f36f7012_s1">
     <title lang="id">⏳ Kickoff 07:30 WIB: Remo vs Corinthians</title>
     <title>⏳ Kickoff 07:30 WIB: Remo vs Corinthians</title>
     <desc lang="id">🏆 Kompetisi: Brasileirão
@@ -2023,7 +2024,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/bra.1/401841345.jpg?v=3nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910079_s1">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910079_s1">
     <title lang="id">⏳ Kickoff 08:00 WIB: Dallas Mavericks vs Orlando Magic</title>
     <title>⏳ Kickoff 08:00 WIB: Dallas Mavericks vs Orlando Magic</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2045,7 +2046,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910079.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910079_s2">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910079_s2">
     <title lang="id">⏳ Kickoff 08:00 WIB: Dallas Mavericks vs Orlando Magic</title>
     <title>⏳ Kickoff 08:00 WIB: Dallas Mavericks vs Orlando Magic</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2067,7 +2068,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910079.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910080_s1">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910080_s1">
     <title lang="id">⏳ Kickoff 08:00 WIB: Milwaukee Bucks vs New York Knicks</title>
     <title>⏳ Kickoff 08:00 WIB: Milwaukee Bucks vs New York Knicks</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2089,7 +2090,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910080.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910080_s2">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910080_s2">
     <title lang="id">⏳ Kickoff 08:00 WIB: Milwaukee Bucks vs New York Knicks</title>
     <title>⏳ Kickoff 08:00 WIB: Milwaukee Bucks vs New York Knicks</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2111,7 +2112,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910080.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910081_s1">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910081_s1">
     <title lang="id">⏳ Kickoff 08:00 WIB: New Orleans Pelicans vs Los Angeles Lakers</title>
     <title>⏳ Kickoff 08:00 WIB: New Orleans Pelicans vs Los Angeles Lakers</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2133,7 +2134,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910081.jpg?v=ghst2nf" />
   </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910081_s2">
+  <programme start="20261203031149 +0700" stop="20261203080000 +0700" channel="od_espn-401910081_s2">
     <title lang="id">⏳ Kickoff 08:00 WIB: New Orleans Pelicans vs Los Angeles Lakers</title>
     <title>⏳ Kickoff 08:00 WIB: New Orleans Pelicans vs Los Angeles Lakers</title>
     <desc lang="id">🏆 Kompetisi: National Basketball Association
@@ -2154,50 +2155,6 @@
 📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
     <category lang="id">Sports</category>
     <icon src="/img/cards/nba/401910081.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910082_s1">
-    <title lang="id">⏳ Kickoff 08:00 WIB: Oklahoma City Thunder vs Brooklyn Nets</title>
-    <title>⏳ Kickoff 08:00 WIB: Oklahoma City Thunder vs Brooklyn Nets</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Oklahoma City Thunder vs Brooklyn Nets
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261203080000 +0700" stop="20261203113000 +0700" channel="od_espn-401910082_s1">
-    <title lang="id">Oklahoma City Thunder vs Brooklyn Nets</title>
-    <title>Oklahoma City Thunder vs Brooklyn Nets</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Oklahoma City Thunder vs Brooklyn Nets
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261203030713 +0700" stop="20261203080000 +0700" channel="od_espn-401910082_s2">
-    <title lang="id">⏳ Kickoff 08:00 WIB: Oklahoma City Thunder vs Brooklyn Nets</title>
-    <title>⏳ Kickoff 08:00 WIB: Oklahoma City Thunder vs Brooklyn Nets</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Oklahoma City Thunder vs Brooklyn Nets
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261203080000 +0700" stop="20261203113000 +0700" channel="od_espn-401910082_s2">
-    <title lang="id">Oklahoma City Thunder vs Brooklyn Nets</title>
-    <title>Oklahoma City Thunder vs Brooklyn Nets</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Oklahoma City Thunder vs Brooklyn Nets
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/nba/401910082.jpg?v=ghst2nf" />
   </programme>
   <programme start="20261203000000 +0700" stop="20261204000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network</title>
