@@ -15,6 +15,16 @@
     <display-name>⏳ 13/12 03:00 [S1] LaLiga</display-name>
     <icon src="/img/cards/esp.2/401883301.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-own-d954306e6f_s1">
+    <display-name lang="id">🔴 [S1] Serie A</display-name>
+    <display-name>🔴 [S1] Serie A</display-name>
+    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
+  </channel>
+  <channel id="od_mm-own-d954306e6f_s2">
+    <display-name lang="id">🔴 [S2] Serie A</display-name>
+    <display-name>🔴 [S2] Serie A</display-name>
+    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
+  </channel>
   <channel id="kltra_33ec99d3-f59d-43e1-9a2b-81120affbc1e_s1">
     <display-name lang="id">🔴 [S1] Ligue 1</display-name>
     <display-name>🔴 [S1] Ligue 1</display-name>
@@ -39,21 +49,6 @@
     <display-name lang="id">🔴 [S1] EPL</display-name>
     <display-name>🔴 [S1] EPL</display-name>
     <icon src="https://s.312977.com/data/a22fa027423c41949974b3717cdbd6bb.png" />
-  </channel>
-  <channel id="kltra_0ebe5b42-5796-4bfe-a8e9-6123356_s2">
-    <display-name lang="id">🔴 [S2] EPL</display-name>
-    <display-name>🔴 [S2] EPL</display-name>
-    <icon src="https://s.312977.com/data/a22fa027423c41949974b3717cdbd6bb.png" />
-  </channel>
-  <channel id="kltra_efea59f5-85d5-4936-9a62-6123364_s1">
-    <display-name lang="id">🔴 [S1] Austrian National Champ</display-name>
-    <display-name>🔴 [S1] Austrian National Champ</display-name>
-    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
-  </channel>
-  <channel id="kltra_efea59f5-85d5-4936-9a62-6123364_s2">
-    <display-name lang="id">🔴 [S2] Austrian National Champ</display-name>
-    <display-name>🔴 [S2] Austrian National Champ</display-name>
-    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
   </channel>
   <channel id="kltra_2b94975f-e3f6-4a8f-8939-6123362_s1">
     <display-name lang="id">🔴 [S1] EPL</display-name>
@@ -314,25 +309,80 @@
     <display-name>🔴 [S2] EPL</display-name>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/63.png" />
   </channel>
-  <channel id="kltra_9779501b-b651-473c-bafd-3a9d309292e3_s1">
-    <display-name lang="id">🔴 [S1] F1</display-name>
-    <display-name>🔴 [S1] F1</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Racing.png" />
-  </channel>
-  <channel id="kltra_9779501b-b651-473c-bafd-3a9d309292e3_s2">
-    <display-name lang="id">🔴 [S2] F1</display-name>
-    <display-name>🔴 [S2] F1</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Racing.png" />
-  </channel>
   <channel id="kltra_61972700-aabe-40bb-9a05-9681e0254637_s1">
     <display-name lang="id">🔴 [S1] Serie A</display-name>
     <display-name>🔴 [S1] Serie A</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/g2S0HUWrWZX9hwKC87W11Q_96x96.png" />
   </channel>
-  <channel id="kltra_61972700-aabe-40bb-9a05-9681e0254637_s2">
-    <display-name lang="id">🔴 [S2] Serie A</display-name>
-    <display-name>🔴 [S2] Serie A</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/g2S0HUWrWZX9hwKC87W11Q_96x96.png" />
+  <channel id="kltra_ad293ca2-464f-4f12-a6ac-6169718_s1">
+    <display-name lang="id">🔴 [S1] Polish Basketball League</display-name>
+    <display-name>🔴 [S1] Polish Basketball League</display-name>
+    <icon src="https://s.312977.com/data/fa7d7fd7dcaddb573ad1811a3185d780.png" />
+  </channel>
+  <channel id="kltra_d919b31e-1f5c-4b0a-9f40-6123445_s1">
+    <display-name lang="id">🔴 [S1] Polish National Champ</display-name>
+    <display-name>🔴 [S1] Polish National Champ</display-name>
+    <icon src="https://s.312977.com/data/b1036612bccea365690c34ad9c9d6d5e.png" />
+  </channel>
+  <channel id="kltra_d919b31e-1f5c-4b0a-9f40-6123445_s2">
+    <display-name lang="id">🔴 [S2] Polish National Champ</display-name>
+    <display-name>🔴 [S2] Polish National Champ</display-name>
+    <icon src="https://s.312977.com/data/b1036612bccea365690c34ad9c9d6d5e.png" />
+  </channel>
+  <channel id="kltra_ceeb09f7-3858-409f-89f3-6123447_s1">
+    <display-name lang="id">🔴 [S1] Austrian First Division</display-name>
+    <display-name>🔴 [S1] Austrian First Division</display-name>
+    <icon src="https://s.312977.com/data/8eb62d36a273edb3ad55fd67ce05bbdb.png" />
+  </channel>
+  <channel id="kltra_6b6d74f3-452e-4dd6-9261-6141694_s1">
+    <display-name lang="id">🔴 [S1] Belgian Football Cup</display-name>
+    <display-name>🔴 [S1] Belgian Football Cup</display-name>
+    <icon src="https://s.312977.com/data/5432ef33f7b8e4913a40592bb29b1657.png" />
+  </channel>
+  <channel id="kltra_8ce6c2f2-1242-4ed8-b238-6141695_s1">
+    <display-name lang="id">🔴 [S1] Belgian Football Cup</display-name>
+    <display-name>🔴 [S1] Belgian Football Cup</display-name>
+    <icon src="https://s.312977.com/data/a4daace3f0ecb8a9707760eb20736a4e.png" />
+  </channel>
+  <channel id="kltra_b0f7e0c3-348c-410c-9a5c-6123453_s1">
+    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
+    <display-name>🔴 [S1] Italian Third Division</display-name>
+    <icon src="https://s.312977.com/data/35352885886f012d61cc82e87672d9aa.png" />
+  </channel>
+  <channel id="kltra_5dfee223-6bfa-4879-856d-6123455_s1">
+    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
+    <display-name>🔴 [S1] Italian Third Division</display-name>
+    <icon src="https://s.312977.com/data/6f3cca5098c1ac300cacedf2aca8276d.png" />
+  </channel>
+  <channel id="kltra_7bc3ce39-aef7-4276-b087-6123457_s1">
+    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
+    <display-name>🔴 [S1] Italian Third Division</display-name>
+    <icon src="https://s.312977.com/data/132b187604458bd79be54e7e7c613b57.png" />
+  </channel>
+  <channel id="kltra_58282c63-69e7-480d-9385-6123459_s1">
+    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
+    <display-name>🔴 [S1] Italian Third Division</display-name>
+    <icon src="https://s.312977.com/data/b3c3d0fbf5b8eab3f5a73de54d29bc54.png" />
+  </channel>
+  <channel id="kltra_9474be32-6607-495a-bda9-6123461_s1">
+    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
+    <display-name>🔴 [S1] Italian Third Division</display-name>
+    <icon src="https://s.312977.com/data/f233c17039849bd7ea7a6c974404aae9.png" />
+  </channel>
+  <channel id="kltra_55f2eca4-648f-41f3-8464-6123446_s1">
+    <display-name lang="id">🔴 [S1] Slovenian Champ</display-name>
+    <display-name>🔴 [S1] Slovenian Champ</display-name>
+    <icon src="https://s.312977.com/data/1de0da2a2d587cc83f8b37f7fbecd8e.png" />
+  </channel>
+  <channel id="kltra_liveevents_44303771_s1">
+    <display-name lang="id">🔴 [S1] Liga Pro</display-name>
+    <display-name>🔴 [S1] Liga Pro</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_44303812_s1">
+    <display-name lang="id">🔴 [S1] Liga Pro</display-name>
+    <display-name>🔴 [S1] Liga Pro</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_8388e64c-5e6f-496e-9a48-6075943_s1">
     <display-name lang="id">🔴 [S1] Italian Second Division</display-name>
@@ -344,15 +394,15 @@
     <display-name>🔴 [S2] Italian Second Division</display-name>
     <icon src="https://s.312977.com/data/c488426a7625dc6fb4a907312e887f0b.png" />
   </channel>
-  <channel id="kltra_liveevents_44325098_s1">
-    <display-name lang="id">🔴 [S1] Men Setka Cup</display-name>
-    <display-name>🔴 [S1] Men Setka Cup</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_51a54e6a-b2fc-417f-8425-6117416_s1">
     <display-name lang="id">🔴 [S1] Swedish Basketball League</display-name>
     <display-name>🔴 [S1] Swedish Basketball League</display-name>
     <icon src="https://s.312977.com/data/c8e64d046d8d4a138310149935eba540.png" />
+  </channel>
+  <channel id="kltra_efea59f5-85d5-4936-9a62-6123364_s1">
+    <display-name lang="id">🔴 [S1] Austrian National Champ</display-name>
+    <display-name>🔴 [S1] Austrian National Champ</display-name>
+    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
   </channel>
   <channel id="kltra_8e0a4b2f-22d4-45c1-8b75-6121721_s1">
     <display-name lang="id">🔴 [S1] Turkey Super Lig</display-name>
@@ -393,16 +443,6 @@
     <display-name lang="id">🔴 [S1] Motorsport</display-name>
     <display-name>🔴 [S1] Motorsport</display-name>
     <icon src="/img/chlogos/mot2-7b2c9a9e29e0.jpg" />
-  </channel>
-  <channel id="od_mm-own-4c955811a9_s1">
-    <display-name lang="id">🔴 [S1] South African Premiership</display-name>
-    <display-name>🔴 [S1] South African Premiership</display-name>
-    <icon src="/img/cards/m/ebe61c4fcb5e4921.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_mm-own-eb5222c7cc_s1">
-    <display-name lang="id">🔴 [S1] South African Premiership</display-name>
-    <display-name>🔴 [S1] South African Premiership</display-name>
-    <icon src="/img/cards/m/7ebbe9ba528ba166.jpg?v=3nf.t4l" />
   </channel>
   <channel id="kltra_3538dda1-5f2f-40a3-b97d-6123340_s1">
     <display-name lang="id">🔴 [S1] Bulgarian National Champ</display-name>
@@ -769,69 +809,9 @@
     <display-name>🔴 [S1] Polish National Champ</display-name>
     <icon src="https://s.312977.com/data/e0b7d61421c26b65816895691f91a705.png" />
   </channel>
-  <channel id="kltra_ec9e2d32-228d-4a56-b571-6123047_s1">
-    <display-name lang="id">🔴 [S1] Hungarian National Champ</display-name>
-    <display-name>🔴 [S1] Hungarian National Champ</display-name>
-    <icon src="https://s.312977.com/data/9e61ba5d87d709dd28332803a775998e.png" />
-  </channel>
-  <channel id="kltra_ec9e2d32-228d-4a56-b571-6123047_s2">
-    <display-name lang="id">🔴 [S2] Hungarian National Champ</display-name>
-    <display-name>🔴 [S2] Hungarian National Champ</display-name>
-    <icon src="https://s.312977.com/data/9e61ba5d87d709dd28332803a775998e.png" />
-  </channel>
-  <channel id="kltra_cd349d10-904d-4aec-a3bf-6123055_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/9e0f1a237085a451e52fac4466452193.png" />
-  </channel>
-  <channel id="kltra_f94e2b6a-cd11-41e7-8ee5-6123056_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/90d0b972f145917bf72fd1a7ca824b43.png" />
-  </channel>
-  <channel id="kltra_69c10878-5641-4818-94f7-6123057_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/b4fe6c06999405050ea9409326627c51.png" />
-  </channel>
-  <channel id="kltra_d1356700-b0b5-4787-81e8-6123058_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/6965b7a79394d8b809b32b4f8a487a29.png" />
-  </channel>
-  <channel id="kltra_f3b7a41d-8f1d-4191-9ac9-6123059_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/968b66e4f230b9b691e4cff5e14babf6.png" />
-  </channel>
-  <channel id="kltra_0ca70ca4-a6aa-4b6a-99c9-6123061_s1">
-    <display-name lang="id">🔴 [S1] Italian Third Division</display-name>
-    <display-name>🔴 [S1] Italian Third Division</display-name>
-    <icon src="https://s.312977.com/data/640f42b9855a23575a6301f79c0df869.png" />
-  </channel>
   <channel id="od_tsdb-2633083_s1">
     <display-name lang="id">🔴 [S1] World Snooker</display-name>
     <display-name>🔴 [S1] World Snooker</display-name>
-  </channel>
-  <channel id="od_tsdb-2490340_s1">
-    <display-name lang="id">⏳ 23:30 [S1] Polish Ekstraklasa</display-name>
-    <display-name>⏳ 23:30 [S1] Polish Ekstraklasa</display-name>
-    <icon src="/img/cards/m/b7d27cb7963ed362.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2555145_s1">
-    <display-name lang="id">⏳ 23:30 [S1] Italian Serie C Girone C</display-name>
-    <display-name>⏳ 23:30 [S1] Italian Serie C Girone C</display-name>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2555145_s2">
-    <display-name lang="id">⏳ 23:30 [S2] Italian Serie C Girone C</display-name>
-    <display-name>⏳ 23:30 [S2] Italian Serie C Girone C</display-name>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2619314_s1">
-    <display-name lang="id">⏳ 23:30 [S1] Belgian Cup</display-name>
-    <display-name>⏳ 23:30 [S1] Belgian Cup</display-name>
-    <icon src="/img/cards/m/280867bbb5c5828c.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_espn-401879788_s1">
     <display-name lang="id">⏳ 23:45 [S1] EPL</display-name>
@@ -933,16 +913,6 @@
     <display-name>⏳ 06/12 00:00 [S1] Spanish Liga ASOBAL</display-name>
     <icon src="/img/cards/m/661ff60706342bf8.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_mm-own-d954306e6f_s1">
-    <display-name lang="id">⏳ 06/12 00:00 [S1] Serie A</display-name>
-    <display-name>⏳ 06/12 00:00 [S1] Serie A</display-name>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </channel>
-  <channel id="od_mm-own-d954306e6f_s2">
-    <display-name lang="id">⏳ 06/12 00:00 [S2] Serie A</display-name>
-    <display-name>⏳ 06/12 00:00 [S2] Serie A</display-name>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </channel>
   <channel id="bs_fc-andorra-vs-oviedo-202612061530_s1">
     <display-name lang="id">⏳ 06/12 00:00 [S1] LaLiga 2</display-name>
     <display-name>⏳ 06/12 00:00 [S1] LaLiga 2</display-name>
@@ -987,6 +957,46 @@
     <display-name lang="id">⏳ 06/12 00:30 [S2] EPL</display-name>
     <display-name>⏳ 06/12 00:30 [S2] EPL</display-name>
     <icon src="/img/cards/eng.1/401878747.jpg?v=grn2nf" />
+  </channel>
+  <channel id="od_mm-own-180c9084d4_s1">
+    <display-name lang="id">⏳ 06/12 00:30 [S1] LaLiga</display-name>
+    <display-name>⏳ 06/12 00:30 [S1] LaLiga</display-name>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </channel>
+  <channel id="od_mm-own-180c9084d4_s2">
+    <display-name lang="id">⏳ 06/12 00:30 [S2] LaLiga</display-name>
+    <display-name>⏳ 06/12 00:30 [S2] LaLiga</display-name>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </channel>
+  <channel id="od_mm-own-5e0a661434_s1">
+    <display-name lang="id">⏳ 06/12 00:45 [S1] Eredivisie</display-name>
+    <display-name>⏳ 06/12 00:45 [S1] Eredivisie</display-name>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </channel>
+  <channel id="od_mm-own-5e0a661434_s2">
+    <display-name lang="id">⏳ 06/12 00:45 [S2] Eredivisie</display-name>
+    <display-name>⏳ 06/12 00:45 [S2] Eredivisie</display-name>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </channel>
+  <channel id="od_espn-401909497_s1">
+    <display-name lang="id">⏳ 06/12 01:00 [S1] NCAA Men's Basketball</display-name>
+    <display-name>⏳ 06/12 01:00 [S1] NCAA Men's Basketball</display-name>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </channel>
+  <channel id="od_espn-401909497_s2">
+    <display-name lang="id">⏳ 06/12 01:00 [S2] NCAA Men's Basketball</display-name>
+    <display-name>⏳ 06/12 01:00 [S2] NCAA Men's Basketball</display-name>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </channel>
+  <channel id="od_espn-401892859_s1">
+    <display-name lang="id">⏳ 06/12 01:00 [S1] NHL</display-name>
+    <display-name>⏳ 06/12 01:00 [S1] NHL</display-name>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
+  </channel>
+  <channel id="od_espn-401892859_s2">
+    <display-name lang="id">⏳ 06/12 01:00 [S2] NHL</display-name>
+    <display-name>⏳ 06/12 01:00 [S2] NHL</display-name>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
   </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
@@ -1033,7 +1043,7 @@
     <display-name>[S1] Sky Sports Golf</display-name>
     <icon src="/img/cards/247/247-dl-70.jpg?v=6" />
   </channel>
-  <programme start="20261205212910 +0700" stop="20261206030000 +0700" channel="od_tsdb-2543576_s1">
+  <programme start="20261205213412 +0700" stop="20261206030000 +0700" channel="od_tsdb-2543576_s1">
     <title lang="id">⏳ Kickoff 03:00 WIB: Paredes vs Paços de Ferreira</title>
     <title>⏳ Kickoff 03:00 WIB: Paredes vs Paços de Ferreira</title>
     <desc lang="id">🏆 Kompetisi: Portugal Liga 3
@@ -1055,7 +1065,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/db859d422d82b6a4.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206200000 +0700" channel="od_espn-401883302_s1">
+  <programme start="20261205213412 +0700" stop="20261206200000 +0700" channel="od_espn-401883302_s1">
     <title lang="id">⏳ Kickoff 20:00 WIB: RC Celta Fortuna vs Mallorca</title>
     <title>⏳ Kickoff 20:00 WIB: RC Celta Fortuna vs Mallorca</title>
     <desc lang="id">🏆 Kompetisi: Spanish LALIGA 2
@@ -1077,7 +1087,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/esp.2/401883302.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261213030000 +0700" channel="od_espn-401883301_s1">
+  <programme start="20261205213412 +0700" stop="20261213030000 +0700" channel="od_espn-401883301_s1">
     <title lang="id">⏳ Kickoff 03:00 WIB: Las Palmas vs RC Celta Fortuna</title>
     <title>⏳ Kickoff 03:00 WIB: Las Palmas vs RC Celta Fortuna</title>
     <desc lang="id">🏆 Kompetisi: Spanish LALIGA 2
@@ -1098,6 +1108,28 @@
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="/img/cards/esp.2/401883301.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205230412 +0700" stop="20261206033000 +0700" channel="od_mm-own-d954306e6f_s1">
+    <title lang="id">Frosinone vs Internazionale</title>
+    <title>Frosinone vs Internazionale</title>
+    <desc lang="id">🏆 Kompetisi: Serie A
+⚔️ Pertandingan: Frosinone vs Internazionale
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:04 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
+  </programme>
+  <programme start="20261205230412 +0700" stop="20261206033000 +0700" channel="od_mm-own-d954306e6f_s2">
+    <title lang="id">Frosinone vs Internazionale</title>
+    <title>Frosinone vs Internazionale</title>
+    <desc lang="id">🏆 Kompetisi: Serie A
+⚔️ Pertandingan: Frosinone vs Internazionale
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:04 WIB
+📡 Jalur: [S2] - Beesport - Seria A 03</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
   </programme>
   <programme start="20261205231500 +0700" stop="20261206024500 +0700" channel="kltra_33ec99d3-f59d-43e1-9a2b-81120affbc1e_s1">
     <title lang="id">Lille vs Auxerre</title>
@@ -1139,7 +1171,7 @@
 ⚔️ Pertandingan: Manchester United vs Coventry City
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/udQ6ns69PctCv143h-GeYw_96x96.png" />
   </programme>
@@ -1150,42 +1182,9 @@
 ⚔️ Pertandingan: AGF Aarhus vs Randers FC
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/a22fa027423c41949974b3717cdbd6bb.png" />
-  </programme>
-  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_0ebe5b42-5796-4bfe-a8e9-6123356_s2">
-    <title lang="id">AGF Aarhus vs Randers FC</title>
-    <title>AGF Aarhus vs Randers FC</title>
-    <desc lang="id">🏆 Kompetisi: Danish Premier League
-⚔️ Pertandingan: AGF Aarhus vs Randers FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/a22fa027423c41949974b3717cdbd6bb.png" />
-  </programme>
-  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_efea59f5-85d5-4936-9a62-6123364_s1">
-    <title lang="id">TSV Hartberg vs Grazer AK</title>
-    <title>TSV Hartberg vs Grazer AK</title>
-    <desc lang="id">🏆 Kompetisi: Austrian National Championship
-⚔️ Pertandingan: TSV Hartberg vs Grazer AK
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
-  </programme>
-  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_efea59f5-85d5-4936-9a62-6123364_s2">
-    <title lang="id">TSV Hartberg vs Grazer AK</title>
-    <title>TSV Hartberg vs Grazer AK</title>
-    <desc lang="id">🏆 Kompetisi: Austrian National Championship
-⚔️ Pertandingan: TSV Hartberg vs Grazer AK
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
   </programme>
   <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_2b94975f-e3f6-4a8f-8939-6123362_s1">
     <title lang="id">Hapoel Ramat Gan Givatayim FC vs Hapoel Jerusalem FC</title>
@@ -1358,7 +1357,7 @@
 ⚔️ Pertandingan: AFC Bournemouth vs Hull City
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 22:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/IcOt-hrK04B-RlRwI3R0yA_96x96.png" />
   </programme>
@@ -1677,7 +1676,7 @@
 ⚔️ Pertandingan: Freiburg vs Hoffenheim
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:30 WIB
-📡 Jalur: [S2] - Beesport - Setanta 10</desc>
+📡 Jalur: [S2] - Beesport - Sky Bundesliga 2</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/s0YO0sK9qrioMnzJuFGKuw_96x96.png" />
   </programme>
@@ -1743,7 +1742,7 @@
 ⚔️ Pertandingan: Leeds vs Ipswich
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:30 WIB
-📡 Jalur: [S1] - Beesport - EPL 03</desc>
+📡 Jalur: [S1] - Beesport - Hub Premier 4</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/63.png" />
   </programme>
@@ -1754,31 +1753,9 @@
 ⚔️ Pertandingan: Leeds vs Ipswich
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:30 WIB
-📡 Jalur: [S2] - Beesport - Hub Premier 4</desc>
+📡 Jalur: [S2] - Beesport - EPL 03</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/63.png" />
-  </programme>
-  <programme start="20261205210000 +0700" stop="20261206003000 +0700" channel="kltra_9779501b-b651-473c-bafd-3a9d309292e3_s1">
-    <title lang="id">Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026</title>
-    <title>Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026</title>
-    <desc lang="id">🏆 Kompetisi: Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026
-⚔️ Pertandingan: Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S1] - Kltra - HD AUTO</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Racing.png" />
-  </programme>
-  <programme start="20261205210000 +0700" stop="20261206003000 +0700" channel="kltra_9779501b-b651-473c-bafd-3a9d309292e3_s2">
-    <title lang="id">Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026</title>
-    <title>Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026</title>
-    <desc lang="id">🏆 Kompetisi: Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026
-⚔️ Pertandingan: Formula 1: Etihad Airways Abu Dhabi Grand Prix 2026
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S2] - Kltra - HD AUTO</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Racing.png" />
   </programme>
   <programme start="20261205210000 +0700" stop="20261206003000 +0700" channel="kltra_61972700-aabe-40bb-9a05-9681e0254637_s1">
     <title lang="id">Monza vs Como</title>
@@ -1787,20 +1764,163 @@
 ⚔️ Pertandingan: Monza vs Como
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Beesport - Seria A 02</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/g2S0HUWrWZX9hwKC87W11Q_96x96.png" />
   </programme>
-  <programme start="20261205210000 +0700" stop="20261206003000 +0700" channel="kltra_61972700-aabe-40bb-9a05-9681e0254637_s2">
-    <title lang="id">Monza vs Como</title>
-    <title>Monza vs Como</title>
-    <desc lang="id">🏆 Kompetisi: Serie A
-⚔️ Pertandingan: Monza vs Como
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_ad293ca2-464f-4f12-a6ac-6169718_s1">
+    <title lang="id">Arka Gdynia vs Dziki Warszawa</title>
+    <title>Arka Gdynia vs Dziki Warszawa</title>
+    <desc lang="id">🏆 Kompetisi: Polish Basketball League
+⚔️ Pertandingan: Arka Gdynia vs Dziki Warszawa
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S2] - Beesport - Seria A 02</desc>
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/g2S0HUWrWZX9hwKC87W11Q_96x96.png" />
+    <icon src="https://s.312977.com/data/fa7d7fd7dcaddb573ad1811a3185d780.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_d919b31e-1f5c-4b0a-9f40-6123445_s1">
+    <title lang="id">LKP Motor Lublin vs KKS Lech Poznan</title>
+    <title>LKP Motor Lublin vs KKS Lech Poznan</title>
+    <desc lang="id">🏆 Kompetisi: Polish National Championship
+⚔️ Pertandingan: LKP Motor Lublin vs KKS Lech Poznan
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b1036612bccea365690c34ad9c9d6d5e.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_d919b31e-1f5c-4b0a-9f40-6123445_s2">
+    <title lang="id">LKP Motor Lublin vs KKS Lech Poznan</title>
+    <title>LKP Motor Lublin vs KKS Lech Poznan</title>
+    <desc lang="id">🏆 Kompetisi: Polish National Championship
+⚔️ Pertandingan: LKP Motor Lublin vs KKS Lech Poznan
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b1036612bccea365690c34ad9c9d6d5e.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_ceeb09f7-3858-409f-89f3-6123447_s1">
+    <title lang="id">Blau Weiss Linz vs Schwarz Weiss Bregenz</title>
+    <title>Blau Weiss Linz vs Schwarz Weiss Bregenz</title>
+    <desc lang="id">🏆 Kompetisi: Austrian First Division
+⚔️ Pertandingan: Blau Weiss Linz vs Schwarz Weiss Bregenz
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/8eb62d36a273edb3ad55fd67ce05bbdb.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_6b6d74f3-452e-4dd6-9261-6141694_s1">
+    <title lang="id">Royal Charleroi SC vs St. Truidense VV</title>
+    <title>Royal Charleroi SC vs St. Truidense VV</title>
+    <desc lang="id">🏆 Kompetisi: Belgian Football Cup
+⚔️ Pertandingan: Royal Charleroi SC vs St. Truidense VV
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/5432ef33f7b8e4913a40592bb29b1657.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_8ce6c2f2-1242-4ed8-b238-6141695_s1">
+    <title lang="id">SV Zulte Waregem vs Cercle Brugge</title>
+    <title>SV Zulte Waregem vs Cercle Brugge</title>
+    <desc lang="id">🏆 Kompetisi: Belgian Football Cup
+⚔️ Pertandingan: SV Zulte Waregem vs Cercle Brugge
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/a4daace3f0ecb8a9707760eb20736a4e.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_b0f7e0c3-348c-410c-9a5c-6123453_s1">
+    <title lang="id">Forli FC vs Spezia Calcio</title>
+    <title>Forli FC vs Spezia Calcio</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: Forli FC vs Spezia Calcio
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/35352885886f012d61cc82e87672d9aa.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_5dfee223-6bfa-4879-856d-6123455_s1">
+    <title lang="id">AC Perugia Calcio vs US Latina Calcio 1932</title>
+    <title>AC Perugia Calcio vs US Latina Calcio 1932</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: AC Perugia Calcio vs US Latina Calcio 1932
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/6f3cca5098c1ac300cacedf2aca8276d.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_7bc3ce39-aef7-4276-b087-6123457_s1">
+    <title lang="id">ASD Team Altamura vs FC Crotone</title>
+    <title>ASD Team Altamura vs FC Crotone</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: ASD Team Altamura vs FC Crotone
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/132b187604458bd79be54e7e7c613b57.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_58282c63-69e7-480d-9385-6123459_s1">
+    <title lang="id">Casertana FC vs Potenza Calcio</title>
+    <title>Casertana FC vs Potenza Calcio</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: Casertana FC vs Potenza Calcio
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b3c3d0fbf5b8eab3f5a73de54d29bc54.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_9474be32-6607-495a-bda9-6123461_s1">
+    <title lang="id">AC Savoia 1908 vs Barletta Calcio</title>
+    <title>AC Savoia 1908 vs Barletta Calcio</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: AC Savoia 1908 vs Barletta Calcio
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/f233c17039849bd7ea7a6c974404aae9.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_55f2eca4-648f-41f3-8464-6123446_s1">
+    <title lang="id">Nafta 1903 Lendava vs NK Brinje Grosuplje</title>
+    <title>Nafta 1903 Lendava vs NK Brinje Grosuplje</title>
+    <desc lang="id">🏆 Kompetisi: Slovenian Championship
+⚔️ Pertandingan: Nafta 1903 Lendava vs NK Brinje Grosuplje
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/1de0da2a2d587cc83f8b37f7fbecd8e.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_liveevents_44303771_s1">
+    <title lang="id">Jan Kanera vs Jan Mechel Jr.</title>
+    <title>Jan Kanera vs Jan Mechel Jr.</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Jan Kanera vs Jan Mechel Jr.
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="kltra_liveevents_44303812_s1">
+    <title lang="id">Michal Cabis vs Radovan Polasek</title>
+    <title>Michal Cabis vs Radovan Polasek</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Michal Cabis vs Radovan Polasek
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261205231500 +0700" stop="20261206024500 +0700" channel="kltra_8388e64c-5e6f-496e-9a48-6075943_s1">
     <title lang="id">Calcio Padova vs LR Vicenza</title>
@@ -1824,17 +1944,6 @@
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c488426a7625dc6fb4a907312e887f0b.png" />
   </programme>
-  <programme start="20261205231500 +0700" stop="20261206024500 +0700" channel="kltra_liveevents_44325098_s1">
-    <title lang="id">Lukas Rulc vs Martin Kocvara</title>
-    <title>Lukas Rulc vs Martin Kocvara</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Lukas Rulc vs Martin Kocvara
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:15 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261205230400 +0700" stop="20261206023400 +0700" channel="kltra_51a54e6a-b2fc-417f-8425-6117416_s1">
     <title lang="id">KFUM Uppsala vs Sodertalje BBK</title>
     <title>KFUM Uppsala vs Sodertalje BBK</title>
@@ -1845,6 +1954,17 @@
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c8e64d046d8d4a138310149935eba540.png" />
+  </programme>
+  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_efea59f5-85d5-4936-9a62-6123364_s1">
+    <title lang="id">TSV Hartberg vs Grazer AK</title>
+    <title>TSV Hartberg vs Grazer AK</title>
+    <desc lang="id">🏆 Kompetisi: Austrian National Championship
+⚔️ Pertandingan: TSV Hartberg vs Grazer AK
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:00 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b62f0e0097b0de7034de2576d9855e58.png" />
   </programme>
   <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="kltra_8e0a4b2f-22d4-45c1-8b75-6121721_s1">
     <title lang="id">Istanbul Basaksehir vs Fenerbahce</title>
@@ -1933,28 +2053,6 @@
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="/img/chlogos/mot2-7b2c9a9e29e0.jpg" />
-  </programme>
-  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="od_mm-own-4c955811a9_s1">
-    <title lang="id">Mamelodi Sundowns vs Polokwane City FC</title>
-    <title>Mamelodi Sundowns vs Polokwane City FC</title>
-    <desc lang="id">🏆 Kompetisi: South African Premiership
-⚔️ Pertandingan: Mamelodi Sundowns vs Polokwane City FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/ebe61c4fcb5e4921.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205230000 +0700" stop="20261206023000 +0700" channel="od_mm-own-eb5222c7cc_s1">
-    <title lang="id">Sekhukhune United FC vs AmaZulu</title>
-    <title>Sekhukhune United FC vs AmaZulu</title>
-    <desc lang="id">🏆 Kompetisi: South African Premiership
-⚔️ Pertandingan: Sekhukhune United FC vs AmaZulu
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/7ebbe9ba528ba166.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261205223000 +0700" stop="20261206020000 +0700" channel="kltra_3538dda1-5f2f-40a3-b97d-6123340_s1">
     <title lang="id">PFC CSKA Sofia vs FK Septemvri Sofia</title>
@@ -2759,95 +2857,7 @@
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e0b7d61421c26b65816895691f91a705.png" />
   </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_ec9e2d32-228d-4a56-b571-6123047_s1">
-    <title lang="id">Debreceni VSC vs Kisvarda FC</title>
-    <title>Debreceni VSC vs Kisvarda FC</title>
-    <desc lang="id">🏆 Kompetisi: Hungarian National Championship
-⚔️ Pertandingan: Debreceni VSC vs Kisvarda FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD Y [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/9e61ba5d87d709dd28332803a775998e.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_ec9e2d32-228d-4a56-b571-6123047_s2">
-    <title lang="id">Debreceni VSC vs Kisvarda FC</title>
-    <title>Debreceni VSC vs Kisvarda FC</title>
-    <desc lang="id">🏆 Kompetisi: Hungarian National Championship
-⚔️ Pertandingan: Debreceni VSC vs Kisvarda FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/9e61ba5d87d709dd28332803a775998e.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_cd349d10-904d-4aec-a3bf-6123055_s1">
-    <title lang="id">Desenzano Calvina vs AC Carpi</title>
-    <title>Desenzano Calvina vs AC Carpi</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: Desenzano Calvina vs AC Carpi
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/9e0f1a237085a451e52fac4466452193.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_f94e2b6a-cd11-41e7-8ee5-6123056_s1">
-    <title lang="id">Dolomiti Bellunesi vs AS Cittadella</title>
-    <title>Dolomiti Bellunesi vs AS Cittadella</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: Dolomiti Bellunesi vs AS Cittadella
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/90d0b972f145917bf72fd1a7ca824b43.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_69c10878-5641-4818-94f7-6123057_s1">
-    <title lang="id">SSD Citta Di Campobasso vs Delfino Pescara 1936</title>
-    <title>SSD Citta Di Campobasso vs Delfino Pescara 1936</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: SSD Citta Di Campobasso vs Delfino Pescara 1936
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/b4fe6c06999405050ea9409326627c51.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_d1356700-b0b5-4787-81e8-6123058_s1">
-    <title lang="id">Sambenedettese vs Ravenna FC 1913</title>
-    <title>Sambenedettese vs Ravenna FC 1913</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: Sambenedettese vs Ravenna FC 1913
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/6965b7a79394d8b809b32b4f8a487a29.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_f3b7a41d-8f1d-4191-9ac9-6123059_s1">
-    <title lang="id">Sef Torres Calcio vs AS Gubbio 1910</title>
-    <title>Sef Torres Calcio vs AS Gubbio 1910</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: Sef Torres Calcio vs AS Gubbio 1910
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/968b66e4f230b9b691e4cff5e14babf6.png" />
-  </programme>
-  <programme start="20261205203000 +0700" stop="20261206000000 +0700" channel="kltra_0ca70ca4-a6aa-4b6a-99c9-6123061_s1">
-    <title lang="id">Inter Milan U23 vs SSC Bari</title>
-    <title>Inter Milan U23 vs SSC Bari</title>
-    <desc lang="id">🏆 Kompetisi: Italian Third Division
-⚔️ Pertandingan: Inter Milan U23 vs SSC Bari
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/640f42b9855a23575a6301f79c0df869.png" />
-  </programme>
-  <programme start="20261205200000 +0700" stop="20261205233000 +0700" channel="od_tsdb-2633083_s1">
+  <programme start="20261205200000 +0700" stop="20261206030412 +0700" channel="od_tsdb-2633083_s1">
     <title lang="id">World Snooker Leasing Options UK Championship, Semifinals</title>
     <title>World Snooker Leasing Options UK Championship, Semifinals</title>
     <desc lang="id">🏆 Kompetisi: World Snooker
@@ -2857,95 +2867,7 @@
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
   </programme>
-  <programme start="20261205212910 +0700" stop="20261205233000 +0700" channel="od_tsdb-2490340_s1">
-    <title lang="id">⏳ Kickoff 23:30 WIB: Motor Lublin vs Lech Poznań</title>
-    <title>⏳ Kickoff 23:30 WIB: Motor Lublin vs Lech Poznań</title>
-    <desc lang="id">🏆 Kompetisi: Polish Ekstraklasa
-⚔️ Pertandingan: Motor Lublin vs Lech Poznań
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/b7d27cb7963ed362.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="od_tsdb-2490340_s1">
-    <title lang="id">Motor Lublin vs Lech Poznań</title>
-    <title>Motor Lublin vs Lech Poznań</title>
-    <desc lang="id">🏆 Kompetisi: Polish Ekstraklasa
-⚔️ Pertandingan: Motor Lublin vs Lech Poznań
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/b7d27cb7963ed362.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261205233000 +0700" channel="od_tsdb-2555145_s1">
-    <title lang="id">⏳ Kickoff 23:30 WIB: Casertana vs Potenza</title>
-    <title>⏳ Kickoff 23:30 WIB: Casertana vs Potenza</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Casertana vs Potenza
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="od_tsdb-2555145_s1">
-    <title lang="id">Casertana vs Potenza</title>
-    <title>Casertana vs Potenza</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Casertana vs Potenza
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261205233000 +0700" channel="od_tsdb-2555145_s2">
-    <title lang="id">⏳ Kickoff 23:30 WIB: Casertana vs Potenza</title>
-    <title>⏳ Kickoff 23:30 WIB: Casertana vs Potenza</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Casertana vs Potenza
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="od_tsdb-2555145_s2">
-    <title lang="id">Casertana vs Potenza</title>
-    <title>Casertana vs Potenza</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Casertana vs Potenza
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/9d2cc56532e3c2c0.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261205233000 +0700" channel="od_tsdb-2619314_s1">
-    <title lang="id">⏳ Kickoff 23:30 WIB: Charleroi vs Sint-Truiden</title>
-    <title>⏳ Kickoff 23:30 WIB: Charleroi vs Sint-Truiden</title>
-    <desc lang="id">🏆 Kompetisi: Belgian Cup
-⚔️ Pertandingan: Charleroi vs Sint-Truiden
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/280867bbb5c5828c.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205233000 +0700" stop="20261206030000 +0700" channel="od_tsdb-2619314_s1">
-    <title lang="id">Charleroi vs Sint-Truiden</title>
-    <title>Charleroi vs Sint-Truiden</title>
-    <desc lang="id">🏆 Kompetisi: Belgian Cup
-⚔️ Pertandingan: Charleroi vs Sint-Truiden
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/m/280867bbb5c5828c.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261205234500 +0700" channel="od_espn-401879788_s1">
+  <programme start="20261205213412 +0700" stop="20261205234500 +0700" channel="od_espn-401879788_s1">
     <title lang="id">⏳ Kickoff 23:45 WIB: Akhmat Grozny vs Lokomotiv Moscow</title>
     <title>⏳ Kickoff 23:45 WIB: Akhmat Grozny vs Lokomotiv Moscow</title>
     <desc lang="id">🏆 Kompetisi: Russian Premier League
@@ -2967,7 +2889,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/bbbeae3e8d8b744c.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401909745_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401909745_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: St. John's Red Storm vs Arizona Wildcats</title>
     <title>⏳ Kickoff 00:00 WIB: St. John's Red Storm vs Arizona Wildcats</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -2989,7 +2911,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401909745.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401909745_s2">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401909745_s2">
     <title lang="id">⏳ Kickoff 00:00 WIB: St. John's Red Storm vs Arizona Wildcats</title>
     <title>⏳ Kickoff 00:00 WIB: St. John's Red Storm vs Arizona Wildcats</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -3011,7 +2933,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401909745.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401918951_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401918951_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Michigan Wolverines vs Louisville Cardinals</title>
     <title>⏳ Kickoff 00:00 WIB: Michigan Wolverines vs Louisville Cardinals</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -3033,7 +2955,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401918951.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401918951_s2">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401918951_s2">
     <title lang="id">⏳ Kickoff 00:00 WIB: Michigan Wolverines vs Louisville Cardinals</title>
     <title>⏳ Kickoff 00:00 WIB: Michigan Wolverines vs Louisville Cardinals</title>
     <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
@@ -3055,7 +2977,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/mens-college-basketball/401918951.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401858318_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401858318_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Miami Hurricanes vs Wake Forest Demon Deacons</title>
     <title>⏳ Kickoff 00:00 WIB: Miami Hurricanes vs Wake Forest Demon Deacons</title>
     <desc lang="id">🏆 Kompetisi: NCAA - Football
@@ -3077,7 +2999,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/college-football/401858318.jpg?v=nf2nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401858318_s2">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401858318_s2">
     <title lang="id">⏳ Kickoff 00:00 WIB: Miami Hurricanes vs Wake Forest Demon Deacons</title>
     <title>⏳ Kickoff 00:00 WIB: Miami Hurricanes vs Wake Forest Demon Deacons</title>
     <desc lang="id">🏆 Kompetisi: NCAA - Football
@@ -3099,7 +3021,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/college-football/401858318.jpg?v=nf2nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401869536_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401869536_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Buffalo Bulls vs Toledo Rockets</title>
     <title>⏳ Kickoff 00:00 WIB: Buffalo Bulls vs Toledo Rockets</title>
     <desc lang="id">🏆 Kompetisi: NCAA - Football
@@ -3121,7 +3043,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/college-football/401869536.jpg?v=nf2nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_espn-401921849_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_espn-401921849_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Rutgers Scarlet Knights vs Ohio State Buckeyes</title>
     <title>⏳ Kickoff 00:00 WIB: Rutgers Scarlet Knights vs Ohio State Buckeyes</title>
     <desc lang="id">🏆 Kompetisi: NCAA Women's Basketball
@@ -3143,7 +3065,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/52fd110f7aa0ff6d.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2488580_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2488580_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Žilina vs Spartak Trnava</title>
     <title>⏳ Kickoff 00:00 WIB: Žilina vs Spartak Trnava</title>
     <desc lang="id">🏆 Kompetisi: Slovak First Football League
@@ -3165,7 +3087,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/44aaf5e37a288da1.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2493536_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2493536_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Stade Lausanne Ouchy vs Winterthur</title>
     <title>⏳ Kickoff 00:00 WIB: Stade Lausanne Ouchy vs Winterthur</title>
     <desc lang="id">🏆 Kompetisi: Swiss Challenge League
@@ -3187,7 +3109,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/92ea3477a360b4c9.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2497852_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2497852_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Sparta Prague vs Mladá Boleslav</title>
     <title>⏳ Kickoff 00:00 WIB: Sparta Prague vs Mladá Boleslav</title>
     <desc lang="id">🏆 Kompetisi: Czech First League
@@ -3209,7 +3131,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/84c15cdffe8b2933.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595946_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595946_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Rhode Island vs Providence</title>
     <title>⏳ Kickoff 00:00 WIB: Rhode Island vs Providence</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -3231,7 +3153,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/8d64de6d4f718357.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595946_s2">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595946_s2">
     <title lang="id">⏳ Kickoff 00:00 WIB: Rhode Island vs Providence</title>
     <title>⏳ Kickoff 00:00 WIB: Rhode Island vs Providence</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -3253,7 +3175,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/8d64de6d4f718357.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595956_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595956_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Oklahoma vs Arizona State</title>
     <title>⏳ Kickoff 00:00 WIB: Oklahoma vs Arizona State</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -3275,7 +3197,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/7e777b13129ceb49.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595956_s2">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2595956_s2">
     <title lang="id">⏳ Kickoff 00:00 WIB: Oklahoma vs Arizona State</title>
     <title>⏳ Kickoff 00:00 WIB: Oklahoma vs Arizona State</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -3297,7 +3219,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/7e777b13129ceb49.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2610208_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2610208_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Oktagon 99 Aras vs Flores</title>
     <title>⏳ Kickoff 00:00 WIB: Oktagon 99 Aras vs Flores</title>
     <desc lang="id">🏆 Kompetisi: Oktagon MMA
@@ -3319,7 +3241,7 @@
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/vo92zo1796462596.jpg/preview" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2619166_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2619166_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: Boxing Conah Walker vs Alexis Rocha</title>
     <title>⏳ Kickoff 00:00 WIB: Boxing Conah Walker vs Alexis Rocha</title>
     <desc lang="id">🏆 Kompetisi: Boxing
@@ -3341,7 +3263,7 @@
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/use6va1796462373.jpg/preview" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2622899_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2622899_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: BM Granollers vs Balonmano Nava</title>
     <title>⏳ Kickoff 00:00 WIB: BM Granollers vs Balonmano Nava</title>
     <desc lang="id">🏆 Kompetisi: Spanish Liga ASOBAL
@@ -3363,7 +3285,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/9a468f8d5e650a19.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_tsdb-2622902_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="od_tsdb-2622902_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: FC Barcelona Handbol vs BM Atlético Valladolid</title>
     <title>⏳ Kickoff 00:00 WIB: FC Barcelona Handbol vs BM Atlético Valladolid</title>
     <desc lang="id">🏆 Kompetisi: Spanish Liga ASOBAL
@@ -3385,51 +3307,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/661ff60706342bf8.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_mm-own-d954306e6f_s1">
-    <title lang="id">⏳ Kickoff 00:00 WIB: Frosinone vs Internazionale</title>
-    <title>⏳ Kickoff 00:00 WIB: Frosinone vs Internazionale</title>
-    <desc lang="id">🏆 Kompetisi: Serie A
-⚔️ Pertandingan: Frosinone vs Internazionale
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </programme>
-  <programme start="20261206000000 +0700" stop="20261206033000 +0700" channel="od_mm-own-d954306e6f_s1">
-    <title lang="id">Frosinone vs Internazionale</title>
-    <title>Frosinone vs Internazionale</title>
-    <desc lang="id">🏆 Kompetisi: Serie A
-⚔️ Pertandingan: Frosinone vs Internazionale
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="od_mm-own-d954306e6f_s2">
-    <title lang="id">⏳ Kickoff 00:00 WIB: Frosinone vs Internazionale</title>
-    <title>⏳ Kickoff 00:00 WIB: Frosinone vs Internazionale</title>
-    <desc lang="id">🏆 Kompetisi: Serie A
-⚔️ Pertandingan: Frosinone vs Internazionale
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Beesport - Seria A 03</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </programme>
-  <programme start="20261206000000 +0700" stop="20261206033000 +0700" channel="od_mm-own-d954306e6f_s2">
-    <title lang="id">Frosinone vs Internazionale</title>
-    <title>Frosinone vs Internazionale</title>
-    <desc lang="id">🏆 Kompetisi: Serie A
-⚔️ Pertandingan: Frosinone vs Internazionale
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Beesport - Seria A 03</desc>
-    <category lang="id">Sports</category>
-    <icon src="/img/cards/ita.1/401875023.jpg?v=light1nf" />
-  </programme>
-  <programme start="20261205212910 +0700" stop="20261206000000 +0700" channel="bs_fc-andorra-vs-oviedo-202612061530_s1">
+  <programme start="20261205213412 +0700" stop="20261206000000 +0700" channel="bs_fc-andorra-vs-oviedo-202612061530_s1">
     <title lang="id">⏳ Kickoff 00:00 WIB: FC Andorra vs Oviedo</title>
     <title>⏳ Kickoff 00:00 WIB: FC Andorra vs Oviedo</title>
     <desc lang="id">🏆 Kompetisi: Segunda División
@@ -3451,7 +3329,7 @@
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/8157.png" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206001500 +0700" channel="od_mm-own-626e1c8b7e_s1">
+  <programme start="20261205213412 +0700" stop="20261206001500 +0700" channel="od_mm-own-626e1c8b7e_s1">
     <title lang="id">⏳ Kickoff 00:15 WIB: Dover Athletic vs Leicester City</title>
     <title>⏳ Kickoff 00:15 WIB: Dover Athletic vs Leicester City</title>
     <desc lang="id">🏆 Kompetisi: FA Cup
@@ -3473,14 +3351,14 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/71002915305ec488.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206001500 +0700" channel="od_mm-own-626e1c8b7e_s2">
+  <programme start="20261205213412 +0700" stop="20261206001500 +0700" channel="od_mm-own-626e1c8b7e_s2">
     <title lang="id">⏳ Kickoff 00:15 WIB: Dover Athletic vs Leicester City</title>
     <title>⏳ Kickoff 00:15 WIB: Dover Athletic vs Leicester City</title>
     <desc lang="id">🏆 Kompetisi: FA Cup
 ⚔️ Pertandingan: Dover Athletic vs Leicester City
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 00:15 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/71002915305ec488.jpg?v=3nf.t4l" />
   </programme>
@@ -3491,11 +3369,11 @@
 ⚔️ Pertandingan: Dover Athletic vs Leicester City
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 00:15 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/71002915305ec488.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_espn-401878315_s1">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_espn-401878315_s1">
     <title lang="id">⏳ Kickoff 00:30 WIB: St Mirren vs Heart of Midlothian</title>
     <title>⏳ Kickoff 00:30 WIB: St Mirren vs Heart of Midlothian</title>
     <desc lang="id">🏆 Kompetisi: Scottish Premiership
@@ -3517,7 +3395,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/sco.1/401878315.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_espn-401878315_s2">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_espn-401878315_s2">
     <title lang="id">⏳ Kickoff 00:30 WIB: St Mirren vs Heart of Midlothian</title>
     <title>⏳ Kickoff 00:30 WIB: St Mirren vs Heart of Midlothian</title>
     <desc lang="id">🏆 Kompetisi: Scottish Premiership
@@ -3539,7 +3417,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/sco.1/401878315.jpg?v=3nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_tsdb-2595949_s1">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_tsdb-2595949_s1">
     <title lang="id">⏳ Kickoff 00:30 WIB: St Bonaventure vs Florida Atlantic</title>
     <title>⏳ Kickoff 00:30 WIB: St Bonaventure vs Florida Atlantic</title>
     <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
@@ -3561,7 +3439,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/144f6648fedfe02d.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_tsdb-2553410_s1">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_tsdb-2553410_s1">
     <title lang="id">⏳ Kickoff 00:30 WIB: Saracens vs Northampton Saints</title>
     <title>⏳ Kickoff 00:30 WIB: Saracens vs Northampton Saints</title>
     <desc lang="id">🏆 Kompetisi: English Prem Rugby
@@ -3583,7 +3461,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/m/f988e7cff09f58d4.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_mm-own-461f7a2e2a_s1">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_mm-own-461f7a2e2a_s1">
     <title lang="id">⏳ Kickoff 00:30 WIB: Nottingham Forest vs Brighton &amp; Hove Albion</title>
     <title>⏳ Kickoff 00:30 WIB: Nottingham Forest vs Brighton &amp; Hove Albion</title>
     <desc lang="id">🏆 Kompetisi: Premier League
@@ -3605,7 +3483,7 @@
     <category lang="id">Sports</category>
     <icon src="/img/cards/eng.1/401878747.jpg?v=grn2nf" />
   </programme>
-  <programme start="20261205212910 +0700" stop="20261206003000 +0700" channel="od_mm-own-461f7a2e2a_s2">
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_mm-own-461f7a2e2a_s2">
     <title lang="id">⏳ Kickoff 00:30 WIB: Nottingham Forest vs Brighton &amp; Hove Albion</title>
     <title>⏳ Kickoff 00:30 WIB: Nottingham Forest vs Brighton &amp; Hove Albion</title>
     <desc lang="id">🏆 Kompetisi: Premier League
@@ -3626,6 +3504,182 @@
 📡 Jalur: [S2] - Beesport - Sky Sports Premier League</desc>
     <category lang="id">Sports</category>
     <icon src="/img/cards/eng.1/401878747.jpg?v=grn2nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_mm-own-180c9084d4_s1">
+    <title lang="id">⏳ Kickoff 00:30 WIB: Villarreal vs Real Sociedad</title>
+    <title>⏳ Kickoff 00:30 WIB: Villarreal vs Real Sociedad</title>
+    <desc lang="id">🏆 Kompetisi: LaLiga
+⚔️ Pertandingan: Villarreal vs Real Sociedad
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206003000 +0700" stop="20261206040000 +0700" channel="od_mm-own-180c9084d4_s1">
+    <title lang="id">Villarreal vs Real Sociedad</title>
+    <title>Villarreal vs Real Sociedad</title>
+    <desc lang="id">🏆 Kompetisi: LaLiga
+⚔️ Pertandingan: Villarreal vs Real Sociedad
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206003000 +0700" channel="od_mm-own-180c9084d4_s2">
+    <title lang="id">⏳ Kickoff 00:30 WIB: Villarreal vs Real Sociedad</title>
+    <title>⏳ Kickoff 00:30 WIB: Villarreal vs Real Sociedad</title>
+    <desc lang="id">🏆 Kompetisi: LaLiga
+⚔️ Pertandingan: Villarreal vs Real Sociedad
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S2] - Beesport - ESPN Deportes</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206003000 +0700" stop="20261206040000 +0700" channel="od_mm-own-180c9084d4_s2">
+    <title lang="id">Villarreal vs Real Sociedad</title>
+    <title>Villarreal vs Real Sociedad</title>
+    <desc lang="id">🏆 Kompetisi: LaLiga
+⚔️ Pertandingan: Villarreal vs Real Sociedad
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S2] - Beesport - ESPN Deportes</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/esp.1/401882777.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206004500 +0700" channel="od_mm-own-5e0a661434_s1">
+    <title lang="id">⏳ Kickoff 00:45 WIB: Sparta Rotterdam vs NEC Nijmegen</title>
+    <title>⏳ Kickoff 00:45 WIB: Sparta Rotterdam vs NEC Nijmegen</title>
+    <desc lang="id">🏆 Kompetisi: Eredivisie
+⚔️ Pertandingan: Sparta Rotterdam vs NEC Nijmegen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206004500 +0700" stop="20261206041500 +0700" channel="od_mm-own-5e0a661434_s1">
+    <title lang="id">Sparta Rotterdam vs NEC Nijmegen</title>
+    <title>Sparta Rotterdam vs NEC Nijmegen</title>
+    <desc lang="id">🏆 Kompetisi: Eredivisie
+⚔️ Pertandingan: Sparta Rotterdam vs NEC Nijmegen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206004500 +0700" channel="od_mm-own-5e0a661434_s2">
+    <title lang="id">⏳ Kickoff 00:45 WIB: Sparta Rotterdam vs NEC Nijmegen</title>
+    <title>⏳ Kickoff 00:45 WIB: Sparta Rotterdam vs NEC Nijmegen</title>
+    <desc lang="id">🏆 Kompetisi: Eredivisie
+⚔️ Pertandingan: Sparta Rotterdam vs NEC Nijmegen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S2] - Beesport - NL ESPN 3</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206004500 +0700" stop="20261206041500 +0700" channel="od_mm-own-5e0a661434_s2">
+    <title lang="id">Sparta Rotterdam vs NEC Nijmegen</title>
+    <title>Sparta Rotterdam vs NEC Nijmegen</title>
+    <desc lang="id">🏆 Kompetisi: Eredivisie
+⚔️ Pertandingan: Sparta Rotterdam vs NEC Nijmegen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S2] - Beesport - NL ESPN 3</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/ned.1/401875523.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206010000 +0700" channel="od_espn-401909497_s1">
+    <title lang="id">⏳ Kickoff 01:00 WIB: Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <title>⏳ Kickoff 01:00 WIB: Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Creighton Bluejays vs Nebraska Cornhuskers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206010000 +0700" stop="20261206043000 +0700" channel="od_espn-401909497_s1">
+    <title lang="id">Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <title>Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Creighton Bluejays vs Nebraska Cornhuskers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206010000 +0700" channel="od_espn-401909497_s2">
+    <title lang="id">⏳ Kickoff 01:00 WIB: Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <title>⏳ Kickoff 01:00 WIB: Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Creighton Bluejays vs Nebraska Cornhuskers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | TNT EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </programme>
+  <programme start="20261206010000 +0700" stop="20261206043000 +0700" channel="od_espn-401909497_s2">
+    <title lang="id">Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <title>Creighton Bluejays vs Nebraska Cornhuskers</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Creighton Bluejays vs Nebraska Cornhuskers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | TNT EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/mens-college-basketball/401909497.jpg?v=3nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206010000 +0700" channel="od_espn-401892859_s1">
+    <title lang="id">⏳ Kickoff 01:00 WIB: Boston Bruins vs Detroit Red Wings</title>
+    <title>⏳ Kickoff 01:00 WIB: Boston Bruins vs Detroit Red Wings</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Boston Bruins vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
+  </programme>
+  <programme start="20261206010000 +0700" stop="20261206043000 +0700" channel="od_espn-401892859_s1">
+    <title lang="id">Boston Bruins vs Detroit Red Wings</title>
+    <title>Boston Bruins vs Detroit Red Wings</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Boston Bruins vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
+  </programme>
+  <programme start="20261205213412 +0700" stop="20261206010000 +0700" channel="od_espn-401892859_s2">
+    <title lang="id">⏳ Kickoff 01:00 WIB: Boston Bruins vs Detroit Red Wings</title>
+    <title>⏳ Kickoff 01:00 WIB: Boston Bruins vs Detroit Red Wings</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Boston Bruins vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | NESN EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
+  </programme>
+  <programme start="20261206010000 +0700" stop="20261206043000 +0700" channel="od_espn-401892859_s2">
+    <title lang="id">Boston Bruins vs Detroit Red Wings</title>
+    <title>Boston Bruins vs Detroit Red Wings</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Boston Bruins vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | NESN EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="/img/cards/nhl/401892859.jpg?v=spl2nf" />
   </programme>
   <programme start="20261205000000 +0700" stop="20261206000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network</title>
