@@ -458,10 +458,10 @@ def generate_consolidated_playlist():
         coffee_logo = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png"
         
         output_lines.append(f'#EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="{tg_logo}" group-title="📢 INFO",📢 Gabung Telegram: t.me/CloudstreamXR')
-        output_lines.append("https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.mp4")
+        output_lines.append("https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.m3u8")
         
         output_lines.append(f'#EXTINF:-1 tvg-id="xr3ed-coffee" tvg-name="☕ Traktir Kopi: lynk.id/xr3ed" tvg-logo="{coffee_logo}" group-title="📢 INFO",☕ Traktir Kopi: lynk.id/xr3ed')
-        output_lines.append("https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.mp4")
+        output_lines.append("https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.m3u8")
         total_streams += 2
 
     # --- EXECUTE IN CATEGORY ORDER WITH TEXT EMOJIS ONLY (NO BADGES) ---

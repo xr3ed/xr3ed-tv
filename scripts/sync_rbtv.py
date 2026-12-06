@@ -68,9 +68,9 @@ GROUP_INDO = "🇮🇩 Indonesia"
 GROUP_LIVE = "🔴 Live Event"
 GROUP_UPCOMING = "⏳ Upcoming Event"
 
-TG_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.mp4"
+TG_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.m3u8"
 TG_LOGO = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png"
-COFFEE_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.mp4"
+COFFEE_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.m3u8"
 COFFEE_LOGO = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png"
 
 SPORT_NAMES = {
