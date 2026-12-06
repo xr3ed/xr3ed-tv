@@ -79,6 +79,9 @@ jobs:
           WORKER_AUTH_KEY: ${{ secrets.WORKER_AUTH_KEY }}
           RBTV_OUTPUT: 'xr3edtv-liveevent2.m3u'
         run: |
+          if [ -n "${RBTV_RESOLVER_URL}" ]; then
+            curl -fsS --max-time 8 "${RBTV_RESOLVER_URL%/}/health" >/dev/null || true
+          fi
           python scripts/sync_rbtv.py
 
       - name: Sync Live Event 3 Playlist
