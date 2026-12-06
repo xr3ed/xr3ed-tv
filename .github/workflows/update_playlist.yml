@@ -80,7 +80,13 @@ jobs:
           RBTV_OUTPUT: 'xr3edtv-liveevent2.m3u'
         run: |
           if [ -n "${RBTV_RESOLVER_URL}" ]; then
-            curl -fsS --max-time 8 "${RBTV_RESOLVER_URL%/}/health" >/dev/null || true
+            IFS=',' read -ra RESOLVERS <<< "${RBTV_RESOLVER_URL}"
+            for u in "${RESOLVERS[@]}"; do
+              u_clean="${u// /}"
+              if [[ "$u_clean" == *"onrender.com"* ]]; then
+                curl -fsS --max-time 8 "${u_clean%/}/health" >/dev/null || true
+              fi
+            done
           fi
           python scripts/sync_rbtv.py
 

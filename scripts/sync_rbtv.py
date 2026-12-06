@@ -55,7 +55,9 @@ RBTV_PATH_DETAIL = clean_env(os.environ.get('RBTV_PATH_DETAIL', ''))
 RBTV_USER_AGENT = clean_env(os.environ.get('RBTV_USER_AGENT', ''))
 RBTV_STREAM_REFERER = clean_env(os.environ.get('RBTV_STREAM_REFERER', ''))
 RBTV_POSTER_URL = clean_env(os.environ.get('RBTV_POSTER_URL', ''))
-RBTV_RESOLVER_URL = clean_env(os.environ.get('RBTV_RESOLVER_URL', '')).rstrip('/')
+RBTV_RESOLVER_RAW = clean_env(os.environ.get('RBTV_RESOLVER_URL', ''))
+RBTV_RESOLVER_URLS = [u.strip().rstrip('/') for u in RBTV_RESOLVER_RAW.split(',') if u.strip()]
+RBTV_RESOLVER_URL = RBTV_RESOLVER_URLS[0] if RBTV_RESOLVER_URLS else ''
 WORKER_AUTH_KEY = clean_env(os.environ.get('WORKER_AUTH_KEY', ''))
 OUTPUT_FILE = clean_env(os.environ.get('RBTV_OUTPUT', 'xr3edtv-liveevent2.m3u')) or 'xr3edtv-liveevent2.m3u'
 
@@ -869,10 +871,17 @@ def main():
             if RBTV_USER_AGENT:
                 m3u_lines.append(f"#EXTVLCOPT:http-user-agent={RBTV_USER_AGENT}")
 
-            # Token enkripsi untuk worker resolver
+            # Token enkripsi untuk worker resolver (round-robin deterministik lintas multi-akun)
             token_payload = f"{m['id']}:{m['sport']}"
             enc_token = encrypt_match_id(token_payload, WORKER_AUTH_KEY)
-            resolver_base = RBTV_RESOLVER_URL
+            if RBTV_RESOLVER_URLS:
+                try:
+                    match_num = int(str(m['id']))
+                except Exception:
+                    match_num = sum(ord(ch) for ch in str(m['id']))
+                resolver_base = RBTV_RESOLVER_URLS[(match_num + s_idx) % len(RBTV_RESOLVER_URLS)]
+            else:
+                resolver_base = ''
             stream_url = f"{resolver_base}/live/{enc_token}.m3u8?s={s_idx}"
             m3u_lines.append(stream_url)
             m3u_lines.append("")
