@@ -837,6 +837,20 @@ def main():
 
     now_dt = datetime.now(WIB)
 
+    # Filter resolver yang sehat (/health == 200) agar akun yang kena limit 429 otomatis dilewati
+    active_resolvers = []
+    for base in RBTV_RESOLVER_URLS:
+        try:
+            req = urllib.request.Request(f"{base}/health", headers={'User-Agent': RBTV_USER_AGENT or 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=4) as r:
+                if r.status == 200:
+                    active_resolvers.append(base)
+        except Exception:
+            pass
+    if not active_resolvers:
+        active_resolvers = list(RBTV_RESOLVER_URLS)
+    log(f"Resolver aktif ({len(active_resolvers)}/{len(RBTV_RESOLVER_URLS)}): {active_resolvers}")
+
     def render_match(m, group_name):
         if m['time'] > 0:
             match_dt = datetime.fromtimestamp(m['time'] / 1000, tz=WIB)
@@ -874,12 +888,12 @@ def main():
             # Token enkripsi untuk worker resolver (round-robin deterministik lintas multi-akun)
             token_payload = f"{m['id']}:{m['sport']}"
             enc_token = encrypt_match_id(token_payload, WORKER_AUTH_KEY)
-            if RBTV_RESOLVER_URLS:
+            if active_resolvers:
                 try:
                     match_num = int(str(m['id']))
                 except Exception:
                     match_num = sum(ord(ch) for ch in str(m['id']))
-                resolver_base = RBTV_RESOLVER_URLS[(match_num + s_idx) % len(RBTV_RESOLVER_URLS)]
+                resolver_base = active_resolvers[(match_num + s_idx) % len(active_resolvers)]
             else:
                 resolver_base = ''
             stream_url = f"{resolver_base}/live/{enc_token}.m3u8?s={s_idx}"
