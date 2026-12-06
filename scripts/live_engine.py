@@ -75,9 +75,9 @@ LIVEEVENT_SRC_URL = clean_env(os.environ.get('LIVEEVENT_SRC_URL', '')).rstrip('/
 LIVEEVENT_REF_URL = clean_env(os.environ.get('LIVEEVENT_REF_URL', '')).rstrip('/')
 LIVEEVENT_CDN_BASE = clean_env(os.environ.get('LIVEEVENT_CDN_BASE', '')).rstrip('/')
 
-TG_LINK = "https://t.me/CloudstreamXR"
+TG_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.mp4"
 TG_LOGO = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png"
-COFFEE_LINK = "https://lynk.id/xr3ed"
+COFFEE_LINK = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.mp4"
 COFFEE_LOGO = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png"
 
 GROUP_INFO = "📢 INFO"
