@@ -55,11 +55,6 @@
     <display-name>🔴 [S2] Fiorentina vs Cagliari</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/h-HS2cEVCwMJZFSlwYeWmA_96x96.png" />
   </channel>
-  <channel id="kltra_3dbcdc28-444c-42af-88be-6087334_s1">
-    <display-name lang="id">🔴 [S1] Rodez Aveyron vs Stade Reims</display-name>
-    <display-name>🔴 [S1] Rodez Aveyron vs Stade Reims</display-name>
-    <icon src="https://s.312977.com/7fa1ef6d27e8404c5a4c0756dcb13a98.png" />
-  </channel>
   <channel id="od_mm-own-47547b1d52_s1">
     <display-name lang="id">🔴 [S1] Guiseley vs Notts County</display-name>
     <display-name>🔴 [S1] Guiseley vs Notts County</display-name>
@@ -70,15 +65,20 @@
     <display-name>🔴 [S2] Guiseley vs Notts County</display-name>
     <icon src="https://damitv.st/img/cards/m/a37a8c73711888af.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="kltra_liveevents_44444111_s1">
+    <display-name lang="id">🔴 [S1] Ivan Kozachuk vs Denys Scherbak</display-name>
+    <display-name>🔴 [S1] Ivan Kozachuk vs Denys Scherbak</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_liveevents_44507733_s1">
     <display-name lang="id">🔴 [S1] Tomas Kanka vs Pavel Oplt</display-name>
     <display-name>🔴 [S1] Tomas Kanka vs Pavel Oplt</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44507899_s1">
-    <display-name lang="id">🔴 [S1] Alex Fuchs vs Henry Lessard</display-name>
-    <display-name>🔴 [S1] Alex Fuchs vs Henry Lessard</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
+  <channel id="kltra_liveevents_44507491_s1">
+    <display-name lang="id">🔴 [S1] Martin Kocvara vs Petr Wasik</display-name>
+    <display-name>🔴 [S1] Martin Kocvara vs Petr Wasik</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_liveevents_44463322_s1">
     <display-name lang="id">🔴 [S1] Kairrie Fu vs Kate Sharabura</display-name>
@@ -320,7 +320,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261208023643 +0700" stop="20261209043643 +0700" channel="xr3ed-telegram">
+  <programme start="20261208024153 +0700" stop="20261209044153 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -328,7 +328,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208023643 +0700" stop="20261209043643 +0700" channel="xr3ed-coffee">
+  <programme start="20261208024153 +0700" stop="20261209044153 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -365,7 +365,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sevilla vs Malaga
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/hCTs5EX3WjCMC5Jl3QE4Rw_96x96.png" />
   </programme>
@@ -435,17 +435,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/h-HS2cEVCwMJZFSlwYeWmA_96x96.png" />
   </programme>
-  <programme start="20261208024500 +0700" stop="20261208061500 +0700" channel="kltra_3dbcdc28-444c-42af-88be-6087334_s1">
-    <title lang="id">French Second Division • LIVE</title>
-    <title>French Second Division • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: French Second Division
-⚔️ Pertandingan: Rodez Aveyron vs Stade Reims
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: [S1] - Beesport - BEIN SPORTS 2</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/7fa1ef6d27e8404c5a4c0756dcb13a98.png" />
-  </programme>
   <programme start="20261208023000 +0700" stop="20261208060000 +0700" channel="od_mm-own-47547b1d52_s1">
     <title lang="id">FA Cup • LIVE</title>
     <title>FA Cup • LIVE</title>
@@ -468,6 +457,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/a37a8c73711888af.jpg?v=3nf.t4l" />
   </programme>
+  <programme start="20261208043000 +0700" stop="20261208080000 +0700" channel="kltra_liveevents_44444111_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Ivan Kozachuk vs Denys Scherbak
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 04:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
   <programme start="20261208043000 +0700" stop="20261208080000 +0700" channel="kltra_liveevents_44507733_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
@@ -479,16 +479,16 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261208043000 +0700" stop="20261208080000 +0700" channel="kltra_liveevents_44507899_s1">
-    <title lang="id">Men Columbus USA Hard • LIVE</title>
-    <title>Men Columbus USA Hard • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Columbus USA Hard
-⚔️ Pertandingan: Alex Fuchs vs Henry Lessard
+  <programme start="20261208042500 +0700" stop="20261208075500 +0700" channel="kltra_liveevents_44507491_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Martin Kocvara vs Petr Wasik
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 04:30 WIB
+⏰ Kickoff: 04:25 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261208035800 +0700" stop="20261208072800 +0700" channel="kltra_liveevents_44463322_s1">
     <title lang="id">Punta Cana Dominican Republic Clay • LIVE</title>
