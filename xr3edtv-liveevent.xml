@@ -50,15 +50,10 @@
     <display-name>🔴 [S2] Burgos vs Cadiz</display-name>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/1536.png?lm=1695651736" />
   </channel>
-  <channel id="kltra_58531572-a088-4e58-b0c6-6138862_s1">
-    <display-name lang="id">🔴 [S1] Safa Baku FK vs FK Neftchi Baku</display-name>
-    <display-name>🔴 [S1] Safa Baku FK vs FK Neftchi Baku</display-name>
-    <icon src="https://s.312977.com/data/1feb6765b797fa64b33d6c0b14b84179.png" />
-  </channel>
-  <channel id="kltra_669f3cb4-114e-456c-9845-0dcd381aba89_s1">
-    <display-name lang="id">🔴 [S1] Pakhtakor vs Tractor Sazi</display-name>
-    <display-name>🔴 [S1] Pakhtakor vs Tractor Sazi</display-name>
-    <icon src="https://tmssl.akamaized.net//images/wappen/head/3718.png?lm=1688479388" />
+  <channel id="kltra_liveevents_44472646_s1">
+    <display-name lang="id">🔴 [S1] Filip Sikora vs Petr Vicherek</display-name>
+    <display-name>🔴 [S1] Filip Sikora vs Petr Vicherek</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_liveevents_44443624_s1">
     <display-name lang="id">🔴 [S1] Oleksii Korobov vs Volodymyr Hainiuk</display-name>
@@ -69,6 +64,16 @@
     <display-name lang="id">🔴 [S1] KS Polonia Bytom SA vs Bruk Bet Termalica Nieciecza</display-name>
     <display-name>🔴 [S1] KS Polonia Bytom SA vs Bruk Bet Termalica Nieciecza</display-name>
     <icon src="https://s.312977.com/data/7df1669f74a175dad8b313670c7a46e1.png" />
+  </channel>
+  <channel id="kltra_liveevents_44443100_s1">
+    <display-name lang="id">🔴 [S1] Sergiy Kushnyrenko vs Serhii Balabei</display-name>
+    <display-name>🔴 [S1] Sergiy Kushnyrenko vs Serhii Balabei</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_44443251_s1">
+    <display-name lang="id">🔴 [S1] Karel Polak vs Marian Melisek</display-name>
+    <display-name>🔴 [S1] Karel Polak vs Marian Melisek</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_liveevents_44443932_s1">
     <display-name lang="id">🔴 [S1] Dmytro Derevynskyi vs Kostiantyn Hrynenko</display-name>
@@ -94,11 +99,6 @@
     <display-name lang="id">🔴 [S1] Khimki vs Barnaul Altayskiy Kray</display-name>
     <display-name>🔴 [S1] Khimki vs Barnaul Altayskiy Kray</display-name>
     <icon src="https://s.312977.com/data/fc9d13e3123d65e0ed1ad5c0fc05d16a.png" />
-  </channel>
-  <channel id="kltra_de78e3c9-d63e-491f-8a9a-6079896_s1">
-    <display-name lang="id">🔴 [S1] ACS Sepsi OSK Sfantu Gheorghe vs CS Hunedoara</display-name>
-    <display-name>🔴 [S1] ACS Sepsi OSK Sfantu Gheorghe vs CS Hunedoara</display-name>
-    <icon src="https://s.312977.com/data/4e326e3a01cd338cad6cc8dc584d8a40.png" />
   </channel>
   <channel id="od_tsdb-2482595_s1">
     <display-name lang="id">⏳ 08/12 00:00 [S1] Rijeka vs Lokomotiva Zagreb</display-name>
@@ -280,7 +280,12 @@
     <display-name>[S1] Fox League</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </channel>
-  <programme start="20261207214148 +0700" stop="20261208234148 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261207214701 +0700" stop="20261208234701 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +293,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207214148 +0700" stop="20261208234148 +0700" channel="xr3ed-coffee">
+  <programme start="20261207214701 +0700" stop="20261208234701 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -336,7 +341,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Al Quadisiya vs Al Shamal
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Beesport - NL ESPN 2</desc>
+📡 Jalur: [S2] - Beesport - NL ESPN 3</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/CsnZyxzmgLcVTJPH6sHXzQ_96x96.png" />
   </programme>
@@ -358,7 +363,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Al Wasl vs Al Ittihad
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Beesport - NL ESPN 2</desc>
     <category lang="id">Sports</category>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/16214.png?lm=1693343343" />
   </programme>
@@ -384,27 +389,16 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/1536.png?lm=1695651736" />
   </programme>
-  <programme start="20261207220000 +0700" stop="20261208013000 +0700" channel="kltra_58531572-a088-4e58-b0c6-6138862_s1">
-    <title lang="id">Azerbaijan Premier League • LIVE</title>
-    <title>Azerbaijan Premier League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Azerbaijan Premier League
-⚔️ Pertandingan: Safa Baku FK vs FK Neftchi Baku
+  <programme start="20261207234500 +0700" stop="20261208031500 +0700" channel="kltra_liveevents_44472646_s1">
+    <title lang="id">TT Cup • LIVE</title>
+    <title>TT Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: TT Cup
+⚔️ Pertandingan: Filip Sikora vs Petr Vicherek
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 22:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+⏰ Kickoff: 23:45 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/1feb6765b797fa64b33d6c0b14b84179.png" />
-  </programme>
-  <programme start="20261207204500 +0700" stop="20261208001500 +0700" channel="kltra_669f3cb4-114e-456c-9845-0dcd381aba89_s1">
-    <title lang="id">ACL Elite • LIVE</title>
-    <title>ACL Elite • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: AFC Champions League Elite
-⚔️ Pertandingan: Pakhtakor vs Tractor Sazi
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:45 WIB
-📡 Jalur: [S1] - Beesport - NL ESPN 3</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://tmssl.akamaized.net//images/wappen/head/3718.png?lm=1688479388" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207233500 +0700" stop="20261208030500 +0700" channel="kltra_liveevents_44443624_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
@@ -427,6 +421,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/7df1669f74a175dad8b313670c7a46e1.png" />
+  </programme>
+  <programme start="20261207233000 +0700" stop="20261208030000 +0700" channel="kltra_liveevents_44443100_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Sergiy Kushnyrenko vs Serhii Balabei
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261207233000 +0700" stop="20261208030000 +0700" channel="kltra_liveevents_44443251_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Karel Polak vs Marian Melisek
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207232500 +0700" stop="20261208025500 +0700" channel="kltra_liveevents_44443932_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
@@ -482,17 +498,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/fc9d13e3123d65e0ed1ad5c0fc05d16a.png" />
-  </programme>
-  <programme start="20261207220000 +0700" stop="20261208013000 +0700" channel="kltra_de78e3c9-d63e-491f-8a9a-6079896_s1">
-    <title lang="id">Romanian National Champ • LIVE</title>
-    <title>Romanian National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Romanian National Championship
-⚔️ Pertandingan: ACS Sepsi OSK Sfantu Gheorghe vs CS Hunedoara
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 22:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/4e326e3a01cd338cad6cc8dc584d8a40.png" />
   </programme>
   <programme start="20261208000000 +0700" stop="20261208033000 +0700" channel="od_tsdb-2482595_s1">
     <title lang="id">Croatian First Football League • Kickoff 00:00 WIB</title>
@@ -889,5 +894,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
