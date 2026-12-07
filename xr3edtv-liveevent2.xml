@@ -130,15 +130,15 @@
     <display-name>🔴 [S1] Panetolikos vs Atromitos Athens</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/25012a27dbe4348c4aae7cb2f083bcff.png!w80" />
   </channel>
-  <channel id="rbtv-4453943">
-    <display-name lang="id">🔴 [S1] Omonia Aradippou vs Aris</display-name>
-    <display-name>🔴 [S1] Omonia Aradippou vs Aris</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/641ce85ebde5c3751267d977283c9a73.png!w80" />
-  </channel>
   <channel id="rbtv-4461210">
     <display-name lang="id">🔴 [S1] Napredak vs Javor Ivanjica</display-name>
     <display-name>🔴 [S1] Napredak vs Javor Ivanjica</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/7d35c67da2b80a3092e25e784ce21762.png!w80" />
+  </channel>
+  <channel id="rbtv-4453943">
+    <display-name lang="id">🔴 [S1] Omonia Aradippou vs Aris</display-name>
+    <display-name>🔴 [S1] Omonia Aradippou vs Aris</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/641ce85ebde5c3751267d977283c9a73.png!w80" />
   </channel>
   <channel id="rbtv-2294586">
     <display-name lang="id">🔴 [S1] Zadar vs Mega Soccerbet</display-name>
@@ -275,7 +275,22 @@
     <display-name>⏳ 05:05 [S1] Molynes United vs Humble Lions</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png!w80" />
   </channel>
-  <programme start="20261207233653 +0700" stop="20261209013653 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2294597">
+    <display-name lang="id">⏳ 06:00 [S1] Virginia Military vs Christendom College</display-name>
+    <display-name>⏳ 06:00 [S1] Virginia Military vs Christendom College</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png!w80" />
+  </channel>
+  <channel id="rbtv-2294598">
+    <display-name lang="id">⏳ 06:00 [S1] West Point vs york college (new york)</display-name>
+    <display-name>⏳ 06:00 [S1] West Point vs york college (new york)</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/1b93c1eb1ded4f36a05ee726dd263b0e.png!w80" />
+  </channel>
+  <channel id="rbtv-2297044">
+    <display-name lang="id">⏳ 06:00 [S1] Massachusetts Women vs Holy Cross Women</display-name>
+    <display-name>⏳ 06:00 [S1] Massachusetts Women vs Holy Cross Women</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6b878f2b0b8056eb8f1fd69d9735b388.png!w80" />
+  </channel>
+  <programme start="20261207234214 +0700" stop="20261209014214 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -283,7 +298,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207233653 +0700" stop="20261209013653 +0700" channel="xr3ed-coffee">
+  <programme start="20261207234214 +0700" stop="20261209014214 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -364,7 +379,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Al Hilal vs Al Ain
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:15 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 6 Server (Auto-Failover)</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/07a555616afab7be32e00150eacf4197.png!w80" />
   </programme>
@@ -555,17 +570,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/25012a27dbe4348c4aae7cb2f083bcff.png!w80" />
   </programme>
-  <programme start="20261208000000 +0700" stop="20261208033000 +0700" channel="rbtv-4453943">
-    <title lang="id">Divisi Satu Siprus • LIVE</title>
-    <title>Divisi Satu Siprus • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Divisi Satu Siprus (Sepak Bola)
-⚽ Pertandingan: Omonia Aradippou vs Aris
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/641ce85ebde5c3751267d977283c9a73.png!w80" />
-  </programme>
   <programme start="20261208000000 +0700" stop="20261208033000 +0700" channel="rbtv-4461210">
     <title lang="id">Prva Liga Serbia • LIVE</title>
     <title>Prva Liga Serbia • LIVE</title>
@@ -576,6 +580,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/7d35c67da2b80a3092e25e784ce21762.png!w80" />
+  </programme>
+  <programme start="20261208000000 +0700" stop="20261208033000 +0700" channel="rbtv-4453943">
+    <title lang="id">Divisi Satu Siprus • LIVE</title>
+    <title>Divisi Satu Siprus • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Divisi Satu Siprus (Sepak Bola)
+⚽ Pertandingan: Omonia Aradippou vs Aris
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/641ce85ebde5c3751267d977283c9a73.png!w80" />
   </programme>
   <programme start="20261208010000 +0700" stop="20261208043000 +0700" channel="rbtv-2294586">
     <title lang="id">AdmiralBet ABA League • LIVE</title>
@@ -654,7 +669,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261207183000 +0700" stop="20261208050653 +0700" channel="rbtv-2293894">
+  <programme start="20261207183000 +0700" stop="20261208051214 +0700" channel="rbtv-2293894">
     <title lang="id">ODI Series South Africa vs Bangladesh • LIVE</title>
     <title>ODI Series South Africa vs Bangladesh • LIVE</title>
     <desc lang="id">🏆 Kompetisi: ODI Series South Africa vs Bangladesh (Kriket)
@@ -873,5 +888,38 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png!w80" />
+  </programme>
+  <programme start="20261208060000 +0700" stop="20261208093000 +0700" channel="rbtv-2294597">
+    <title lang="id">NCAA • Kickoff 06:00 WIB</title>
+    <title>NCAA • Kickoff 06:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NCAA (Basket)
+⚽ Pertandingan: Virginia Military vs Christendom College
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png!w80" />
+  </programme>
+  <programme start="20261208060000 +0700" stop="20261208093000 +0700" channel="rbtv-2294598">
+    <title lang="id">NCAA • Kickoff 06:00 WIB</title>
+    <title>NCAA • Kickoff 06:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NCAA (Basket)
+⚽ Pertandingan: West Point vs york college (new york)
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/1b93c1eb1ded4f36a05ee726dd263b0e.png!w80" />
+  </programme>
+  <programme start="20261208060000 +0700" stop="20261208093000 +0700" channel="rbtv-2297044">
+    <title lang="id">Women's National Collegiate Athletic Association • Kickoff 06:00 WIB</title>
+    <title>Women's National Collegiate Athletic Association • Kickoff 06:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Women's National Collegiate Athletic Association (Basket)
+⚽ Pertandingan: Massachusetts Women vs Holy Cross Women
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6b878f2b0b8056eb8f1fd69d9735b388.png!w80" />
   </programme>
 </tv>
