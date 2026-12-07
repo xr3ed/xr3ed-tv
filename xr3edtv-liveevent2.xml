@@ -35,6 +35,11 @@
     <display-name>🔴 [S1] Molynes United vs Humble Lions</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png!w80" />
   </channel>
+  <channel id="rbtv-2294609">
+    <display-name lang="id">🔴 [S1] Indiana Pacers vs Miami Heat</display-name>
+    <display-name>🔴 [S1] Indiana Pacers vs Miami Heat</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
+  </channel>
   <channel id="rbtv-2295974">
     <display-name lang="id">🔴 [S1] Panama vs Costa Rica</display-name>
     <display-name>🔴 [S1] Panama vs Costa Rica</display-name>
@@ -109,11 +114,6 @@
     <display-name lang="id">⏳ 07:00 [S1] Louisiana Lafayette vs Penn</display-name>
     <display-name>⏳ 07:00 [S1] Louisiana Lafayette vs Penn</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/64e71c355402efe2a9d895c3262aa790.gif!w80" />
-  </channel>
-  <channel id="rbtv-2294609">
-    <display-name lang="id">⏳ 07:00 [S1] Indiana Pacers vs Miami Heat</display-name>
-    <display-name>⏳ 07:00 [S1] Indiana Pacers vs Miami Heat</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
   </channel>
   <channel id="rbtv-2294677">
     <display-name lang="id">⏳ 07:00 [S1] Tampa Bay Lightning vs Columbus Blue Jackets</display-name>
@@ -195,7 +195,12 @@
     <display-name>⏳ 09:00 [S1] Montana State vs West Coast Baptist</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/03e7f7fe111143c7abbf378c19245b44.png!w80" />
   </channel>
-  <programme start="20261208045146 +0700" stop="20261209065146 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2296640">
+    <display-name lang="id">⏳ 09:00 [S1] Mexico vs Nicaragua</display-name>
+    <display-name>⏳ 09:00 [S1] Mexico vs Nicaragua</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
+  </channel>
+  <programme start="20261208045641 +0700" stop="20261209065641 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -203,7 +208,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208045146 +0700" stop="20261209065146 +0700" channel="xr3ed-coffee">
+  <programme start="20261208045641 +0700" stop="20261209065641 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -265,6 +270,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png!w80" />
+  </programme>
+  <programme start="20261208062641 +0700" stop="20261208103000 +0700" channel="rbtv-2294609">
+    <title lang="id">NBA • LIVE</title>
+    <title>NBA • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NBA (Basket)
+⚽ Pertandingan: Indiana Pacers vs Miami Heat
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 07:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
   </programme>
   <programme start="20261208063000 +0700" stop="20261208100000 +0700" channel="rbtv-2295974">
     <title lang="id">FIBA U16 AmeriCup 2027 Centrobasket Qualifiers | Group Phase • LIVE</title>
@@ -332,7 +348,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Motorsport</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/motorsport.png" />
   </programme>
-  <programme start="20261208030000 +0700" stop="20261208102146 +0700" channel="rbtv-2295969">
+  <programme start="20261208030000 +0700" stop="20261208102641 +0700" channel="rbtv-2295969">
     <title lang="id">Liga U • LIVE</title>
     <title>Liga U • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Liga U (Basket)
@@ -430,17 +446,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/64e71c355402efe2a9d895c3262aa790.gif!w80" />
-  </programme>
-  <programme start="20261208070000 +0700" stop="20261208103000 +0700" channel="rbtv-2294609">
-    <title lang="id">NBA • Kickoff 07:00 WIB</title>
-    <title>NBA • Kickoff 07:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NBA (Basket)
-⚽ Pertandingan: Indiana Pacers vs Miami Heat
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
   </programme>
   <programme start="20261208070000 +0700" stop="20261208103000 +0700" channel="rbtv-2294677">
     <title lang="id">National Hockey League • Kickoff 07:00 WIB</title>
@@ -617,5 +622,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/03e7f7fe111143c7abbf378c19245b44.png!w80" />
+  </programme>
+  <programme start="20261208090000 +0700" stop="20261208123000 +0700" channel="rbtv-2296640">
+    <title lang="id">FIBA U16 AmeriCup 2027 Centrobasket Qualifiers | Group Phase • Kickoff 09:00 WIB</title>
+    <title>FIBA U16 AmeriCup 2027 Centrobasket Qualifiers | Group Phase • Kickoff 09:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: FIBA U16 AmeriCup 2027 Centrobasket Qualifiers | Group Phase (Basket)
+⚽ Pertandingan: Mexico vs Nicaragua
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 09:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
 </tv>
