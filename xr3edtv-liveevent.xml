@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_liveevents_44474525_s1">
+    <display-name lang="id">🔴 [S1] Michal Makara vs Vojtech Grubr</display-name>
+    <display-name>🔴 [S1] Michal Makara vs Vojtech Grubr</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_liveevents_44443368_s1">
     <display-name lang="id">🔴 [S1] Pavlo Melnichuk vs Volodymyr Dunas</display-name>
     <display-name>🔴 [S1] Pavlo Melnichuk vs Volodymyr Dunas</display-name>
@@ -20,20 +25,15 @@
     <display-name>🔴 [S1] Olha Melnik vs Uliana Dronova</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44443948_s1">
-    <display-name lang="id">🔴 [S1] Oleksandr Lyman vs Oleksandr Syksa</display-name>
-    <display-name>🔴 [S1] Oleksandr Lyman vs Oleksandr Syksa</display-name>
+  <channel id="kltra_liveevents_44443095_s1">
+    <display-name lang="id">🔴 [S1] Serhii Honcharenko vs Anatoliy Lysyi</display-name>
+    <display-name>🔴 [S1] Serhii Honcharenko vs Anatoliy Lysyi</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_85cfef6a-ab42-401b-9759-6160343_s1">
     <display-name lang="id">🔴 [S1] San Beda Red Lions vs JRU Heavy Bombers</display-name>
     <display-name>🔴 [S1] San Beda Red Lions vs JRU Heavy Bombers</display-name>
     <icon src="https://s.312977.com/data/7c1975e319fb31612f101256be4909e0.png" />
-  </channel>
-  <channel id="kltra_liveevents_44473118_s1">
-    <display-name lang="id">🔴 [S1] Saphire-Pro (w) vs Granat-Pro (w)</display-name>
-    <display-name>🔴 [S1] Saphire-Pro (w) vs Granat-Pro (w)</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="od_tsdb-2546702_s1">
     <display-name lang="id">⏳ 17:30 [S1] Araz-Naxçıvan vs Qarabağ</display-name>
@@ -205,10 +205,20 @@
     <display-name>[S1] Fox Footy</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
   </channel>
+  <channel id="od_247-247-willow_s1">
+    <display-name lang="id">[S1] Willow</display-name>
+    <display-name>[S1] Willow</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
   <channel id="od_247-247-fox-cricket_s1">
     <display-name lang="id">[S1] Fox Cricket</display-name>
     <display-name>[S1] Fox Cricket</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </channel>
+  <channel id="od_247-nhl-network-29780_s1">
+    <display-name lang="id">[S1] NHL Network</display-name>
+    <display-name>[S1] NHL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </channel>
   <channel id="od_247-247-fox-league_s1">
     <display-name lang="id">[S1] Fox League</display-name>
@@ -220,7 +230,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261207144153 +0700" stop="20261208164153 +0700" channel="xr3ed-telegram">
+  <programme start="20261207144646 +0700" stop="20261208164646 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -228,13 +238,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207144153 +0700" stop="20261208164153 +0700" channel="xr3ed-coffee">
+  <programme start="20261207144646 +0700" stop="20261208164646 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261207164000 +0700" stop="20261207201000 +0700" channel="kltra_liveevents_44474525_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Michal Makara vs Vojtech Grubr
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:40 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207163500 +0700" stop="20261207200500 +0700" channel="kltra_liveevents_44443368_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
@@ -258,11 +279,11 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261207163000 +0700" stop="20261207200000 +0700" channel="kltra_liveevents_44443948_s1">
+  <programme start="20261207163000 +0700" stop="20261207200000 +0700" channel="kltra_liveevents_44443095_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Oleksandr Lyman vs Oleksandr Syksa
+⚔️ Pertandingan: Serhii Honcharenko vs Anatoliy Lysyi
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 16:30 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
@@ -279,17 +300,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/7c1975e319fb31612f101256be4909e0.png" />
-  </programme>
-  <programme start="20261207154500 +0700" stop="20261207191500 +0700" channel="kltra_liveevents_44473118_s1">
-    <title lang="id">Women Pro League • LIVE</title>
-    <title>Women Pro League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Women Pro League
-⚔️ Pertandingan: Saphire-Pro (w) vs Granat-Pro (w)
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:45 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261207173000 +0700" stop="20261207210000 +0700" channel="od_tsdb-2546702_s1">
     <title lang="id">Azerbaijani Premier League • Kickoff 17:30 WIB</title>
@@ -665,6 +675,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
   </programme>
+  <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-247-willow_s1">
+    <title lang="id">Willow • 24/7 Sports</title>
+    <title>Willow • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Willow
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </programme>
   <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-247-fox-cricket_s1">
     <title lang="id">Fox Cricket • 24/7 Sports</title>
     <title>Fox Cricket • 24/7 Sports</title>
@@ -675,6 +696,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-nhl-network-29780_s1">
+    <title lang="id">NHL Network • 24/7 Sports</title>
+    <title>NHL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Ice Hockey
+⚔️ Pertandingan: NHL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </programme>
   <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-247-fox-league_s1">
     <title lang="id">Fox League • 24/7 Sports</title>
