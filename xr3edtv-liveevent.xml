@@ -10,6 +10,16 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_liveevents_44443367_s1">
+    <display-name lang="id">🔴 [S1] Viktor Sydorchuk vs Mykhailo Senyk</display-name>
+    <display-name>🔴 [S1] Viktor Sydorchuk vs Mykhailo Senyk</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_44439645_s1">
+    <display-name lang="id">🔴 [S1] Alina Kurtenko vs Olha Kolbasenko</display-name>
+    <display-name>🔴 [S1] Alina Kurtenko vs Olha Kolbasenko</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_85cfef6a-ab42-401b-9759-6160343_s1">
     <display-name lang="id">🔴 [S1] San Beda Red Lions vs JRU Heavy Bombers</display-name>
     <display-name>🔴 [S1] San Beda Red Lions vs JRU Heavy Bombers</display-name>
@@ -35,11 +45,6 @@
     <display-name>🔴 [S1] Oleh Kurylenko vs Dmitry Kuzmenko</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44447957_s1">
-    <display-name lang="id">🔴 [S1] Mykhailo Vivatenko vs Yuri Shcherbak</display-name>
-    <display-name>🔴 [S1] Mykhailo Vivatenko vs Yuri Shcherbak</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_liveevents_44443500_s1">
     <display-name lang="id">🔴 [S1] Oleksandr Mytsyk vs Eduard Populovskyi</display-name>
     <display-name>🔴 [S1] Oleksandr Mytsyk vs Eduard Populovskyi</display-name>
@@ -49,11 +54,6 @@
     <display-name lang="id">🔴 [S1] Saphire-Pro (w) vs Granat-Pro (w)</display-name>
     <display-name>🔴 [S1] Saphire-Pro (w) vs Granat-Pro (w)</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="kltra_liveevents_44469749_s1">
-    <display-name lang="id">🔴 [S1] Yash Chaurasia vs Deepak Anantharamu</display-name>
-    <display-name>🔴 [S1] Yash Chaurasia vs Deepak Anantharamu</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
   </channel>
   <channel id="od_tsdb-2546702_s1">
     <display-name lang="id">⏳ 17:30 [S1] Araz-Naxçıvan vs Qarabağ</display-name>
@@ -250,7 +250,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261207140656 +0700" stop="20261208160656 +0700" channel="xr3ed-telegram">
+  <programme start="20261207141150 +0700" stop="20261208161150 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -258,13 +258,35 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207140656 +0700" stop="20261208160656 +0700" channel="xr3ed-coffee">
+  <programme start="20261207141150 +0700" stop="20261208161150 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261207160500 +0700" stop="20261207193500 +0700" channel="kltra_liveevents_44443367_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Viktor Sydorchuk vs Mykhailo Senyk
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:05 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261207160500 +0700" stop="20261207193500 +0700" channel="kltra_liveevents_44439645_s1">
+    <title lang="id">Women Setka Cup • LIVE</title>
+    <title>Women Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Women Setka Cup
+⚔️ Pertandingan: Alina Kurtenko vs Olha Kolbasenko
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:05 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207160000 +0700" stop="20261207193000 +0700" channel="kltra_85cfef6a-ab42-401b-9759-6160343_s1">
     <title lang="id">Philippines NCAA • LIVE</title>
@@ -321,17 +343,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261207155500 +0700" stop="20261207192500 +0700" channel="kltra_liveevents_44447957_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Mykhailo Vivatenko vs Yuri Shcherbak
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:55 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261207155000 +0700" stop="20261207192000 +0700" channel="kltra_liveevents_44443500_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
@@ -353,17 +364,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261207141500 +0700" stop="20261207174500 +0700" channel="kltra_liveevents_44469749_s1">
-    <title lang="id">Men Bangalore India Hard • LIVE</title>
-    <title>Men Bangalore India Hard • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Bangalore India Hard
-⚔️ Pertandingan: Yash Chaurasia vs Deepak Anantharamu
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 14:15 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
   </programme>
   <programme start="20261207173000 +0700" stop="20261207210000 +0700" channel="od_tsdb-2546702_s1">
     <title lang="id">Azerbaijani Premier League • Kickoff 17:30 WIB</title>
