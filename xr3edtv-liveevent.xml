@@ -10,9 +10,14 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="kltra_liveevents_44474524_s1">
-    <display-name lang="id">🔴 [S1] Dobias Ladislav vs Volodymyr Burylov</display-name>
-    <display-name>🔴 [S1] Dobias Ladislav vs Volodymyr Burylov</display-name>
+  <channel id="kltra_liveevents_44443501_s1">
+    <display-name lang="id">🔴 [S1] Andrii Kurtenko vs Sergii Skhabitskiy</display-name>
+    <display-name>🔴 [S1] Andrii Kurtenko vs Sergii Skhabitskiy</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_44443817_s1">
+    <display-name lang="id">🔴 [S1] Zdenek Kuksa vs Filip Kubos</display-name>
+    <display-name>🔴 [S1] Zdenek Kuksa vs Filip Kubos</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_3016bedb-94eb-4d69-9097-6150206_s1">
@@ -39,11 +44,6 @@
     <display-name lang="id">🔴 [S1] Alvark Tokyo vs Altiri Chiba</display-name>
     <display-name>🔴 [S1] Alvark Tokyo vs Altiri Chiba</display-name>
     <icon src="https://s.312977.com/data/b25b7294f10c0ea33df44412868775ef.png" />
-  </channel>
-  <channel id="kltra_liveevents_44443351_s1">
-    <display-name lang="id">🔴 [S1] Viktor Sydorchuk vs Oleksii Kulbach</display-name>
-    <display-name>🔴 [S1] Viktor Sydorchuk vs Oleksii Kulbach</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_d5129117-0e2d-44df-b2a3-6193540_s1">
     <display-name lang="id">🔴 [S1] Shanghai Sharks (Res) vs Zhejiang Golden Bulls (Res)</display-name>
@@ -260,7 +260,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261207152150 +0700" stop="20261208172150 +0700" channel="xr3ed-telegram">
+  <programme start="20261207152658 +0700" stop="20261208172658 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +268,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207152150 +0700" stop="20261208172150 +0700" channel="xr3ed-coffee">
+  <programme start="20261207152658 +0700" stop="20261208172658 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -276,13 +276,24 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261207171000 +0700" stop="20261207204000 +0700" channel="kltra_liveevents_44474524_s1">
+  <programme start="20261207172000 +0700" stop="20261207205000 +0700" channel="kltra_liveevents_44443501_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Dobias Ladislav vs Volodymyr Burylov
+⚔️ Pertandingan: Andrii Kurtenko vs Sergii Skhabitskiy
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:10 WIB
+⏰ Kickoff: 17:20 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261207171500 +0700" stop="20261207204500 +0700" channel="kltra_liveevents_44443817_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Zdenek Kuksa vs Filip Kubos
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 17:15 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
@@ -341,17 +352,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/b25b7294f10c0ea33df44412868775ef.png" />
-  </programme>
-  <programme start="20261207170500 +0700" stop="20261207203500 +0700" channel="kltra_liveevents_44443351_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Viktor Sydorchuk vs Oleksii Kulbach
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207170000 +0700" stop="20261207203000 +0700" channel="kltra_d5129117-0e2d-44df-b2a3-6193540_s1">
     <title lang="id">Giai bong ro Phat trien Trung Quoc • LIVE</title>
