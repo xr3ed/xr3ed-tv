@@ -109,9 +109,14 @@ INDO_KEYWORDS = [
     "satya wacana", "bima perkasa", "proliga", "indonesia cup"
 ]
 
+_INDO_KW_REGEX = re.compile(
+    r'\b(?:' + '|'.join(re.escape(kw) for kw in INDO_KEYWORDS) + r')\b',
+    re.IGNORECASE
+)
+
 def is_indonesia_match(title: str, league: str = "", home: str = "", away: str = "") -> bool:
-    check = f"{title} {league} {home} {away}".lower()
-    return any(kw in check for kw in INDO_KEYWORDS)
+    check = f"{title} {league} {home} {away}"
+    return bool(_INDO_KW_REGEX.search(check))
 
 def log(msg):
     now_str = datetime.now(WIB).strftime('%H:%M:%S')
@@ -436,13 +441,10 @@ def get_channel_display_title(m: dict, server_idx: int, server: dict, now_dt: da
     league_clean = clean_league_name(league_raw) or league_raw or 'Sports'
 
     m_title = (m.get('title') or '').strip()
-    if league_clean.lower() == m_title.lower() or ' vs ' in league_clean.lower() or ' @ ' in league_clean.lower():
-        sport = (m.get('sport') or 'Sports').capitalize()
-        league_clean = sport
+    m_title_clean = re.sub(r'^\[[^\]]+\]\s*', '', m_title).strip() or m_title or league_clean
 
     if m.get('is_linear'):
-        raw_title = m.get('title') or league_clean
-        return f"{server_tag} {raw_title}".strip()
+        return f"{server_tag} {m_title_clean}".strip()
 
     time_label = ""
     if m.get('timestamp_ms', 0) > 0:
@@ -456,10 +458,11 @@ def get_channel_display_title(m: dict, server_idx: int, server: dict, now_dt: da
     else:
         time_label = "Upcoming"
 
+    # Opsi A: tampilkan nama tim/match ringkas di judul channel, detail liga masuk ke EPG XML
     if m.get('is_live'):
-        return f"🔴 {server_tag} {league_clean}".strip()
+        return f"🔴 {server_tag} {m_title_clean}".strip()
     else:
-        return f"⏳ {time_label} {server_tag} {league_clean}".strip()
+        return f"⏳ {time_label} {server_tag} {m_title_clean}".strip()
 
 def format_match_display(league: str, title: str) -> str:
     t = (title or '').strip()
@@ -567,6 +570,11 @@ def fetch_ondemand_matches() -> list:
         home_badge = (teams.get('home') or {}).get('badge', '') if isinstance(teams.get('home'), dict) else ''
         ppv_poster = m.get('ppvPoster') or ''
         logo = (raw_poster or ppv_poster or home_badge or '').strip()
+        if logo.startswith('/'):
+            base_ref = ONDEMAND_REFERER or ONDEMAND_API
+            if base_ref:
+                p_ref = urllib.parse.urlsplit(base_ref)
+                logo = f"{p_ref.scheme}://{p_ref.netloc}{logo}"
 
         status = (m.get('status') or 'upcoming').lower()
         starts_at = m.get('starts_at', 0) or 0
@@ -1007,8 +1015,10 @@ def fetch_kltra_matches() -> list:
                 now_epoch = time.time()
                 for k, v in c_data.items():
                     if isinstance(v, dict):
-                        if now_epoch - v.get('ts', 0) < 3.5 * 3600 and v.get('url'):
-                            cached_streams[k] = v['url']
+                        u_val = v.get('url') or ''
+                        ttl_limit = 900 if 'wmsAuthSign=' in u_val else 3.5 * 3600
+                        if now_epoch - v.get('ts', 0) < ttl_limit and u_val:
+                            cached_streams[k] = u_val
                     elif isinstance(v, str) and v.startswith('http'):
                         cached_streams[k] = v
         except Exception:
@@ -1033,7 +1043,7 @@ def fetch_kltra_matches() -> list:
         except Exception as e:
             log(f"Warning CDP resolver: {e}")
 
-    # Simpan & perbarui cache jika ada hasil resolver baru
+    # Simpan & perbarui cache (merge per item; jangan pakai wmsAuthSign kadaluarsa >15m)
     if resolved_worker_streams:
         now_epoch = time.time()
         to_save = {}
@@ -1041,6 +1051,7 @@ def fetch_kltra_matches() -> list:
             to_save[k] = {'url': u, 'ts': now_epoch}
         for k, u in cached_streams.items():
             if k not in to_save:
+                resolved_worker_streams[k] = u
                 to_save[k] = {'url': u, 'ts': now_epoch}
         try:
             with open(cache_stream_file, 'w', encoding='utf-8') as f:
@@ -1051,23 +1062,23 @@ def fetch_kltra_matches() -> list:
         log(f"Resolver 0 stream (geo-block runner?), menggunakan {len(cached_streams)} stream dari cache.")
         resolved_worker_streams.update(cached_streams)
 
-    # Fallback ekstra: jika cache kosong dan resolver 0 stream (misal CI runner US bersih),
-    # ekstrak stream yang masih aktif dari file xr3edtv-liveevent.m3u yang sudah ada di disk
-    if not resolved_worker_streams:
-        m3u_disk = os.path.normpath(os.path.join(script_dir, '..', 'xr3edtv-liveevent.m3u'))
-        if os.path.exists(m3u_disk):
-            try:
-                with open(m3u_disk, 'r', encoding='utf-8', errors='ignore') as f:
-                    disk_content = f.read()
-                matches_disk = re.findall(r'#EXTINF:[^\n]*tvg-id="kltra_liveevents_(\d+)_s1"[^\n]*\n(?:[^\n]*\n)*?(https?://\S+)', disk_content)
-                for eid, stream_url in matches_disk:
-                    clean_u = stream_url.strip()
-                    if '.m3u8' in clean_u and not clean_u.endswith('.html'):
-                        resolved_worker_streams[eid] = clean_u
-                if resolved_worker_streams:
-                    log(f"Mempertahankan {len(resolved_worker_streams)} stream Kltra valid dari file M3U disk.")
-            except Exception:
-                pass
+    # Fallback per-event: pertahankan stream non-expired dari disk M3U jika belum ter-resolve di run ini
+    m3u_disk = os.path.normpath(os.path.join(script_dir, '..', 'xr3edtv-liveevent.m3u'))
+    if os.path.exists(m3u_disk):
+        try:
+            with open(m3u_disk, 'r', encoding='utf-8', errors='ignore') as f:
+                disk_content = f.read()
+            matches_disk = re.findall(r'#EXTINF:[^\n]*tvg-id="kltra_liveevents_(\d+)_s1"[^\n]*\n(?:[^\n]*\n)*?(https?://\S+)', disk_content)
+            recovered = 0
+            for eid, stream_url in matches_disk:
+                clean_u = stream_url.strip()
+                if eid not in resolved_worker_streams and '.m3u8' in clean_u and not clean_u.endswith('.html') and 'wmsAuthSign=' not in clean_u:
+                    resolved_worker_streams[eid] = clean_u
+                    recovered += 1
+            if recovered:
+                log(f"Mempertahankan {recovered} stream Kltra valid tambahan dari file M3U disk.")
+        except Exception:
+            pass
 
     now_ms = int(time.time() * 1000)
     for it in worker_items:
@@ -1349,13 +1360,22 @@ def filter_and_rank_servers(matches_list: list, linear_channels: list, max_serve
     probe_targets = []
     seen_urls = set()
 
-    for m in matches_list + linear_channels:
+    for m in matches_list:
+        skip_worker = not m.get('is_live', False)
         for s in m.get('servers', []):
             u = s.get('url')
             if u and u not in seen_urls:
                 seen_urls.add(u)
-                if not is_worker_stream(u):
+                if not (skip_worker and is_worker_stream(u)):
                     probe_targets.append((u, s.get('referer'), s.get('playback_token')))
+
+    # Uji semua channel 24/7 (termasuk worker stream) agar channel mati 502 otomatis dibuang
+    for m in linear_channels:
+        for s in m.get('servers', []):
+            u = s.get('url')
+            if u and u not in seen_urls:
+                seen_urls.add(u)
+                probe_targets.append((u, s.get('referer'), s.get('playback_token')))
 
     log(f"Menguji keaktifan {len(probe_targets)} server upstream secara paralel...")
     probe_map = {}
@@ -1366,12 +1386,13 @@ def filter_and_rank_servers(matches_list: list, linear_channels: list, max_serve
                 url, alive, lat, spd_bonus = fut.result()
                 probe_map[url] = {'alive': alive, 'latency': lat, 'speed_bonus': spd_bonus}
 
-    # Worker HLS: Otomatis valid (bypass HTTP probe untuk hemat 100k kuota Cloudflare/hari)
-    for m in matches_list + linear_channels:
-        for s in m.get('servers', []):
-            u = s.get('url')
-            if u and is_worker_stream(u):
-                probe_map[u] = {'alive': True, 'latency': 30, 'speed_bonus': 30}
+    # Upcoming Worker HLS: tandai unverified (bukan alive=True) agar stream Beesport/Kltra yang hidup diprioritaskan ke [S1]
+    for m in matches_list:
+        if not m.get('is_live', False):
+            for s in m.get('servers', []):
+                u = s.get('url')
+                if u and is_worker_stream(u) and u not in probe_map:
+                    probe_map[u] = {'alive': False, 'unverified_worker': True, 'latency': 200, 'speed_bonus': 0}
 
     alive_total = sum(1 for v in probe_map.values() if v['alive'])
     dead_total = len(probe_map) - alive_total
@@ -1445,30 +1466,33 @@ def filter_and_rank_servers(matches_list: list, linear_channels: list, max_serve
                     return 'beesport'
                 return 'other'
 
-            # Server Utama: OnDemand Worker HLS atau best alive stream
+            # Server Utama: prioritas stream yang terbukti hidup (alive=True) sebelum worker upcoming
             alive_candidates = [x for x in scored_servers if x[1]]
-            if not alive_candidates:
-                # Jika probe gagal / timeout, pertahankan server teratas agar match tidak hilang
-                alive_candidates = list(scored_servers)
+            if not is_live:
+                # Untuk upcoming: gabungkan yang hidup di depan + worker OnDemand yang belum kickoff sebagai cadangan
+                unverified_cands = [x for x in scored_servers if not x[1] and probe_map.get(x[0]['url'], {}).get('unverified_worker')]
+                candidates = alive_candidates + unverified_cands
+            else:
+                candidates = alive_candidates
 
             def primary_sort_key(item):
-                s_obj = item[0]
+                s_obj, is_alive, _, score = item
                 src = detect_source(s_obj)
                 prio = {'ondemand': 0, 'kltra': 1, 'beesport': 2, 'other': 3}.get(src, 9)
-                return (prio, -item[3])
+                return (0 if is_alive else 1, prio, -score)
 
-            alive_candidates.sort(key=primary_sort_key)
-            primary_srv = alive_candidates[0][0] if alive_candidates else None
+            candidates.sort(key=primary_sort_key)
+            primary_srv = candidates[0][0] if candidates else None
 
             # Server Cadangan: Cross-provider failover (dari provider berbeda atau second best)
             backup_srv = None
-            if primary_srv and len(alive_candidates) > 1:
+            if primary_srv and len(candidates) > 1:
                 p_src = detect_source(primary_srv)
-                diff_src_cands = [x for x in alive_candidates[1:] if detect_source(x[0]) != p_src]
+                diff_src_cands = [x for x in candidates[1:] if detect_source(x[0]) != p_src]
                 if diff_src_cands:
                     backup_srv = diff_src_cands[0][0]
                 else:
-                    backup_srv = alive_candidates[1][0]
+                    backup_srv = candidates[1][0]
 
             chosen = []
             if primary_srv:
@@ -1487,8 +1511,6 @@ def filter_and_rank_servers(matches_list: list, linear_channels: list, max_serve
             p_info = probe_map.get(s['url'], {'alive': False})
             if p_info['alive']:
                 valid_s.append(s)
-        if not valid_s and servers:
-            valid_s = servers[:2]
         if valid_s:
             m['servers'] = valid_s[:2]
             filtered_linear.append(m)
@@ -1897,20 +1919,27 @@ def generate_liveevent_xml(merged_data: dict, max_upcoming: int = 25) -> str:
         )
 
         # Jika upcoming dan kickoff di masa depan, isi slot aktif sekarang agar TIDAK No EPG teleguide
+        league_disp = abbr_league or league
         if not is_live and not is_linear and start_dt > now_dt:
             pre_start_str = (now_dt - timedelta(hours=2)).strftime('%Y%m%d%H%M%S +0700')
+            pre_title = f"{league_disp} • Kickoff {kickoff_wib}"
             xml_lines.append(f'  <programme start="{pre_start_str}" stop="{start_str}" channel="{saxutils.escape(tvg_id)}">')
-            xml_lines.append(f'    <title lang="id">⏳ Kickoff {kickoff_wib}: {saxutils.escape(title)}</title>')
-            xml_lines.append(f'    <title>⏳ Kickoff {kickoff_wib}: {saxutils.escape(title)}</title>')
+            xml_lines.append(f'    <title lang="id">{saxutils.escape(pre_title)}</title>')
+            xml_lines.append(f'    <title>{saxutils.escape(pre_title)}</title>')
             xml_lines.append(f'    <desc lang="id">{saxutils.escape(desc_text)}</desc>')
             xml_lines.append(f'    <category lang="id">Sports</category>')
             if logo:
                 xml_lines.append(f'    <icon src="{saxutils.escape(logo)}" />')
             xml_lines.append('  </programme>')
+            main_epg_title = f"{league_disp} • LIVE {kickoff_wib}"
+        elif is_linear:
+            main_epg_title = f"{title} • 24/7 Sports"
+        else:
+            main_epg_title = f"{league_disp} • LIVE"
 
         xml_lines.append(f'  <programme start="{start_str}" stop="{stop_str}" channel="{saxutils.escape(tvg_id)}">')
-        xml_lines.append(f'    <title lang="id">{saxutils.escape(title)}</title>')
-        xml_lines.append(f'    <title>{saxutils.escape(title)}</title>')
+        xml_lines.append(f'    <title lang="id">{saxutils.escape(main_epg_title)}</title>')
+        xml_lines.append(f'    <title>{saxutils.escape(main_epg_title)}</title>')
         xml_lines.append(f'    <desc lang="id">{saxutils.escape(desc_text)}</desc>')
         xml_lines.append(f'    <category lang="id">Sports</category>')
         if logo:
