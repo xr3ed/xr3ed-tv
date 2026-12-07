@@ -490,7 +490,7 @@ def parse_all_matches():
 def generate_m3u_and_epg(matches: list, epg_filename: str = 'xr3edtv-liveevent3.xml') -> tuple[str, str]:
     now_dt = datetime.now(WIB)
     now_wib = now_dt.strftime('%Y-%m-%d %H:%M')
-    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_filename}?t={int(now_dt.timestamp())}"
+    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_filename}"
 
     epg_channels = []
     epg_programmes = []

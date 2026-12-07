@@ -1746,8 +1746,7 @@ def render_m3u_entry(grp_title: str, match: dict, server_idx: int, server: dict)
 def generate_liveevent_m3u(merged_data: dict, max_upcoming: int = 25) -> str:
     now_dt = datetime.now(WIB)
     now_str = now_dt.strftime('%Y-%m-%d %H:%M WIB')
-    ts_epoch = int(now_dt.timestamp())
-    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml?t={ts_epoch}"
+    epg_url = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml"
     lines = [
         f'#EXTM3U url-tvg="{epg_url}" x-tvg-url="{epg_url}"',
         f"# XR3ED LIVE SPORTS PLAYLIST — Updated: {now_str}",

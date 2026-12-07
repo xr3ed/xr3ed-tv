@@ -826,7 +826,7 @@ def main():
 
     now_dt = datetime.now(WIB)
     epg_file = os.path.splitext(OUTPUT_FILE)[0] + '.xml'
-    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_file}?t={int(now_dt.timestamp())}"
+    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_file}"
 
     epg_channels = []
     epg_programmes = []
