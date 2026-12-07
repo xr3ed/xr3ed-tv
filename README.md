@@ -9,7 +9,7 @@ Otomatisasi sinkronisasi playlist IPTV terlengkap yang menggabungkan **🔴 Siar
 - ⚽ **Live Sports Event Terdedikasi (`xr3edtv-liveevent.m3u`)**: Playlist siaran langsung olahraga multi-source dengan failover on-demand dan skor langsung.
 - ⚡ **Live Sports Event 2 (`xr3edtv-liveevent2.m3u`)**: Playlist olahraga RBTV+ dengan prioritas kategori Timnas/Klub Indonesia dan Cloudflare edge resolver.
 - 🌐 **Live Sports Event 3 (`xr3edtv-liveevent3.m3u`)**: Playlist siaran langsung olahraga direct HLS m3u8 (multi-server tanpa proxy) dengan kategori Indonesia, Live, dan Upcoming.
-- 🛰️ **Live TV & Sports Edge (`xr3ed-dtv.m3u`)**: Playlist TV Nasional, Olahraga, Blockbuster, Kids, News, dan Live Event aktif dengan Edge Worker resolver, pemilihan server hidup otomatis, dan dukungan `#KODIPROP` (ClearKey & Widevine).
+- 🛰️ **Live TV & Sports Edge (`xr3ed-dtv.m3u`)**: Playlist TV Nasional, Olahraga, Blockbuster, Kids, News, dan Live Event aktif dengan Edge Worker resolver, pemilihan server hidup otomatis, EPG XML lengkap (`xr3ed-dtv.xml`), poster bersih otomatis, serta dukungan `#KODIPROP` (ClearKey & Widevine).
 - 🔴 **Sinkronisasi Otomatis**: GitHub Actions workflow berjalan otomatis setiap 5 menit untuk memperbarui jadwal pertandingan dan token stream live terkini.
 - 📺 **TV Nasional & Internasional 24/7**: Channel TV Indonesia (RCTI, Trans, SCTV, Indosiar, TVRI, dll) dengan sistem cadangan `Server 1`, `Server 2`, `Server 3` dan logo resmi beresolusi tinggi.
 - ⚡ **Multi-Server & Anti-Duplikat**: Menggabungkan beberapa link sumber per channel ke dalam satu nama channel terstruktur, otomatis membuang duplikat mati.
@@ -67,8 +67,8 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/nasional.m3u
 
 ---
 
-### 🛰️ 6. Live TV & Sports Edge Playlist (TV 24/7 + Live Event)
-> **Edge Resolver Terdistribusi** — Berisi saluran TV Nasional, Sports, Sport+, Blockbuster, Kids, Knowledge, News, Religion, serta Live Event yang sedang berlangsung dengan seleksi server hidup otomatis (`HLS` non-DRM, `ClearKey`, & `Widevine`).
+### 🛰️ 6. Live TV & Sports Edge Playlist (TV 24/7 + Live Event + EPG)
+> **Edge Resolver Terdistribusi** — Berisi saluran TV Nasional, Sports, Sport+, Blockbuster, Kids, Knowledge, News, Religion, serta Live Event yang sedang berlangsung dengan seleksi server hidup otomatis (`HLS` non-DRM, `ClearKey`, & `Widevine`) dan panduan jadwal EPG (`xr3ed-dtv.xml`).
 
 ```text
 https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.m3u
@@ -145,7 +145,8 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.m3u
 ### 🛰️ F. Playlist Live TV & Sports Edge (`xr3ed-dtv.m3u`)
 ```
 📂 [xr3ed-dtv.m3u]
- ├── 🔴 EVENT (Pertandingan olahraga yang SEDANG LIVE saat ini)
+ ├── 📢 INFO (Telegram: t.me/CloudstreamXR & Lynk.id: lynk.id/xr3ed)
+ ├── 🔴 Live Event (Pertandingan olahraga yang SEDANG LIVE saat ini)
  ├── 🇮🇩 NASIONAL (Channel TV Nasional Indonesia)
  ├── ⚽ SPORTS (beIN Sports, SPOTV, Sportstars, Soccer, Fight & Golf)
  ├── 🏟️ SPORT+ (beIN+, TNT Sports, TSN, F1 TV, MotoGP, Fox Sports, FanCode, Fubo)

@@ -1,17 +1,75 @@
 #!/usr/bin/env python3
 """
 sync_dtv.py
-Generator playlist xr3ed-dtv.m3u untuk repo xr3ed/xr3ed-tv.
-Mengambil daftar saluran bersih dari Cloudflare Worker dan mendistribusikan URL
-secara merata ke 5 Worker. Tanpa logika protokol sumber maupun hardcoded secret.
+Generator playlist xr3ed-dtv.m3u dan XMLTV EPG xr3ed-dtv.xml untuk repo xr3ed/xr3ed-tv.
+Mengambil daftar saluran bersih dari Cloudflare Worker, membersihkan poster header agar netral,
+dan mendistribusikan URL stream secara merata ke Worker.
 """
 
+import io
 import json
 import os
 import sys
 import urllib.parse
 import urllib.request
+import xml.sax.saxutils as saxutils
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from epg_helper import append_info_epg, append_match_epg, finalize_xmltv
+
+WIB = timezone(timedelta(hours=7))
+RAW_BASE = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main"
+
+GROUP_INFO = "📢 INFO"
+TG_LINK = f"{RAW_BASE}/assets/info_telegram.m3u8"
+TG_LOGO = f"{RAW_BASE}/assets/telegram.png"
+COFFEE_LINK = f"{RAW_BASE}/assets/info_qris.m3u8"
+COFFEE_LOGO = f"{RAW_BASE}/assets/coffee.png"
+
+CATEGORY_LABELS = {
+    "EVENT": "🔴 Live Event",
+    "NASIONAL": "🇮🇩 NASIONAL",
+    "SPORTS": "⚽ SPORTS",
+    "SPORT+": "🏟️ SPORT+",
+    "BLOCKBUSTER": "🎬 BLOCKBUSTER",
+    "KIDS": "🧒 KIDS",
+    "KNOWLEDGE": "📚 KNOWLEDGE",
+    "ENTERTAIMENT": "🎭 ENTERTAINMENT",
+    "NEWS": "📰 NEWS",
+    "RELIGION": "🕌 RELIGION",
+}
+
+SPORT_POSTERS = {
+    "football": "football.png",
+    "soccer": "football.png",
+    "basketball": "basketball.png",
+    "tennis": "tennis.png",
+    "baseball": "baseball.png",
+    "cricket": "cricket.png",
+    "motorsport": "motorsport.png",
+    "f1": "motorsport.png",
+    "motogp": "motorsport.png",
+    "rugby": "rugby.png",
+    "badminton": "badminton.png",
+    "volleyball": "volleyball.png",
+    "fighting": "fighting.png",
+    "ufc": "fighting.png",
+    "boxing": "fighting.png",
+    "golf": "golf.png",
+    "cycling": "cycling.png",
+    "handball": "handball.png",
+}
 
 
 def clean_env(name: str, default: str = "") -> str:
@@ -27,7 +85,7 @@ WORKER_KEY = clean_env("DTV_WORKER_KEY")
 OUTPUT_FILE = clean_env("DTV_OUTPUT", "xr3ed-dtv.m3u") or "xr3ed-dtv.m3u"
 
 
-def fetch_catalog() -> dict:
+def fetch_catalog() -> tuple[dict, str]:
     if not WORKER_URLS or not WORKER_KEY:
         raise RuntimeError("DTV_WORKER_URLS atau DTV_WORKER_KEY belum diset.")
 
@@ -45,45 +103,242 @@ def fetch_catalog() -> dict:
             with urllib.request.urlopen(req, timeout=25) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 if data.get("ok") and data.get("channels"):
-                    return data
+                    return data, base
         except Exception as exc:
             last_err = exc
     raise RuntimeError(f"Semua Worker gagal merespons /catalog: {last_err}")
 
 
-def render_m3u(data: dict) -> str:
-    channels = data.get("channels", [])
-    categories = data.get("categories", [])
+def _color_dist(c1: tuple[int, int, int], c2: tuple[int, int, int]) -> int:
+    return abs(c1[0] - c2[0]) + abs(c1[1] - c2[1]) + abs(c1[2] - c2[2])
+
+
+def strip_top_banner_to_square(img_bytes: bytes) -> bytes:
+    if Image is None:
+        return img_bytes
+
+    im = Image.open(io.BytesIO(img_bytes)).convert("RGBA")
+    w, h = im.size
+    rgb = im.convert("RGB")
+    corner = rgb.getpixel((2, 2))
+    cut_y = 0
+
+    if sum(corner) < 180:
+        for y in range(int(h * 0.12), int(h * 0.45)):
+            diff_count = 0
+            samples = 0
+            for x in range(0, w, max(1, w // 25)):
+                if _color_dist(rgb.getpixel((x, y)), corner) > 80:
+                    diff_count += 1
+                samples += 1
+            if samples > 0 and (diff_count / samples) >= 0.70:
+                cut_y = min(h - 20, y + 5)
+                break
+
+    if cut_y > 0:
+        im = im.crop((0, cut_y, w, h))
+
+    # Trim tepi seragam untuk membuang sisa garis border tipis dan memusatkan logo
+    crgb = im.convert("RGB")
+    bg_px = crgb.getpixel((min(5, im.width - 1), min(5, im.height - 1)))
+    mask = Image.new("L", im.size, 0)
+    for yy in range(im.height):
+        for xx in range(im.width):
+            if _color_dist(crgb.getpixel((xx, yy)), bg_px) > 28:
+                mask.putpixel((xx, yy), 255)
+    bbox = mask.getbbox()
+    if bbox:
+        im = im.crop(bbox)
+
+    canvas = Image.new("RGBA", (500, 500), (255, 255, 255, 255))
+    max_dim = 400
+    scale = min(max_dim / max(1, im.width), max_dim / max(1, im.height))
+    nw = max(1, int(im.width * scale))
+    nh = max(1, int(im.height * scale))
+    resized = im.resize((nw, nh), Image.Resampling.LANCZOS)
+    canvas.paste(resized, ((500 - nw) // 2, (500 - nh) // 2), resized)
+
+    out_buf = io.BytesIO()
+    canvas.convert("RGB").save(out_buf, format="PNG", optimize=True)
+    return out_buf.getvalue()
+
+
+def fallback_sport_poster(ch: dict) -> str:
+    text = f"{ch.get('sport', '')} {ch.get('league', '')} {ch.get('name', '')}".lower()
+    for kw, filename in SPORT_POSTERS.items():
+        if kw in text:
+            return f"{RAW_BASE}/assets/sports/{filename}"
+    return f"{RAW_BASE}/assets/sports/sports.png"
+
+
+def resolve_channel_poster(ch: dict, worker_base: str) -> str:
+    logo_token = (ch.get("logoToken") or "").strip()
+    logo_hash = (ch.get("logoHash") or "").strip()
+    if logo_token and logo_hash:
+        poster_rel = Path("assets") / "posters" / f"dtv_{logo_hash}.png"
+        poster_abs = REPO_ROOT / poster_rel
+        if not poster_abs.exists() or poster_abs.stat().st_size < 500:
+            try:
+                img_url = f"{worker_base}/img?t={urllib.parse.quote(logo_token, safe='')}"
+                req = urllib.request.Request(img_url, headers={"User-Agent": "xr3ed-tv-sync/1.0"})
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    raw = resp.read()
+                cleaned = strip_top_banner_to_square(raw)
+                poster_abs.parent.mkdir(parents=True, exist_ok=True)
+                poster_abs.write_bytes(cleaned)
+            except Exception:
+                return fallback_sport_poster(ch)
+        if poster_abs.exists() and poster_abs.stat().st_size >= 500:
+            return f"{RAW_BASE}/assets/posters/dtv_{logo_hash}.png"
+        return fallback_sport_poster(ch)
+
+    logo = (ch.get("logo") or "").replace('"', "").strip()
+    if logo:
+        return logo
+    if ch.get("isLiveEvent") or (ch.get("group") or "").upper() == "EVENT":
+        return fallback_sport_poster(ch)
+    return f"{RAW_BASE}/assets/sports/sports.png"
+
+
+def append_linear_epg(
+    channels_xml: list[str],
+    programmes_xml: list[str],
+    seen_ids: set[str],
+    tvg_id: str,
+    display_name: str,
+    logo: str,
+    group_label: str,
+    now_dt: datetime,
+) -> None:
+    if not tvg_id or tvg_id in seen_ids:
+        return
+    seen_ids.add(tvg_id)
+
+    cid_esc = saxutils.escape(tvg_id)
+    name_esc = saxutils.escape(display_name)
+    logo_esc = saxutils.escape(logo or "")
+    cat_esc = saxutils.escape(group_label)
+
+    channels_xml.append(f'  <channel id="{cid_esc}">')
+    channels_xml.append(f'    <display-name lang="id">{name_esc}</display-name>')
+    channels_xml.append(f'    <display-name>{name_esc}</display-name>')
+    if logo_esc:
+        channels_xml.append(f'    <icon src="{logo_esc}" />')
+    channels_xml.append("  </channel>")
+
+    start_str = (now_dt - timedelta(hours=2)).strftime("%Y%m%d%H%M%S +0700")
+    stop_str = (now_dt + timedelta(hours=24)).strftime("%Y%m%d%H%M%S +0700")
+    prog_title = saxutils.escape(f"{display_name} • Live 24/7")
+    desc_text = saxutils.escape(f"📺 Saluran: {display_name}\n📂 Kategori: {group_label}\n⚡ Status: Siaran Langsung 24/7")
+
+    programmes_xml.append(f'  <programme start="{start_str}" stop="{stop_str}" channel="{cid_esc}">')
+    programmes_xml.append(f'    <title lang="id">{prog_title}</title>')
+    programmes_xml.append(f'    <title>{prog_title}</title>')
+    programmes_xml.append(f'    <desc lang="id">{desc_text}</desc>')
+    programmes_xml.append(f'    <category lang="id">{cat_esc}</category>')
+    if logo_esc:
+        programmes_xml.append(f'    <icon src="{logo_esc}" />')
+    programmes_xml.append("  </programme>")
+
+
+def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
+    channels = list(data.get("channels", []))
+    categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
 
     channels.sort(
         key=lambda c: (
+            0 if (c.get("group") or "").upper() == "EVENT" else 1,
             cat_rank.get(c.get("group", ""), 999),
             0 if c.get("isLiveEvent") else 1,
             c.get("order", 0),
         )
     )
 
-    lines = ["#EXTM3U"]
+    now_dt = datetime.now(WIB)
+    epg_file = os.path.splitext(OUTPUT_FILE)[0] + ".xml"
+    epg_url = f"{RAW_BASE}/{epg_file}"
+
+    epg_channels: list[str] = []
+    epg_programmes: list[str] = []
+    epg_seen_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
+    append_info_epg(epg_channels, epg_programmes, now_dt, TG_LOGO, COFFEE_LOGO)
+
+    active_cats_display = [GROUP_INFO]
+    seen_cats_disp = {GROUP_INFO}
+    for c in channels:
+        g_raw = (c.get("group") or "General").strip()
+        g_disp = CATEGORY_LABELS.get(g_raw.upper(), g_raw)
+        if g_disp not in seen_cats_disp:
+            seen_cats_disp.add(g_disp)
+            active_cats_display.append(g_disp)
+
+    lines = [
+        f'#EXTM3U url-tvg="{epg_url}" x-tvg-url="{epg_url}"',
+        f"# XR3ED-DTV PLAYLIST — Updated: {now_dt.strftime('%Y-%m-%d %H:%M')} WIB",
+        f"# Categories: {' | '.join(active_cats_display)}",
+        "",
+        f'#EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="{TG_LOGO}" group-title="{GROUP_INFO}",📢 Gabung Telegram: t.me/CloudstreamXR',
+        TG_LINK,
+        "",
+        f'#EXTINF:-1 tvg-id="xr3ed-coffee" tvg-name="☕ Traktir Kopi: lynk.id/xr3ed" tvg-logo="{COFFEE_LOGO}" group-title="{GROUP_INFO}",☕ Traktir Kopi: lynk.id/xr3ed',
+        COFFEE_LINK,
+        "",
+    ]
+
     n_workers = len(WORKER_URLS)
+    used_tvg_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
 
     for idx, ch in enumerate(channels):
-        worker_base = WORKER_URLS[idx % n_workers]
+        worker_url = WORKER_URLS[idx % n_workers]
         ch_id = ch["id"]
-        name = (ch.get("name") or ch_id).replace("\n", " ").strip()
-        group = (ch.get("group") or "General").replace('"', "'").strip()
-        logo = (ch.get("logo") or "").replace('"', "").strip()
-        tvg_id = (ch.get("tvgId") or "").replace('"', "").strip()
+        raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
+        g_raw = (ch.get("group") or "General").strip()
+        g_disp = CATEGORY_LABELS.get(g_raw.upper(), g_raw).replace('"', "'")
+        is_event = g_raw.upper() == "EVENT" or bool(ch.get("isLiveEvent"))
+
+        display_name = f"🔴 [LIVE] {raw_name}" if is_event and ch.get("isLiveEvent") else raw_name
+        poster_url = resolve_channel_poster(ch, worker_base)
+
+        raw_tvg = (ch.get("tvgId") or "").replace('"', "").strip()
+        tvg_id = raw_tvg if (raw_tvg and raw_tvg not in used_tvg_ids) else f"dtv-{ch_id}"
+        used_tvg_ids.add(tvg_id)
+
         mode = ch.get("mode", "s")
         ext = ch.get("ext", "m3u8")
 
-        attrs = [f'group-title="{group}"']
-        if tvg_id:
-            attrs.append(f'tvg-id="{tvg_id}"')
-        if logo:
-            attrs.append(f'tvg-logo="{logo}"')
+        if is_event:
+            append_match_epg(
+                epg_channels,
+                epg_programmes,
+                epg_seen_ids,
+                tvg_id=tvg_id,
+                display_name=display_name,
+                logo=poster_url,
+                now_dt=now_dt,
+                ts_ms=int(ch.get("timestampMs") or 0),
+                is_live=bool(ch.get("isLiveEvent")),
+                match_title=ch.get("matchTitle") or raw_name,
+                league=ch.get("league") or "Live Sports",
+                sport_name=ch.get("sport") or "Sports",
+                server_info="Edge Auto-Failover",
+            )
+        else:
+            append_linear_epg(
+                epg_channels,
+                epg_programmes,
+                epg_seen_ids,
+                tvg_id=tvg_id,
+                display_name=display_name,
+                logo=poster_url,
+                group_label=g_disp,
+                now_dt=now_dt,
+            )
 
-        lines.append(f'#EXTINF:-1 {" ".join(attrs)},{name}')
+        safe_name_attr = display_name.replace('"', "'")
+        lines.append(
+            f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{safe_name_attr}" tvg-logo="{poster_url}" group-title="{g_disp}",{display_name}'
+        )
 
         drm = ch.get("drm")
         if isinstance(drm, dict):
@@ -94,14 +349,15 @@ def render_m3u(data: dict) -> str:
                 lines.append("#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey")
                 lines.append(f'#KODIPROP:inputstream.adaptive.license_key={drm["key"]}')
             elif drm_type == "widevine" and drm.get("licToken"):
-                lic_url = f'{worker_base}/lic?t={urllib.parse.quote(drm["licToken"], safe="")}'
+                lic_url = f'{worker_url}/lic?t={urllib.parse.quote(drm["licToken"], safe="")}'
                 lines.append("#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha")
                 lines.append(f"#KODIPROP:inputstream.adaptive.license_key={lic_url}")
 
-        stream_url = f"{worker_base}/{mode}/{urllib.parse.quote(ch_id, safe='')}.{ext}"
+        stream_url = f"{worker_url}/{mode}/{urllib.parse.quote(ch_id, safe='')}.{ext}"
         lines.append(stream_url)
+        lines.append("")
 
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines), finalize_xmltv(epg_channels, epg_programmes)
 
 
 def main():
@@ -110,12 +366,17 @@ def main():
     except Exception:
         pass
 
-    data = fetch_catalog()
-    m3u_text = render_m3u(data)
-    out_path = Path(OUTPUT_FILE)
+    data, worker_base = fetch_catalog()
+    m3u_text, xml_text = render_playlist_and_epg(data, worker_base)
+
+    out_path = REPO_ROOT / OUTPUT_FILE
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(m3u_text, encoding="utf-8")
-    print(f"Sukses menulis {len(data.get('channels', []))} channel ke {OUTPUT_FILE}")
+
+    epg_path = REPO_ROOT / (os.path.splitext(OUTPUT_FILE)[0] + ".xml")
+    epg_path.write_text(xml_text, encoding="utf-8")
+
+    print(f"Sukses menulis {len(data.get('channels', []))} channel ke {out_path} dan EPG ke {epg_path}")
 
 
 if __name__ == "__main__":
