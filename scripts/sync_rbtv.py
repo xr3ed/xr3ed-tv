@@ -61,6 +61,7 @@ RBTV_POSTER_URL = clean_env(os.environ.get('RBTV_POSTER_URL', ''))
 RBTV_RESOLVER_RAW = clean_env(os.environ.get('RBTV_RESOLVER_URL', ''))
 RBTV_RESOLVER_URLS = [u.strip().rstrip('/') for u in RBTV_RESOLVER_RAW.split(',') if u.strip()]
 RBTV_RESOLVER_URL = RBTV_RESOLVER_URLS[0] if RBTV_RESOLVER_URLS else ''
+RBTV_WEIGHTS_RAW = clean_env(os.environ.get('RBTV_RESOLVER_WEIGHTS', ''))
 WORKER_AUTH_KEY = clean_env(os.environ.get('WORKER_AUTH_KEY', ''))
 OUTPUT_FILE = clean_env(os.environ.get('RBTV_OUTPUT', 'xr3edtv-liveevent2.m3u')) or 'xr3edtv-liveevent2.m3u'
 
@@ -847,19 +848,50 @@ def main():
         ""
     ]
 
-    # Filter resolver yang sehat (/health == 200) agar akun yang kena limit 429 otomatis dilewati
-    active_resolvers = []
-    for base in RBTV_RESOLVER_URLS:
+    # Filter resolver yang sehat (/health == 200) secara paralel, lalu susun weighted pool interleaved
+    weights_parsed = []
+    if RBTV_WEIGHTS_RAW:
+        for w_tok in RBTV_WEIGHTS_RAW.split(','):
+            w_tok = w_tok.strip()
+            try:
+                weights_parsed.append(max(1, int(w_tok)))
+            except ValueError:
+                weights_parsed.append(1)
+
+    def probe_health(item):
+        idx, base = item
         try:
             req = urllib.request.Request(f"{base}/health", headers={'User-Agent': RBTV_USER_AGENT or 'Mozilla/5.0'})
             with urllib.request.urlopen(req, timeout=4) as r:
-                if r.status == 200:
-                    active_resolvers.append(base)
+                return idx, base, (r.status == 200)
         except Exception:
-            pass
-    if not active_resolvers:
-        active_resolvers = list(RBTV_RESOLVER_URLS)
-    log(f"Resolver aktif ({len(active_resolvers)}/{len(RBTV_RESOLVER_URLS)}): {active_resolvers}")
+            return idx, base, False
+
+    healthy_items = []
+    if RBTV_RESOLVER_URLS:
+        with ThreadPoolExecutor(max_workers=min(8, len(RBTV_RESOLVER_URLS))) as ex:
+            results = list(ex.map(probe_health, enumerate(RBTV_RESOLVER_URLS)))
+        for idx, base, ok in results:
+            if ok:
+                w = weights_parsed[idx] if idx < len(weights_parsed) else 1
+                healthy_items.append((idx, base, w))
+        if not healthy_items:
+            for idx, base in enumerate(RBTV_RESOLVER_URLS):
+                w = weights_parsed[idx] if idx < len(weights_parsed) else 1
+                healthy_items.append((idx, base, w))
+
+    # Urutkan descending berdasarkan bobot agar beban berat terdistribusi merata tiap putaran interleave
+    healthy_items.sort(key=lambda x: (-x[2], x[0]))
+    weighted_pool = []
+    if healthy_items:
+        max_w = max(x[2] for x in healthy_items)
+        for rnd in range(max_w):
+            for _, base, w in healthy_items:
+                if rnd < w:
+                    weighted_pool.append(base)
+    active_resolvers = [base for _, base, _ in healthy_items]
+    rotate_slot = int(time.time() // 300)  # Rotasi tiap 5 menit
+    log(f"Resolver sehat ({len(active_resolvers)}/{len(RBTV_RESOLVER_URLS)}) | slot={rotate_slot} | pool={len(weighted_pool)}: {active_resolvers}")
 
     def render_match(m, group_name):
         if m['time'] > 0:
@@ -897,6 +929,7 @@ def main():
             server_info=server_info,
         )
 
+        used_bases = set()
         for s_idx in range(server_count):
             srv_tag = f"[S{s_idx + 1}]"
             if m['is_live']:
@@ -911,15 +944,23 @@ def main():
             if RBTV_USER_AGENT:
                 m3u_lines.append(f"#EXTVLCOPT:http-user-agent={RBTV_USER_AGENT}")
 
-            # Token enkripsi untuk worker resolver (round-robin deterministik lintas multi-akun)
+            # Token enkripsi untuk worker resolver (weighted + 5-min auto-rotation antar akun sehat)
             token_payload = f"{m['id']}:{m['sport']}"
             enc_token = encrypt_match_id(token_payload, WORKER_AUTH_KEY)
-            if active_resolvers:
+            if weighted_pool:
                 try:
                     match_num = int(str(m['id']))
                 except Exception:
                     match_num = sum(ord(ch) for ch in str(m['id']))
-                resolver_base = active_resolvers[(match_num + s_idx) % len(active_resolvers)]
+                base_idx = (match_num + rotate_slot + s_idx) % len(weighted_pool)
+                resolver_base = weighted_pool[base_idx]
+                if len(active_resolvers) > len(used_bases):
+                    for step in range(len(weighted_pool)):
+                        cand = weighted_pool[(base_idx + step) % len(weighted_pool)]
+                        if cand not in used_bases:
+                            resolver_base = cand
+                            break
+                used_bases.add(resolver_base)
             else:
                 resolver_base = ''
             stream_url = f"{resolver_base}/live/{enc_token}.m3u8?s={s_idx}"
