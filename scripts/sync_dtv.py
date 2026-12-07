@@ -85,24 +85,31 @@ WORKER_URLS = [
     if u.strip()
 ]
 WORKER_WEIGHTS_RAW = clean_env("DTV_WORKER_WEIGHTS")
+EVENT_WEIGHTS_RAW = clean_env("DTV_EVENT_WEIGHTS")
 WORKER_KEY = clean_env("DTV_WORKER_KEY")
 OUTPUT_FILE = clean_env("DTV_OUTPUT", "xr3ed-dtv.m3u") or "xr3ed-dtv.m3u"
 
 
-def check_healthy_workers(urls: list[str]) -> list[tuple[str, int]]:
-    weights_parsed: list[int] = []
-    if WORKER_WEIGHTS_RAW:
-        for w_tok in WORKER_WEIGHTS_RAW.split(","):
-            w_tok = w_tok.strip()
-            if not w_tok:
-                continue
-            try:
-                weights_parsed.append(max(1, int(w_tok)))
-            except ValueError:
-                weights_parsed.append(1)
+def parse_weights(raw: str, min_val: int = 0) -> list[int]:
+    parsed: list[int] = []
+    if not raw:
+        return parsed
+    for tok in raw.split(","):
+        tok = tok.strip()
+        if not tok:
+            continue
+        try:
+            parsed.append(max(min_val, int(tok)))
+        except ValueError:
+            parsed.append(max(min_val, 1))
+    return parsed
+
+
+def check_healthy_workers(urls: list[str]) -> list[tuple[int, str, int]]:
+    weights_parsed = parse_weights(WORKER_WEIGHTS_RAW, min_val=1)
 
     if len(urls) <= 1:
-        return [(u, weights_parsed[i] if i < len(weights_parsed) else 1) for i, u in enumerate(urls)]
+        return [(i, u, weights_parsed[i] if i < len(weights_parsed) else 1) for i, u in enumerate(urls)]
 
     def probe_one(item: tuple[int, str]) -> tuple[int, str, bool]:
         idx, base = item
@@ -129,7 +136,7 @@ def check_healthy_workers(urls: list[str]) -> list[tuple[str, int]]:
             w = weights_parsed[idx] if idx < len(weights_parsed) else 1
             healthy.append((idx, base, w))
     healthy.sort(key=lambda x: (-x[2], x[0]))
-    return [(base, w) for _, base, w in healthy]
+    return healthy
 
 
 def build_weighted_pool(healthy_workers: list[tuple[str, int]]) -> list[str]:
@@ -142,6 +149,26 @@ def build_weighted_pool(healthy_workers: list[tuple[str, int]]) -> list[str]:
             if rnd < w:
                 pool.append(base)
     return pool
+
+
+def build_event_pool(
+    healthy_indexed: list[tuple[int, str, int]],
+    total_urls: int,
+    fallback_pool: list[str],
+) -> list[str]:
+    """Fokuskan stream segmen (/ev & /ev-seg) ke Worker selain slot 1 & 2 (indeks >= 2)."""
+    ev_weights = parse_weights(EVENT_WEIGHTS_RAW, min_val=0)
+    dedicated: list[tuple[str, int]] = []
+    for idx, base, w in healthy_indexed:
+        if ev_weights:
+            ew = ev_weights[idx] if idx < len(ev_weights) else 1
+        elif total_urls > 2:
+            ew = w if idx >= 2 else 0
+        else:
+            ew = w
+        if ew > 0:
+            dedicated.append((base, ew))
+    return build_weighted_pool(dedicated) or fallback_pool
 
 
 def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
@@ -377,7 +404,13 @@ def format_short_kickoff(ts_ms: int, schedule_fallback: str, now_dt: datetime) -
     return "Upcoming"
 
 
-def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[str], weighted_pool: list[str]) -> tuple[str, str]:
+def render_playlist_and_epg(
+    data: dict,
+    worker_base: str,
+    active_workers: list[str],
+    weighted_pool: list[str],
+    event_pool: list[str] | None = None,
+) -> tuple[str, str]:
     raw_channels = probe_and_filter_channels(list(data.get("channels", [])), active_workers)
     categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
@@ -439,19 +472,21 @@ def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[s
     ]
 
     pool = weighted_pool or active_workers
-    n_pool = len(pool)
+    seg_pool = event_pool or pool
     rotate_slot = int(time.time() // 300)
     used_tvg_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
 
     for idx, ch in enumerate(channels):
         ch_id = ch["id"]
         ch_hash = sum(ord(c) for c in str(ch_id))
-        worker_url = pool[(ch_hash + rotate_slot + idx) % n_pool]
         raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
         g_raw = (ch.get("group") or "General").strip()
         g_disp = resolve_group_label(ch).replace('"', "'")
         is_live = bool(ch.get("isLiveEvent"))
         is_event = g_raw.upper() == "EVENT" or is_live or bool(ch.get("isUpcomingEvent"))
+        mode = ch.get("mode", "s")
+        target_pool = seg_pool if (mode == "ev" or is_event) else pool
+        worker_url = target_pool[(ch_hash + rotate_slot + idx) % len(target_pool)]
         ts_ms = int(ch.get("timestampMs") or 0)
 
         if is_event and is_live:
@@ -468,7 +503,6 @@ def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[s
         tvg_id = raw_tvg if (raw_tvg and raw_tvg not in used_tvg_ids) else f"dtv-{ch_id}"
         used_tvg_ids.add(tvg_id)
 
-        mode = ch.get("mode", "s")
         ext = ch.get("ext", "m3u8")
 
         if is_event:
@@ -539,12 +573,16 @@ def main():
     except Exception:
         pass
 
-    healthy_weighted = check_healthy_workers(WORKER_URLS)
-    active_workers = [base for base, _ in healthy_weighted]
-    weighted_pool = build_weighted_pool(healthy_weighted)
-    print(f"Worker sehat: {len(active_workers)}/{len(WORKER_URLS)} | pool={len(weighted_pool)}", flush=True)
+    healthy_indexed = check_healthy_workers(WORKER_URLS)
+    active_workers = [base for _, base, _ in healthy_indexed]
+    weighted_pool = build_weighted_pool([(base, w) for _, base, w in healthy_indexed])
+    event_pool = build_event_pool(healthy_indexed, len(WORKER_URLS), weighted_pool or active_workers)
+    print(
+        f"Worker sehat: {len(active_workers)}/{len(WORKER_URLS)} | pool={len(weighted_pool)} | seg_pool={len(event_pool)}",
+        flush=True,
+    )
     data, worker_base = fetch_catalog(active_workers)
-    m3u_text, xml_text = render_playlist_and_epg(data, worker_base, active_workers, weighted_pool)
+    m3u_text, xml_text = render_playlist_and_epg(data, worker_base, active_workers, weighted_pool, event_pool)
 
     out_path = REPO_ROOT / OUTPUT_FILE
     out_path.parent.mkdir(parents=True, exist_ok=True)
