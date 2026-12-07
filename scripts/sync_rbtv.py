@@ -79,7 +79,7 @@ COFFEE_LOGO = "https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coff
 
 SPORT_NAMES = {
     1: "Sepak Bola", 2: "Basket", 3: "Tenis", 4: "Bisbol", 6: "Kriket",
-    7: "Motorsport", 8: "Rugby", 9: "Am.Football", 10: "AussieRules",
+    7: "Motorsport", 8: "Rugby", 9: "Am.Football", 10: "AussieRules", 11: "Hoki Es",
     12: "Bulutangkis", 13: "Voli", 14: "Fighting", 15: "Balap Sepeda",
     16: "Handball", 90: "Golf"
 }
@@ -691,24 +691,34 @@ def main():
         if m['id'] > 0 and m['id'] not in all_matches_map:
             all_matches_map[m['id']] = m
 
-    # Cek cabang olahraga utama untuk menangkap match yang sedang LIVE
+    # Cek seluruh cabang olahraga secara paralel agar 100% match LIVE & Indonesia tertangkap
+    all_sport_types = [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 90]
     try:
-        for st in [1, 2, 3, 4, 11]:
-            st_matches = fetch_sport_matches(api_host, main_url, st)
+        with ThreadPoolExecutor(max_workers=6) as sport_pool:
+            sport_results = list(sport_pool.map(lambda st: fetch_sport_matches(api_host, main_url, st), all_sport_types))
+        for st_matches in sport_results:
             for m in st_matches:
-                if m['id'] > 0 and m.get('status', 0) in ONGOING_STATUSES:
-                    if m['id'] not in all_matches_map:
-                        all_matches_map[m['id']] = m
+                mid = m.get('id', 0)
+                if mid <= 0:
+                    continue
+                m_status = m.get('status', 0)
+                m_hint = bool(m.get('is_live_hint'))
+                if m_status in ONGOING_STATUSES or (m_hint and m_status < 10000):
+                    if mid not in all_matches_map:
+                        all_matches_map[mid] = m
                     else:
-                        all_matches_map[m['id']]['status'] = m['status']
-                elif m['id'] > 0 and m.get('status', 0) < 10000:
+                        if m_status != 0:
+                            all_matches_map[mid]['status'] = m_status
+                        if m_hint:
+                            all_matches_map[mid]['is_live_hint'] = True
+                elif m_status < 10000:
                     teams = m.get('teams', [])
                     league = m.get('league', '')
                     title = m.get('match_title', '')
                     home = teams[0] if len(teams) > 0 else ''
                     away = teams[1] if len(teams) > 1 else ''
-                    if is_indonesia_match(title, league, home, away):
-                        all_matches_map[m['id']] = m
+                    if is_indonesia_match(title, league, home, away) and mid not in all_matches_map:
+                        all_matches_map[mid] = m
     except Exception:
         pass
 
@@ -755,12 +765,12 @@ def main():
 
         is_indo = is_indonesia_match(title, league, home, away)
 
-        # Status >= 10000 = Selesai. Hanya status yang ada di ONGOING_STATUSES yang dianggap Live.
+        # Status >= 10000 = Selesai. Gunakan status ONGOING_STATUSES atau flag liveMatch situs (is_live_hint).
         is_finished = status >= 10000
         if is_finished:
             is_live = False
         else:
-            is_live = (status in ONGOING_STATUSES) or (m['id'] in gist_live_ids and status in ONGOING_STATUSES)
+            is_live = (status in ONGOING_STATUSES) or bool(m.get('is_live_hint'))
 
         m_item = {
             **m,
@@ -809,6 +819,7 @@ def main():
     indo_matches.sort(key=indo_sort_key)
     live_matches.sort(key=live_sort_key)
     upcoming_matches.sort(key=upcoming_sort_key)
+    upcoming_matches = upcoming_matches[:25]
 
     log(f"Hasil filter: Indonesia={len(indo_matches)}, Live={len(live_matches)}, Upcoming={len(upcoming_matches)}")
 
