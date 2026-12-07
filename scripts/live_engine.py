@@ -408,9 +408,6 @@ def clean_league_name(league: str) -> str:
     low = clean.lower()
     if low in LEAGUE_ABBR:
         return LEAGUE_ABBR[low]
-    for k, v in LEAGUE_ABBR.items():
-        if k in low:
-            return v
     clean = re.sub(r'(?i)\bassociation\b', 'Assoc', clean)
     clean = re.sub(r'(?i)\btournament\b', 'Tourn', clean)
     clean = re.sub(r'(?i)\bchampionship\b', 'Champ', clean)
@@ -1918,24 +1915,14 @@ def generate_liveevent_xml(merged_data: dict, max_upcoming: int = 25) -> str:
             f"📡 Jalur: {s_tag} - {srv.get('name', 'Direct Stream')}"
         )
 
-        # Jika upcoming dan kickoff di masa depan, isi slot aktif sekarang agar TIDAK No EPG teleguide
+        # Opsi 1: Gunakan jadwal kickoff asli (tanpa slot pra-tayang now-2h agar jam di EPG akurat)
         league_disp = abbr_league or league
-        if not is_live and not is_linear and start_dt > now_dt:
-            pre_start_str = (now_dt - timedelta(hours=2)).strftime('%Y%m%d%H%M%S +0700')
-            pre_title = f"{league_disp} • Kickoff {kickoff_wib}"
-            xml_lines.append(f'  <programme start="{pre_start_str}" stop="{start_str}" channel="{saxutils.escape(tvg_id)}">')
-            xml_lines.append(f'    <title lang="id">{saxutils.escape(pre_title)}</title>')
-            xml_lines.append(f'    <title>{saxutils.escape(pre_title)}</title>')
-            xml_lines.append(f'    <desc lang="id">{saxutils.escape(desc_text)}</desc>')
-            xml_lines.append(f'    <category lang="id">Sports</category>')
-            if logo:
-                xml_lines.append(f'    <icon src="{saxutils.escape(logo)}" />')
-            xml_lines.append('  </programme>')
-            main_epg_title = f"{league_disp} • LIVE {kickoff_wib}"
-        elif is_linear:
+        if is_linear:
             main_epg_title = f"{title} • 24/7 Sports"
-        else:
+        elif is_live:
             main_epg_title = f"{league_disp} • LIVE"
+        else:
+            main_epg_title = f"{league_disp} • Kickoff {kickoff_wib}"
 
         xml_lines.append(f'  <programme start="{start_str}" stop="{stop_str}" channel="{saxutils.escape(tvg_id)}">')
         xml_lines.append(f'    <title lang="id">{saxutils.escape(main_epg_title)}</title>')

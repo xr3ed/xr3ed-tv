@@ -153,24 +153,11 @@ def append_match_epg(
     start_str = start_dt.strftime("%Y%m%d%H%M%S +0700")
     stop_str = stop_dt.strftime("%Y%m%d%H%M%S +0700")
 
-    # Isi slot saat ini untuk match Upcoming supaya tidak muncul "No EPG teleguide"
-    if not is_live and start_dt > now_dt:
-        pre_start_str = (now_dt - timedelta(hours=2)).strftime("%Y%m%d%H%M%S +0700")
-        _emit_programme(
-            programmes_xml,
-            cid_esc,
-            pre_start_str,
-            start_str,
-            f"{league_disp} • Kickoff {kickoff_wib}",
-            desc_text,
-            logo_esc,
-            sport_name or "Sports",
-        )
-        main_title = f"{league_disp} • LIVE {kickoff_wib}"
-    elif is_live:
+    # Opsi 1: Gunakan jadwal kickoff asli (tanpa slot pra-tayang now-2h agar jam EPG akurat)
+    if is_live:
         main_title = f"{league_disp} • LIVE"
     else:
-        main_title = f"{league_disp} • {kickoff_wib}"
+        main_title = f"{league_disp} • Kickoff {kickoff_wib}"
 
     _emit_programme(
         programmes_xml,
