@@ -76,7 +76,7 @@ jobs:
           RBTV_STREAM_REFERER: ${{ secrets.RBTV_STREAM_REFERER }}
           RBTV_POSTER_URL: ${{ secrets.RBTV_POSTER_URL }}
           RBTV_RESOLVER_URL: ${{ secrets.RBTV_RESOLVER_URL }}
-          RBTV_RESOLVER_WEIGHTS: '1,1,3,3'
+          RBTV_RESOLVER_WEIGHTS: '1,1,3,3,3'
           WORKER_AUTH_KEY: ${{ secrets.WORKER_AUTH_KEY }}
           RBTV_OUTPUT: 'xr3edtv-liveevent2.m3u'
         run: |
