@@ -420,37 +420,9 @@ async function main() {
         return;
     }
 
-    // Step 0: Remote regional resolver (Vercel sin1) from env var KLTRA_RESOLVER_URL
-    let resultMap = {};
-    const remoteResolverUrl = (process.env.KLTRA_RESOLVER_URL || '').trim();
-    if (remoteResolverUrl) {
-        try {
-            const sep = remoteResolverUrl.includes('?') ? '&' : '?';
-            const r = await fetch(`${remoteResolverUrl}${sep}batch=1`, {
-                headers: { 'User-Agent': DESKTOP_UA },
-                signal: AbortSignal.timeout(25000)
-            });
-            if (r.ok) {
-                const rJson = await r.json();
-                if (rJson && rJson.streams) {
-                    resultMap = { ...rJson.streams };
-                    console.error(`[Remote Resolver:${rJson.region || '?'}] Resolved ${Object.keys(resultMap).length} / ${liveItems.length} streams.`);
-                }
-            } else {
-                console.error(`[Remote Resolver Err] HTTP ${r.status}`);
-            }
-        } catch (e) {
-            console.error(`[Remote Resolver Err] ${e.message}`);
-        }
-    }
-
-    // Step 1: Pure HTTP WebCrypto resolution (local / remaining missing IDs)
-    const missingForPure = liveItems.filter(it => !resultMap[String(it.id)]);
-    if (missingForPure.length > 0) {
-        const localMap = await resolvePureHttp(missingForPure);
-        resultMap = { ...localMap, ...resultMap };
-        console.error(`[Pure HTTP] Total after local pass: ${Object.keys(resultMap).length} / ${liveItems.length} streams.`);
-    }
+    // Step 1: Pure HTTP WebCrypto resolution (primary, ultra-fast & resilient)
+    let resultMap = await resolvePureHttp(liveItems);
+    console.error(`[Pure HTTP] Successfully resolved ${Object.keys(resultMap).length} / ${liveItems.length} streams.`);
 
     // Step 2: Fallback to CDP for remaining matches only if explicitly enabled
     const resolvedIds = Object.keys(resultMap);

@@ -57,7 +57,6 @@ jobs:
           LIVEEVENT_REF_URL: ${{ secrets.LIVEEVENT_REF_URL }}
           LIVEEVENT_CDN_BASE: ${{ secrets.LIVEEVENT_CDN_BASE }}
           LIVEEVENT_OUTPUT: 'xr3edtv-liveevent.m3u'
-          KLTRA_RESOLVER_URL: ${{ secrets.KLTRA_RESOLVER_URL }}
 
         run: |
           python scripts/sync_nasional.py
