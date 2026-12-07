@@ -9,6 +9,7 @@ Otomatisasi sinkronisasi playlist IPTV terlengkap yang menggabungkan **🔴 Siar
 - ⚽ **Live Sports Event Terdedikasi (`xr3edtv-liveevent.m3u`)**: Playlist siaran langsung olahraga multi-source dengan failover on-demand dan skor langsung.
 - ⚡ **Live Sports Event 2 (`xr3edtv-liveevent2.m3u`)**: Playlist olahraga RBTV+ dengan prioritas kategori Timnas/Klub Indonesia dan Cloudflare edge resolver.
 - 🌐 **Live Sports Event 3 (`xr3edtv-liveevent3.m3u`)**: Playlist siaran langsung olahraga direct HLS m3u8 (multi-server tanpa proxy) dengan kategori Indonesia, Live, dan Upcoming.
+- 🛰️ **Live TV & Sports Edge (`xr3ed-dtv.m3u`)**: Playlist TV Nasional, Olahraga, Blockbuster, Kids, News, dan Live Event aktif dengan Edge Worker resolver, pemilihan server hidup otomatis, dan dukungan `#KODIPROP` (ClearKey & Widevine).
 - 🔴 **Sinkronisasi Otomatis**: GitHub Actions workflow berjalan otomatis setiap 5 menit untuk memperbarui jadwal pertandingan dan token stream live terkini.
 - 📺 **TV Nasional & Internasional 24/7**: Channel TV Indonesia (RCTI, Trans, SCTV, Indosiar, TVRI, dll) dengan sistem cadangan `Server 1`, `Server 2`, `Server 3` dan logo resmi beresolusi tinggi.
 - ⚡ **Multi-Server & Anti-Duplikat**: Menggabungkan beberapa link sumber per channel ke dalam satu nama channel terstruktur, otomatis membuang duplikat mati.
@@ -62,6 +63,15 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent3.m3u
 
 ```text
 https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/nasional.m3u
+```
+
+---
+
+### 🛰️ 6. Live TV & Sports Edge Playlist (TV 24/7 + Live Event)
+> **Edge Resolver Terdistribusi** — Berisi saluran TV Nasional, Sports, Sport+, Blockbuster, Kids, Knowledge, News, Religion, serta Live Event yang sedang berlangsung dengan seleksi server hidup otomatis (`HLS` non-DRM, `ClearKey`, & `Widevine`).
+
+```text
+https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.m3u
 ```
 
 ---
@@ -132,6 +142,20 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/nasional.m3u
  └── ... (Kategori Hiburan, Film, Kartun, Berita, Religi, Mancanegara, Musik)
 ```
 
+### 🛰️ F. Playlist Live TV & Sports Edge (`xr3ed-dtv.m3u`)
+```
+📂 [xr3ed-dtv.m3u]
+ ├── 🔴 EVENT (Pertandingan olahraga yang SEDANG LIVE saat ini)
+ ├── 🇮🇩 NASIONAL (Channel TV Nasional Indonesia)
+ ├── ⚽ SPORTS (beIN Sports, SPOTV, Sportstars, Soccer, Fight & Golf)
+ ├── 🏟️ SPORT+ (beIN+, TNT Sports, TSN, F1 TV, MotoGP, Fox Sports, FanCode, Fubo)
+ ├── 🎬 BLOCKBUSTER (HBO, Cinemax, tvN, Hits, Miramax, Movies)
+ ├── 🧒 KIDS (Nickelodeon, Nick Jr, DreamWorks, Cartoon Network, Cartoonito)
+ ├── 📚 KNOWLEDGE (BBC Earth, History, Discovery/Documentary)
+ ├── 📰 NEWS (Berita Nasional & Internasional)
+ └── 🕌 RELIGION (Saluran Religi)
+```
+
 ---
 
 ## 🛠️ Panduan Pasang di Player
@@ -149,5 +173,5 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/nasional.m3u
 ---
 
 ## ⚡ Otomasi CI/CD
-- **Sinkronisasi Multi-Playlist** (`.github/workflows/update_playlist.yml`): Berjalan otomatis tiap 5 menit (`*/5 * * * *`) untuk Master (`xr3dtv.m3u8`), 24/7 (`nasional.m3u`), Live Event 1 (`xr3edtv-liveevent.m3u`), Live Event 2 (`xr3edtv-liveevent2.m3u`), dan Live Event 3 (`xr3edtv-liveevent3.m3u`).
-- **GitHub Secrets Protection**: Seluruh kredensial, endpoint target crawling, dan logika decoding diamankan menggunakan GitHub Secrets. Skrip runner bersifat agnostik dan bebas dari bocoran data upstream.
+- **Sinkronisasi Multi-Playlist** (`.github/workflows/update_playlist.yml`): Berjalan otomatis tiap 5 menit (`*/5 * * * *`) untuk Master (`xr3dtv.m3u8`), 24/7 (`nasional.m3u`), Live Event 1 (`xr3edtv-liveevent.m3u`), Live Event 2 (`xr3edtv-liveevent2.m3u`), Live Event 3 (`xr3edtv-liveevent3.m3u`), dan Live TV & Sports Edge (`xr3ed-dtv.m3u`).
+- **GitHub Secrets & Edge Worker Protection**: Seluruh kredensial, endpoint sumber, dan logika dekripsi diamankan menggunakan GitHub Secrets dan Cloudflare Worker terproteksi. Skrip runner di repositori publik bersifat agnostik dan bebas dari bocoran data upstream.
