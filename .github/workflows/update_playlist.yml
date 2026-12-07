@@ -103,6 +103,15 @@ jobs:
         run: |
           python scripts/sync_liveevent3.py
 
+      - name: Sync DopamineTV Playlist (xr3ed-dtv.m3u)
+        continue-on-error: true
+        env:
+          DTV_WORKER_URLS: ${{ secrets.DTV_WORKER_URLS }}
+          DTV_WORKER_KEY: ${{ secrets.DTV_WORKER_KEY }}
+          DTV_OUTPUT: 'xr3ed-dtv.m3u'
+        run: |
+          python scripts/sync_dtv.py
+
       - name: Commit and Push
         run: |
           git config --global user.name "github-actions[bot]"
