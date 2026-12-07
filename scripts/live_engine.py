@@ -1798,10 +1798,18 @@ def generate_liveevent_xml(merged_data: dict, max_upcoming: int = 25) -> str:
     import xml.sax.saxutils as saxutils
     now_dt = datetime.now(WIB)
 
+    if script_dir not in sys.path:
+        sys.path.insert(0, script_dir)
+    from epg_helper import append_info_epg
+
     xml_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<tv generator-info-name="xr3ed-tv" generator-info-url="https://github.com/xr3ed/xr3ed-tv">'
     ]
+    info_channels = []
+    info_programmes = []
+    append_info_epg(info_channels, info_programmes, now_dt, TG_LOGO, COFFEE_LOGO)
+    xml_lines.extend(info_channels)
 
     # Kumpulkan semua channels dan programmes unik
     match_pool = []
@@ -1846,6 +1854,7 @@ def generate_liveevent_xml(merged_data: dict, max_upcoming: int = 25) -> str:
         xml_lines.append('  </channel>')
 
     # 2. Deklarasi Programmes
+    xml_lines.extend(info_programmes)
     for tvg_id, m, s_idx, srv, s_tag in all_entries:
         league = m.get('league') or 'Sports'
         abbr_league = clean_league_name(league)

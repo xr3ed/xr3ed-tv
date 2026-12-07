@@ -314,8 +314,9 @@ def generate_consolidated_playlist():
         'K-POP': 'https://i.imgur.com/mMbntB5.png',
     }
 
+    epg_sources = 'https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml,https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml'
     output_lines = [
-        '#EXTM3U url-tvg="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml"',
+        f'#EXTM3U url-tvg="{epg_sources}" x-tvg-url="{epg_sources}"',
         '// ========================================================================',
         '// XR3ED TV - MASTER CHANNELS PLAYLIST',
         '// Cleaned, Consolidated Multi-Server & Uniform Badges',

@@ -139,7 +139,8 @@ def generate_playlist():
         nasional_categories[sports_grp] = linear_entries + nasional_categories[sports_grp]
 
     # 7. Susun Playlist Master Final
-    final_lines = ['#EXTM3U url-tvg="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml,https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml"']
+    epg_sources = 'https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml,https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml'
+    final_lines = [f'#EXTM3U url-tvg="{epg_sources}" x-tvg-url="{epg_sources}"']
 
     # 0. 📢 INFO (Paling Atas)
     if '📢 INFO' in nasional_categories:

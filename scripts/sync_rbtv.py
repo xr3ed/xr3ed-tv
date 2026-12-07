@@ -30,6 +30,9 @@ except ImportError:
     AESGCM = None
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
+if script_dir not in sys.path:
+    sys.path.insert(0, script_dir)
+from epg_helper import append_info_epg, append_match_epg, finalize_xmltv
 env_file = os.path.normpath(os.path.join(script_dir, '..', '.env'))
 try:
     from dotenv import load_dotenv
@@ -821,10 +824,19 @@ def main():
                 except Exception:
                     stream_counts[mid] = 1
 
+    now_dt = datetime.now(WIB)
+    epg_file = os.path.splitext(OUTPUT_FILE)[0] + '.xml'
+    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_file}?t={int(now_dt.timestamp())}"
+
+    epg_channels = []
+    epg_programmes = []
+    epg_seen_ids = set()
+    append_info_epg(epg_channels, epg_programmes, now_dt, TG_LOGO, COFFEE_LOGO)
+
     # Tulis playlist M3U
     m3u_lines = [
-        "#EXTM3U",
-        f"# XR3ED LIVE SPORTS PLAYLIST (RBTV+) — Updated: {datetime.now(WIB).strftime('%Y-%m-%d %H:%M')} WIB",
+        f'#EXTM3U url-tvg="{epg_url}" x-tvg-url="{epg_url}"',
+        f"# XR3ED LIVE SPORTS PLAYLIST (RBTV+) — Updated: {now_dt.strftime('%Y-%m-%d %H:%M')} WIB",
         "# Categories: 📢 INFO | 🇮🇩 Indonesia | 🔴 Live Event | ⏳ Upcoming Event",
         "",
         f'#EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="{TG_LOGO}" group-title="{GROUP_INFO}",📢 Gabung Telegram: t.me/CloudstreamXR',
@@ -834,8 +846,6 @@ def main():
         COFFEE_LINK,
         ""
     ]
-
-    now_dt = datetime.now(WIB)
 
     # Filter resolver yang sehat (/health == 200) agar akun yang kena limit 429 otomatis dilewati
     active_resolvers = []
@@ -855,28 +865,44 @@ def main():
         if m['time'] > 0:
             match_dt = datetime.fromtimestamp(m['time'] / 1000, tz=WIB)
             if match_dt.date() == now_dt.date():
-                time_label = match_dt.strftime("%H:%M WIB")
+                short_time = match_dt.strftime("%H:%M")
             else:
-                time_label = match_dt.strftime("%d/%m %H:%M WIB")
+                short_time = match_dt.strftime("%d/%m %H:%M")
         else:
-            time_label = "Upcoming"
+            short_time = "Upcoming"
 
         poster_url = select_match_poster(m, api_host, main_url)
-
-        league_prefix = f"[{m['league']}] " if m['league'] and not m['title'].lower().startswith(m['league'].lower()) else ""
-
-        if m['is_live']:
-            status_prefix = "🔴 LIVE "
-        else:
-            status_prefix = f"⏳ {time_label} "
-
-        base_title = f"{status_prefix}{league_prefix}{m['title']}"
+        sport_name = SPORT_NAMES.get(m.get('sport'), 'Sports')
+        league_disp = (m.get('league') or '').strip() or sport_name
 
         server_count = stream_counts.get(m['id'], 1)
+        tvg_id = f"rbtv-{m['id']}"
+        server_info = f"{server_count} Server (Auto-Failover)" if server_count > 1 else "Server 1"
+
+        # Daftarkan EPG (detail liga & jadwal ada di EPG supaya judul channel ringkas)
+        epg_display_title = f"🔴 [S1] {m['title']}" if m['is_live'] else f"⏳ {short_time} [S1] {m['title']}"
+        append_match_epg(
+            epg_channels,
+            epg_programmes,
+            epg_seen_ids,
+            tvg_id=tvg_id,
+            display_name=epg_display_title,
+            logo=poster_url,
+            now_dt=now_dt,
+            ts_ms=m.get('time', 0) or 0,
+            is_live=m['is_live'],
+            match_title=m['title'],
+            league=league_disp,
+            sport_name=sport_name,
+            server_info=server_info,
+        )
+
         for s_idx in range(server_count):
-            server_suffix = f" [Server {s_idx + 1}]" if server_count > 1 else " [Server 1]"
-            full_title = f"{base_title}{server_suffix}"
-            tvg_id = f"rbtv-{m['id']}"
+            srv_tag = f"[S{s_idx + 1}]"
+            if m['is_live']:
+                full_title = f"🔴 {srv_tag} {m['title']}"
+            else:
+                full_title = f"⏳ {short_time} {srv_tag} {m['title']}"
 
             logo_attr = f' tvg-logo="{poster_url}"' if poster_url else ''
             m3u_lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{full_title}"{logo_attr} group-title="{group_name}",{full_title}')
@@ -913,7 +939,11 @@ def main():
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write("\n".join(m3u_lines))
 
-    log(f"Berhasil menulis {len(m3u_lines)} baris ke {output_path}")
+    epg_output_path = os.path.normpath(os.path.join(script_dir, '..', epg_file))
+    with open(epg_output_path, 'w', encoding='utf-8') as f:
+        f.write(finalize_xmltv(epg_channels, epg_programmes))
+
+    log(f"Berhasil menulis {len(m3u_lines)} baris ke {output_path} dan EPG ke {epg_output_path}")
 
 if __name__ == '__main__':
     main()

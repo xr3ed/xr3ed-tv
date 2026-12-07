@@ -14,6 +14,7 @@ import sys
 import re
 import json
 import base64
+import hashlib
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone, timedelta
@@ -25,6 +26,9 @@ except Exception:
     pass
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
+if script_dir not in sys.path:
+    sys.path.insert(0, script_dir)
+from epg_helper import append_info_epg, append_match_epg, finalize_xmltv
 env_file = os.path.normpath(os.path.join(script_dir, '..', '.env'))
 try:
     from dotenv import load_dotenv
@@ -483,10 +487,18 @@ def parse_all_matches():
 
     return list(parsed_matches.values())
 
-def generate_m3u(matches: list) -> str:
-    now_wib = datetime.now(WIB).strftime('%Y-%m-%d %H:%M')
+def generate_m3u_and_epg(matches: list, epg_filename: str = 'xr3edtv-liveevent3.xml') -> tuple[str, str]:
+    now_dt = datetime.now(WIB)
+    now_wib = now_dt.strftime('%Y-%m-%d %H:%M')
+    epg_url = f"https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/{epg_filename}?t={int(now_dt.timestamp())}"
+
+    epg_channels = []
+    epg_programmes = []
+    epg_seen_ids = set()
+    append_info_epg(epg_channels, epg_programmes, now_dt, TG_LOGO, COFFEE_LOGO)
+
     lines = [
-        "#EXTM3U",
+        f'#EXTM3U url-tvg="{epg_url}" x-tvg-url="{epg_url}"',
         f"# XR3ED LIVE SPORTS PLAYLIST (LIVE EVENT 3) — Updated: {now_wib} WIB",
         "# Categories: 📢 INFO | 🇮🇩 Indonesia | 🔴 Live Event | ⏳ Upcoming Event",
         "",
@@ -527,21 +539,19 @@ def generate_m3u(matches: list) -> str:
 
             is_match_live = (prefix_status == 'LIVE' or m['is_live'])
 
-            # Tentukan label waktu untuk upcoming
-            time_label = ""
+            # Tentukan label waktu untuk upcoming (Opsi A: ringkas di judul, detail di EPG)
+            short_time = ""
             if not is_match_live:
                 if m['timestamp'] > 0:
                     match_dt = datetime.fromtimestamp(m['timestamp'], tz=WIB)
                     if match_dt.date() == now_dt.date():
-                        time_label = match_dt.strftime('%H:%M WIB')
+                        short_time = match_dt.strftime('%H:%M')
                     else:
-                        time_label = match_dt.strftime('%d/%m %H:%M WIB')
+                        short_time = match_dt.strftime('%d/%m %H:%M')
                 elif m['time_str']:
-                    time_label = m['time_str'] if 'WIB' in m['time_str'] else f"{m['time_str']} WIB"
+                    short_time = m['time_str'].replace('WIB', '').strip()
                 else:
-                    time_label = "Upcoming"
-
-            tourn_prefix = f"[{tournament.strip()}] " if tournament else ""
+                    short_time = "Upcoming"
 
             # Urutkan stream berdasarkan skor kualitas & kestabilan CDN tertinggi
             seen_urls = set()
@@ -565,16 +575,30 @@ def generate_m3u(matches: list) -> str:
                 streams_to_write = sorted_streams[:1]
 
             total_streams = len(streams_to_write)
+            tvg_id = f"event3-{hashlib.md5(match_name.encode('utf-8')).hexdigest()[:10]}"
+            epg_display_title = f"🔴 [S1] {match_name}" if is_match_live else f"⏳ {short_time} [S1] {match_name}"
+            append_match_epg(
+                epg_channels,
+                epg_programmes,
+                epg_seen_ids,
+                tvg_id=tvg_id,
+                display_name=epg_display_title,
+                logo=logo,
+                now_dt=now_dt,
+                ts_ms=(m['timestamp'] * 1000) if m['timestamp'] > 0 else 0,
+                is_live=is_match_live,
+                match_title=match_name,
+                league=(tournament or '').strip() or 'Live Sports',
+                sport_name='Sports',
+                server_info=f"{total_streams} Server" if total_streams > 1 else "Server 1",
+            )
 
             for idx, stream in enumerate(streams_to_write):
                 server_num = idx + 1
                 if is_match_live:
-                    if total_streams > 1:
-                        entry_title = f"[S{server_num}] {tourn_prefix}{match_name}"
-                    else:
-                        entry_title = f"LIVE {tourn_prefix}{match_name}"
+                    entry_title = f"🔴 [S{server_num}] {match_name}"
                 else:
-                    entry_title = f"⏳ {time_label} {tourn_prefix}{match_name}"
+                    entry_title = f"⏳ {short_time} [S{server_num}] {match_name}"
 
                 stream_url = stream['url']
                 # Tentukan referer yang tepat (vivo155 -> player.787200.com, sportvideodata -> site_referer)
@@ -586,7 +610,7 @@ def generate_m3u(matches: list) -> str:
                 else:
                     ref = referer_header
 
-                lines.append(f'#EXTINF:-1 tvg-id="event3-{abs(hash(match_name)) % 10000000}" tvg-name="{entry_title}" tvg-logo="{logo}" group-title="{group_title}",{entry_title}')
+                lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{entry_title}" tvg-logo="{logo}" group-title="{group_title}",{entry_title}')
                 lines.append(f'#EXTVLCOPT:http-referrer={ref}')
                 lines.append(f'#EXTVLCOPT:http-user-agent={ua_header}')
                 lines.append(f'#EXTHTTP:{{"User-Agent": "{ua_header}", "Referer": "{ref}"}}')
@@ -600,26 +624,31 @@ def generate_m3u(matches: list) -> str:
     if upcoming_matches:
         add_match_entries(upcoming_matches, GROUP_UPCOMING, 'UPCOMING')
 
-    return "\n".join(lines)
+    return "\n".join(lines), finalize_xmltv(epg_channels, epg_programmes)
 
 def main():
     log("=== Sinkronisasi Live Event 3 Dimulai ===")
     matches = parse_all_matches()
     log(f"Pertandingan tervalidasi: {len(matches)}")
 
-    m3u_content = generate_m3u(matches)
+    epg_file = os.path.splitext(OUTPUT_FILE)[0] + '.xml'
+    m3u_content, epg_content = generate_m3u_and_epg(matches, epg_file)
 
     if os.path.basename(script_dir) == 'scripts':
         out_path = os.path.normpath(os.path.join(script_dir, '..', OUTPUT_FILE))
+        epg_path = os.path.normpath(os.path.join(script_dir, '..', epg_file))
     else:
         out_path = os.path.normpath(os.path.join(script_dir, OUTPUT_FILE))
+        epg_path = os.path.normpath(os.path.join(script_dir, epg_file))
 
     with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(m3u_content)
+    with open(epg_path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(epg_content)
 
-    total_streams = m3u_content.count('http://') + m3u_content.count('https://') - 2
+    total_streams = max(0, sum(1 for l in m3u_content.splitlines() if l.startswith(('http://', 'https://'))) - 2)
     size_kb = os.path.getsize(out_path) / 1024
-    log(f"Playlist berhasil disimpan ke: {out_path} ({size_kb:.1f} KB, {total_streams} streams)")
+    log(f"Playlist berhasil disimpan ke: {out_path} ({size_kb:.1f} KB, {total_streams} streams) dan EPG ke: {epg_path}")
     log("=== Sinkronisasi Live Event 3 Selesai ===")
 
 if __name__ == '__main__':
