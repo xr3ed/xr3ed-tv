@@ -2,8 +2,9 @@
 """
 sync_dtv.py
 Generator playlist xr3ed-dtv.m3u dan XMLTV EPG xr3ed-dtv.xml untuk repo xr3ed/xr3ed-tv.
-Mengambil daftar saluran bersih dari Cloudflare Worker, membersihkan poster header agar netral,
-dan mendistribusikan URL stream secara merata ke Worker.
+Mengambil daftar saluran bersih dari Cloudflare Worker, memvalidasi status saluran
+lewat Worker batch probe, membersihkan poster header agar netral, dan mendistribusikan
+URL stream secara merata ke Worker sehat.
 """
 
 import io
@@ -13,6 +14,7 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.sax.saxutils as saxutils
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -85,12 +87,37 @@ WORKER_KEY = clean_env("DTV_WORKER_KEY")
 OUTPUT_FILE = clean_env("DTV_OUTPUT", "xr3ed-dtv.m3u") or "xr3ed-dtv.m3u"
 
 
-def fetch_catalog() -> tuple[dict, str]:
-    if not WORKER_URLS or not WORKER_KEY:
+def check_healthy_workers(urls: list[str]) -> list[str]:
+    if len(urls) <= 1:
+        return urls
+
+    def probe_one(base: str) -> tuple[str, bool]:
+        req = urllib.request.Request(
+            f"{base}/health",
+            headers={"User-Agent": "xr3ed-tv-sync/1.0"},
+            method="GET",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=5) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                return base, bool(resp.status == 200 and data.get("ok") and data.get("configured"))
+        except Exception:
+            return base, False
+
+    healthy = []
+    with ThreadPoolExecutor(max_workers=min(8, len(urls))) as ex:
+        for base, ok in ex.map(probe_one, urls):
+            if ok:
+                healthy.append(base)
+    return healthy or urls
+
+
+def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
+    if not workers or not WORKER_KEY:
         raise RuntimeError("DTV_WORKER_URLS atau DTV_WORKER_KEY belum diset.")
 
     last_err = None
-    for base in WORKER_URLS:
+    for base in workers:
         req = urllib.request.Request(
             f"{base}/catalog",
             headers={
@@ -107,6 +134,73 @@ def fetch_catalog() -> tuple[dict, str]:
         except Exception as exc:
             last_err = exc
     raise RuntimeError(f"Semua Worker gagal merespons /catalog: {last_err}")
+
+
+def probe_and_filter_channels(channels: list[dict], workers: list[str]) -> list[dict]:
+    probe_targets = [c for c in channels if not c.get("isUpcomingEvent")]
+    if not probe_targets or not workers:
+        return channels
+
+    batches: list[tuple[int, list[str]]] = []
+    batch_size = 12
+    for i in range(0, len(probe_targets), batch_size):
+        batches.append((i // batch_size, [c["id"] for c in probe_targets[i:i + batch_size]]))
+
+    probe_map: dict[str, dict] = {}
+
+    def run_batch(item: tuple[int, list[str]]) -> list[dict]:
+        b_idx, ids = item
+        base = workers[b_idx % len(workers)]
+        payload = json.dumps({"ids": ids}).encode("utf-8")
+        req = urllib.request.Request(
+            f"{base}/probe-batch",
+            data=payload,
+            headers={
+                "X-Worker-Key": WORKER_KEY,
+                "Content-Type": "application/json",
+                "User-Agent": "xr3ed-tv-sync/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                return data.get("results", []) if data.get("ok") else []
+        except Exception:
+            return []
+
+    with ThreadPoolExecutor(max_workers=min(5, len(batches))) as ex:
+        futures = [ex.submit(run_batch, b) for b in batches]
+        for fut in as_completed(futures):
+            for entry in fut.result():
+                cid = entry.get("id")
+                if cid:
+                    probe_map[cid] = entry
+
+    filtered = []
+    removed = 0
+    for ch in channels:
+        if ch.get("isUpcomingEvent"):
+            filtered.append(ch)
+            continue
+        res = probe_map.get(ch["id"])
+        if res is None:
+            # Fail-open jika batch mengalami error jaringan sementara
+            filtered.append(ch)
+            continue
+        if not res.get("alive"):
+            removed += 1
+            continue
+
+        updated = dict(ch)
+        updated["mode"] = res.get("mode", ch.get("mode", "s"))
+        updated["ext"] = res.get("ext", ch.get("ext", "m3u8"))
+        updated["drm"] = res.get("drm")
+        updated["headers"] = res.get("headers") or {}
+        filtered.append(updated)
+
+    print(f"Probe selesai: {len(filtered)} aktif, {removed} saluran mati disaring.", flush=True)
+    return filtered
 
 
 def _color_dist(c1: tuple[int, int, int], c2: tuple[int, int, int]) -> int:
@@ -138,7 +232,6 @@ def strip_top_banner_to_square(img_bytes: bytes) -> bytes:
     if cut_y > 0:
         im = im.crop((0, cut_y, w, h))
 
-    # Trim tepi seragam untuk membuang sisa garis border tipis dan memusatkan logo
     crgb = im.convert("RGB")
     bg_px = crgb.getpixel((min(5, im.width - 1), min(5, im.height - 1)))
     mask = Image.new("L", im.size, 0)
@@ -252,8 +345,8 @@ def format_short_kickoff(ts_ms: int, schedule_fallback: str, now_dt: datetime) -
     return "Upcoming"
 
 
-def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
-    raw_channels = list(data.get("channels", []))
+def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[str]) -> tuple[str, str]:
+    raw_channels = probe_and_filter_channels(list(data.get("channels", [])), active_workers)
     categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
 
@@ -313,11 +406,11 @@ def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
         "",
     ]
 
-    n_workers = len(WORKER_URLS)
+    n_workers = len(active_workers)
     used_tvg_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
 
     for idx, ch in enumerate(channels):
-        worker_url = WORKER_URLS[idx % n_workers]
+        worker_url = active_workers[idx % n_workers]
         ch_id = ch["id"]
         raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
         g_raw = (ch.get("group") or "General").strip()
@@ -352,8 +445,8 @@ def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
                 display_name=display_name,
                 logo=poster_url,
                 now_dt=now_dt,
-                ts_ms=int(ch.get("timestampMs") or 0),
-                is_live=bool(ch.get("isLiveEvent")),
+                ts_ms=ts_ms,
+                is_live=is_live,
                 match_title=ch.get("matchTitle") or raw_name,
                 league=ch.get("league") or "Live Sports",
                 sport_name=ch.get("sport") or "Sports",
@@ -375,6 +468,15 @@ def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
         lines.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{safe_name_attr}" tvg-logo="{poster_url}" group-title="{g_disp}",{display_name}'
         )
+
+        headers = ch.get("headers") or {}
+        if mode == "s" and isinstance(headers, dict):
+            ref_val = (headers.get("Referer") or "").strip()
+            ua_val = (headers.get("User-Agent") or "").strip()
+            if ref_val:
+                lines.append(f"#EXTVLCOPT:http-referrer={ref_val}")
+            if ua_val:
+                lines.append(f"#EXTVLCOPT:http-user-agent={ua_val}")
 
         drm = ch.get("drm")
         if isinstance(drm, dict):
@@ -402,8 +504,10 @@ def main():
     except Exception:
         pass
 
-    data, worker_base = fetch_catalog()
-    m3u_text, xml_text = render_playlist_and_epg(data, worker_base)
+    active_workers = check_healthy_workers(WORKER_URLS)
+    print(f"Worker sehat: {len(active_workers)}/{len(WORKER_URLS)}", flush=True)
+    data, worker_base = fetch_catalog(active_workers)
+    m3u_text, xml_text = render_playlist_and_epg(data, worker_base, active_workers)
 
     out_path = REPO_ROOT / OUTPUT_FILE
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -412,7 +516,7 @@ def main():
     epg_path = REPO_ROOT / (os.path.splitext(OUTPUT_FILE)[0] + ".xml")
     epg_path.write_text(xml_text, encoding="utf-8")
 
-    print(f"Sukses menulis {len(data.get('channels', []))} channel ke {out_path} dan EPG ke {epg_path}")
+    print(f"Sukses menulis {len(data.get('channels', []))} kandidat -> {out_path} dan {epg_path}")
 
 
 if __name__ == "__main__":
