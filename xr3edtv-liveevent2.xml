@@ -25,6 +25,11 @@
     <display-name>⏳ 08/12 15:30 [S1] Persiba Balikpapan vs Persis Solo</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/957675561e78546e8b80325f9b1fe06a.png!w80" />
   </channel>
+  <channel id="rbtv-4458808">
+    <display-name lang="id">🔴 [S1] Al Zulfi vs Dhamk</display-name>
+    <display-name>🔴 [S1] Al Zulfi vs Dhamk</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/13b5359a749536d5adb6ef17cd675219.png!w80" />
+  </channel>
   <channel id="rbtv-4448589">
     <display-name lang="id">🔴 [S1] Prachuap vs Pathum United</display-name>
     <display-name>🔴 [S1] Prachuap vs Pathum United</display-name>
@@ -64,11 +69,6 @@
     <display-name lang="id">🔴 [S1] Bangalore City vs Hal FC</display-name>
     <display-name>🔴 [S1] Bangalore City vs Hal FC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1ab2d1aac9f2839a49a14735f18f04ea.png!w80" />
-  </channel>
-  <channel id="rbtv-4465910">
-    <display-name lang="id">🔴 [S1] Dinamo Kiev U21 vs FC Kharkiv U21</display-name>
-    <display-name>🔴 [S1] Dinamo Kiev U21 vs FC Kharkiv U21</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/cbf49d81936244e2d110ded8ffb1f33c.png!w80" />
   </channel>
   <channel id="rbtv-2296645">
     <display-name lang="id">🔴 [S1] มวยราชดำเนิน น็อกเอาต์ (7 ธันวาคม 2026)</display-name>
@@ -185,11 +185,6 @@
     <display-name>🔴 [S1] Hiroshima vs Akita Northern Happinets</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/24080d2818e83e2d82c7a72f02db0ace.png!w80" />
   </channel>
-  <channel id="rbtv-2293834">
-    <display-name lang="id">🔴 [S1] Alvark Tokyo vs Altiri Chiba</display-name>
-    <display-name>🔴 [S1] Alvark Tokyo vs Altiri Chiba</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/89b38d35baabff51bf0bee892f9df289.png!w80" />
-  </channel>
   <channel id="rbtv-2293835">
     <display-name lang="id">🔴 [S1] Yokohama vs Kyoto</display-name>
     <display-name>🔴 [S1] Yokohama vs Kyoto</display-name>
@@ -209,11 +204,6 @@
     <display-name lang="id">🔴 [S1] Day4</display-name>
     <display-name>🔴 [S1] Day4</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
-  </channel>
-  <channel id="rbtv-4458808">
-    <display-name lang="id">⏳ 19:15 [S1] Al Zulfi vs Dhamk</display-name>
-    <display-name>⏳ 19:15 [S1] Al Zulfi vs Dhamk</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/13b5359a749536d5adb6ef17cd675219.png!w80" />
   </channel>
   <channel id="rbtv-4441113">
     <display-name lang="id">⏳ 19:30 [S1] Vora vs KS Elbasani</display-name>
@@ -285,7 +275,12 @@
     <display-name>⏳ 21:00 [S1] Italia U17 vs Brazil U17</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/775bc655c77d679c193f1982dac04668.png!w80" />
   </channel>
-  <programme start="20261207171147 +0700" stop="20261208191147 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2293853">
+    <display-name lang="id">⏳ 21:00 [S1] University-Ugra vs BC Novosibirsk</display-name>
+    <display-name>⏳ 21:00 [S1] University-Ugra vs BC Novosibirsk</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/c8362d4a66e479921ce15243e24e991e.png!w80" />
+  </channel>
+  <programme start="20261207171651 +0700" stop="20261208191651 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -293,7 +288,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207171147 +0700" stop="20261208191147 +0700" channel="xr3ed-coffee">
+  <programme start="20261207171651 +0700" stop="20261208191651 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -333,6 +328,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/957675561e78546e8b80325f9b1fe06a.png!w80" />
+  </programme>
+  <programme start="20261207191500 +0700" stop="20261207224500 +0700" channel="rbtv-4458808">
+    <title lang="id">Divisi 1 Arab Saudi • LIVE</title>
+    <title>Divisi 1 Arab Saudi • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Divisi 1 Arab Saudi (Sepak Bola)
+⚽ Pertandingan: Al Zulfi vs Dhamk
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 19:15 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/13b5359a749536d5adb6ef17cd675219.png!w80" />
   </programme>
   <programme start="20261207190000 +0700" stop="20261207223000 +0700" channel="rbtv-4448589">
     <title lang="id">Liga 1 Thai • LIVE</title>
@@ -421,17 +427,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1ab2d1aac9f2839a49a14735f18f04ea.png!w80" />
-  </programme>
-  <programme start="20261207170000 +0700" stop="20261207203000 +0700" channel="rbtv-4465910">
-    <title lang="id">Liga Pemuda • LIVE</title>
-    <title>Liga Pemuda • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pemuda (Sepak Bola)
-⚽ Pertandingan: Dinamo Kiev U21 vs FC Kharkiv U21
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/cbf49d81936244e2d110ded8ffb1f33c.png!w80" />
   </programme>
   <programme start="20261207191000 +0700" stop="20261207224000 +0700" channel="rbtv-2296645">
     <title lang="id">มวยราชดำเนิน น็อกเอาต์ (7 ธันวาคม 2026) • LIVE</title>
@@ -686,17 +681,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/24080d2818e83e2d82c7a72f02db0ace.png!w80" />
   </programme>
-  <programme start="20261207170500 +0700" stop="20261207203500 +0700" channel="rbtv-2293834">
-    <title lang="id">B.League • LIVE</title>
-    <title>B.League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: B.League (Basket)
-⚽ Pertandingan: Alvark Tokyo vs Altiri Chiba
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:05 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/89b38d35baabff51bf0bee892f9df289.png!w80" />
-  </programme>
   <programme start="20261207170500 +0700" stop="20261207203500 +0700" channel="rbtv-2293835">
     <title lang="id">B.League • LIVE</title>
     <title>B.League • LIVE</title>
@@ -719,7 +703,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/d304b1c20b797f3a435ed2375ece319a.png!w80" />
   </programme>
-  <programme start="20261207150000 +0700" stop="20261207224147 +0700" channel="rbtv-1981155">
+  <programme start="20261207150000 +0700" stop="20261207224651 +0700" channel="rbtv-1981155">
     <title lang="id">Billiards • LIVE</title>
     <title>Billiards • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Billiards (Golf)
@@ -730,7 +714,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261207132000 +0700" stop="20261207224147 +0700" channel="rbtv-2295987">
+  <programme start="20261207132000 +0700" stop="20261207224651 +0700" channel="rbtv-2295987">
     <title lang="id">Road To TTL 2027 • LIVE</title>
     <title>Road To TTL 2027 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Road To TTL 2027 (Kriket)
@@ -740,17 +724,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
-  </programme>
-  <programme start="20261207191500 +0700" stop="20261207224500 +0700" channel="rbtv-4458808">
-    <title lang="id">Divisi 1 Arab Saudi • Kickoff 19:15 WIB</title>
-    <title>Divisi 1 Arab Saudi • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Divisi 1 Arab Saudi (Sepak Bola)
-⚽ Pertandingan: Al Zulfi vs Dhamk
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/13b5359a749536d5adb6ef17cd675219.png!w80" />
   </programme>
   <programme start="20261207193000 +0700" stop="20261207230000 +0700" channel="rbtv-4441113">
     <title lang="id">Liga Super Albania • Kickoff 19:30 WIB</title>
@@ -905,5 +878,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/775bc655c77d679c193f1982dac04668.png!w80" />
+  </programme>
+  <programme start="20261207210000 +0700" stop="20261208003000 +0700" channel="rbtv-2293853">
+    <title lang="id">Liga Super • Kickoff 21:00 WIB</title>
+    <title>Liga Super • Kickoff 21:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Super (Basket)
+⚽ Pertandingan: University-Ugra vs BC Novosibirsk
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/c8362d4a66e479921ce15243e24e991e.png!w80" />
   </programme>
 </tv>

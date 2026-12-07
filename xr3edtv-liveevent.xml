@@ -15,10 +15,10 @@
     <display-name>🔴 [S1] Veres Rivne vs FC Livyi Bereh Kyiv</display-name>
     <icon src="https://s.312977.com/data/65ffcb9b065fc2b4d08918c4911b8d03.png" />
   </channel>
-  <channel id="kltra_9fb665af-fea1-4be7-a45f-6138826_s1">
-    <display-name lang="id">🔴 [S1] Araz Nakhchivan vs Qarabag FK</display-name>
-    <display-name>🔴 [S1] Araz Nakhchivan vs Qarabag FK</display-name>
-    <icon src="https://s.312977.com/data/9eb7edc7f5915859a5948c42dfc7e9b8.png" />
+  <channel id="kltra_liveevents_44443875_s1">
+    <display-name lang="id">🔴 [S1] Yehor Riadynskyi vs Aleksandr Zhirnov</display-name>
+    <display-name>🔴 [S1] Yehor Riadynskyi vs Aleksandr Zhirnov</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_e7c966c6-8dd5-409a-a0ea-6138835_s1">
     <display-name lang="id">🔴 [S1] Prachuap FC vs BG Pathum United FC</display-name>
@@ -104,16 +104,6 @@
     <display-name lang="id">🔴 [S1] SHB Da Nang vs Viettel FC</display-name>
     <display-name>🔴 [S1] SHB Da Nang vs Viettel FC</display-name>
     <icon src="https://s.312977.com/data/6cf0ca24f7f98accfd0c233ea9fd92d6.png" />
-  </channel>
-  <channel id="kltra_9304fbc4-d082-45ff-ace5-6138886_s1">
-    <display-name lang="id">⏳ 19:15 [S1] Al Zulfi vs Damac FC</display-name>
-    <display-name>⏳ 19:15 [S1] Al Zulfi vs Damac FC</display-name>
-    <icon src="https://s.312977.com/data/ebdf5386b3937efd330c777bb5848281.jpg" />
-  </channel>
-  <channel id="kltra_9304fbc4-d082-45ff-ace5-6138886_s2">
-    <display-name lang="id">⏳ 19:15 [S2] Al Zulfi vs Damac FC</display-name>
-    <display-name>⏳ 19:15 [S2] Al Zulfi vs Damac FC</display-name>
-    <icon src="https://s.312977.com/data/ebdf5386b3937efd330c777bb5848281.jpg" />
   </channel>
   <channel id="od_tsdb-2533332_s1">
     <display-name lang="id">⏳ 19:30 [S1] Vora vs Elbasani</display-name>
@@ -260,6 +250,16 @@
     <display-name>⏳ 08/12 00:30 [S1] Dinamo City vs Vllaznia Shkodër</display-name>
     <icon src="https://damitv.st/img/cards/m/b32e321ca7464afa.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_mm-own-160fa40568_s1">
+    <display-name lang="id">⏳ 08/12 00:30 [S1] Venezia vs Sassuolo</display-name>
+    <display-name>⏳ 08/12 00:30 [S1] Venezia vs Sassuolo</display-name>
+    <icon src="https://damitv.st/img/cards/ita.1/401875011.jpg?v=light1nf" />
+  </channel>
+  <channel id="od_mm-own-160fa40568_s2">
+    <display-name lang="id">⏳ 08/12 00:30 [S2] Venezia vs Sassuolo</display-name>
+    <display-name>⏳ 08/12 00:30 [S2] Venezia vs Sassuolo</display-name>
+    <icon src="https://damitv.st/img/cards/ita.1/401875011.jpg?v=light1nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -295,7 +295,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261207171144 +0700" stop="20261208191144 +0700" channel="xr3ed-telegram">
+  <programme start="20261207171647 +0700" stop="20261208191647 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -303,7 +303,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261207171144 +0700" stop="20261208191144 +0700" channel="xr3ed-coffee">
+  <programme start="20261207171647 +0700" stop="20261208191647 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -322,16 +322,16 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/65ffcb9b065fc2b4d08918c4911b8d03.png" />
   </programme>
-  <programme start="20261207173000 +0700" stop="20261207210000 +0700" channel="kltra_9fb665af-fea1-4be7-a45f-6138826_s1">
-    <title lang="id">Azerbaijan Premier League • LIVE</title>
-    <title>Azerbaijan Premier League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Azerbaijan Premier League
-⚔️ Pertandingan: Araz Nakhchivan vs Qarabag FK
+  <programme start="20261207191000 +0700" stop="20261207224000 +0700" channel="kltra_liveevents_44443875_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Yehor Riadynskyi vs Aleksandr Zhirnov
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+⏰ Kickoff: 19:10 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/9eb7edc7f5915859a5948c42dfc7e9b8.png" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261207190000 +0700" stop="20261207223000 +0700" channel="kltra_e7c966c6-8dd5-409a-a0ea-6138835_s1">
     <title lang="id">Thai League 1 • LIVE</title>
@@ -519,28 +519,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/6cf0ca24f7f98accfd0c233ea9fd92d6.png" />
-  </programme>
-  <programme start="20261207191500 +0700" stop="20261207224500 +0700" channel="kltra_9304fbc4-d082-45ff-ace5-6138886_s1">
-    <title lang="id">Saudi Arabia First Division • Kickoff 19:15 WIB</title>
-    <title>Saudi Arabia First Division • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Saudi Arabia First Division
-⚔️ Pertandingan: Al Zulfi vs Damac FC
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/ebdf5386b3937efd330c777bb5848281.jpg" />
-  </programme>
-  <programme start="20261207191500 +0700" stop="20261207224500 +0700" channel="kltra_9304fbc4-d082-45ff-ace5-6138886_s2">
-    <title lang="id">Saudi Arabia First Division • Kickoff 19:15 WIB</title>
-    <title>Saudi Arabia First Division • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Saudi Arabia First Division
-⚔️ Pertandingan: Al Zulfi vs Damac FC
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/ebdf5386b3937efd330c777bb5848281.jpg" />
   </programme>
   <programme start="20261207193000 +0700" stop="20261207230000 +0700" channel="od_tsdb-2533332_s1">
     <title lang="id">Albanian Superliga • Kickoff 19:30 WIB</title>
@@ -860,6 +838,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/b32e321ca7464afa.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261208003000 +0700" stop="20261208040000 +0700" channel="od_mm-own-160fa40568_s1">
+    <title lang="id">Serie A • Kickoff 00:30 WIB</title>
+    <title>Serie A • Kickoff 00:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Serie A
+⚔️ Pertandingan: Venezia vs Sassuolo
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ita.1/401875011.jpg?v=light1nf" />
+  </programme>
+  <programme start="20261208003000 +0700" stop="20261208040000 +0700" channel="od_mm-own-160fa40568_s2">
+    <title lang="id">Serie A • Kickoff 00:30 WIB</title>
+    <title>Serie A • Kickoff 00:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Serie A
+⚔️ Pertandingan: Venezia vs Sassuolo
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: [S2] - Server 2 (SD | Paramount+ EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ita.1/401875011.jpg?v=light1nf" />
   </programme>
   <programme start="20261207000000 +0700" stop="20261208000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
