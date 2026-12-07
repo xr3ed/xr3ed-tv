@@ -241,19 +241,41 @@ def append_linear_epg(
     programmes_xml.append("  </programme>")
 
 
+def format_short_kickoff(ts_ms: int, schedule_fallback: str, now_dt: datetime) -> str:
+    if ts_ms and ts_ms > 0:
+        dt = datetime.fromtimestamp(ts_ms / 1000, tz=WIB)
+        if dt.date() == now_dt.date():
+            return dt.strftime("%H:%M")
+        return dt.strftime("%d/%m %H:%M")
+    if schedule_fallback:
+        return schedule_fallback.split("WIB")[0].strip() or "Upcoming"
+    return "Upcoming"
+
+
 def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
-    channels = list(data.get("channels", []))
+    raw_channels = list(data.get("channels", []))
     categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
 
-    channels.sort(
-        key=lambda c: (
-            0 if (c.get("group") or "").upper() == "EVENT" else 1,
-            cat_rank.get(c.get("group", ""), 999),
-            0 if c.get("isLiveEvent") else 1,
-            c.get("order", 0),
-        )
-    )
+    live_events = []
+    upcoming_events = []
+    linear_channels = []
+    for c in raw_channels:
+        g_up = (c.get("group") or "").upper()
+        if g_up == "EVENT" or c.get("isLiveEvent") or c.get("isUpcomingEvent"):
+            if c.get("isLiveEvent"):
+                live_events.append(c)
+            else:
+                upcoming_events.append(c)
+        else:
+            linear_channels.append(c)
+
+    live_events.sort(key=lambda c: c.get("order", 0))
+    upcoming_events.sort(key=lambda c: (int(c.get("timestampMs") or 99_999_999_999_999), c.get("order", 0)))
+    upcoming_events = upcoming_events[:10]
+    linear_channels.sort(key=lambda c: (cat_rank.get(c.get("group", ""), 999), c.get("order", 0)))
+
+    channels = live_events + upcoming_events + linear_channels
 
     now_dt = datetime.now(WIB)
     epg_file = os.path.splitext(OUTPUT_FILE)[0] + ".xml"
@@ -264,11 +286,16 @@ def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
     epg_seen_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
     append_info_epg(epg_channels, epg_programmes, now_dt, TG_LOGO, COFFEE_LOGO)
 
+    def resolve_group_label(c: dict) -> str:
+        g_raw = (c.get("group") or "General").strip()
+        if g_raw.upper() == "EVENT" or c.get("isLiveEvent") or c.get("isUpcomingEvent"):
+            return "🔴 Live Event" if c.get("isLiveEvent") else "⏳ Upcoming Event"
+        return CATEGORY_LABELS.get(g_raw.upper(), g_raw)
+
     active_cats_display = [GROUP_INFO]
     seen_cats_disp = {GROUP_INFO}
     for c in channels:
-        g_raw = (c.get("group") or "General").strip()
-        g_disp = CATEGORY_LABELS.get(g_raw.upper(), g_raw)
+        g_disp = resolve_group_label(c)
         if g_disp not in seen_cats_disp:
             seen_cats_disp.add(g_disp)
             active_cats_display.append(g_disp)
@@ -294,10 +321,19 @@ def render_playlist_and_epg(data: dict, worker_base: str) -> tuple[str, str]:
         ch_id = ch["id"]
         raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
         g_raw = (ch.get("group") or "General").strip()
-        g_disp = CATEGORY_LABELS.get(g_raw.upper(), g_raw).replace('"', "'")
-        is_event = g_raw.upper() == "EVENT" or bool(ch.get("isLiveEvent"))
+        g_disp = resolve_group_label(ch).replace('"', "'")
+        is_live = bool(ch.get("isLiveEvent"))
+        is_event = g_raw.upper() == "EVENT" or is_live or bool(ch.get("isUpcomingEvent"))
+        ts_ms = int(ch.get("timestampMs") or 0)
 
-        display_name = f"🔴 [LIVE] {raw_name}" if is_event and ch.get("isLiveEvent") else raw_name
+        if is_event and is_live:
+            display_name = f"🔴 [LIVE] {raw_name}"
+        elif is_event:
+            short_time = format_short_kickoff(ts_ms, str(ch.get("schedule") or ""), now_dt)
+            display_name = f"⏳ {short_time} {raw_name}"
+        else:
+            display_name = raw_name
+
         poster_url = resolve_channel_poster(ch, worker_base)
 
         raw_tvg = (ch.get("tvgId") or "").replace('"', "").strip()

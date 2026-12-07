@@ -147,6 +147,7 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.m3u
 📂 [xr3ed-dtv.m3u]
  ├── 📢 INFO (Telegram: t.me/CloudstreamXR & Lynk.id: lynk.id/xr3ed)
  ├── 🔴 Live Event (Pertandingan olahraga yang SEDANG LIVE saat ini)
+ ├── ⏳ Upcoming Event (Hingga 10 jadwal pertandingan terdekat mendatang)
  ├── 🇮🇩 NASIONAL (Channel TV Nasional Indonesia)
  ├── ⚽ SPORTS (beIN Sports, SPOTV, Sportstars, Soccer, Fight & Golf)
  ├── 🏟️ SPORT+ (beIN+, TNT Sports, TSN, F1 TV, MotoGP, Fox Sports, FanCode, Fubo)
