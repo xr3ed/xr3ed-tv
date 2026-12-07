@@ -107,6 +107,7 @@ jobs:
         continue-on-error: true
         env:
           DTV_WORKER_URLS: ${{ secrets.DTV_WORKER_URLS }}
+          DTV_WORKER_WEIGHTS: '1,1,1,1,1'
           DTV_WORKER_KEY: ${{ secrets.DTV_WORKER_KEY }}
           DTV_OUTPUT: 'xr3ed-dtv.m3u'
         run: |

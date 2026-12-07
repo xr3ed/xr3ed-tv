@@ -11,6 +11,7 @@ import io
 import json
 import os
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.sax.saxutils as saxutils
@@ -83,15 +84,28 @@ WORKER_URLS = [
     for u in clean_env("DTV_WORKER_URLS").split(",")
     if u.strip()
 ]
+WORKER_WEIGHTS_RAW = clean_env("DTV_WORKER_WEIGHTS")
 WORKER_KEY = clean_env("DTV_WORKER_KEY")
 OUTPUT_FILE = clean_env("DTV_OUTPUT", "xr3ed-dtv.m3u") or "xr3ed-dtv.m3u"
 
 
-def check_healthy_workers(urls: list[str]) -> list[str]:
-    if len(urls) <= 1:
-        return urls
+def check_healthy_workers(urls: list[str]) -> list[tuple[str, int]]:
+    weights_parsed: list[int] = []
+    if WORKER_WEIGHTS_RAW:
+        for w_tok in WORKER_WEIGHTS_RAW.split(","):
+            w_tok = w_tok.strip()
+            if not w_tok:
+                continue
+            try:
+                weights_parsed.append(max(1, int(w_tok)))
+            except ValueError:
+                weights_parsed.append(1)
 
-    def probe_one(base: str) -> tuple[str, bool]:
+    if len(urls) <= 1:
+        return [(u, weights_parsed[i] if i < len(weights_parsed) else 1) for i, u in enumerate(urls)]
+
+    def probe_one(item: tuple[int, str]) -> tuple[int, str, bool]:
+        idx, base = item
         req = urllib.request.Request(
             f"{base}/health",
             headers={"User-Agent": "xr3ed-tv-sync/1.0"},
@@ -100,16 +114,34 @@ def check_healthy_workers(urls: list[str]) -> list[str]:
         try:
             with urllib.request.urlopen(req, timeout=5) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-                return base, bool(resp.status == 200 and data.get("ok") and data.get("configured"))
+                return idx, base, bool(resp.status == 200 and data.get("ok") and data.get("configured"))
         except Exception:
-            return base, False
+            return idx, base, False
 
-    healthy = []
+    healthy: list[tuple[int, str, int]] = []
     with ThreadPoolExecutor(max_workers=min(8, len(urls))) as ex:
-        for base, ok in ex.map(probe_one, urls):
+        for idx, base, ok in ex.map(probe_one, enumerate(urls)):
             if ok:
-                healthy.append(base)
-    return healthy or urls
+                w = weights_parsed[idx] if idx < len(weights_parsed) else 1
+                healthy.append((idx, base, w))
+    if not healthy:
+        for idx, base in enumerate(urls):
+            w = weights_parsed[idx] if idx < len(weights_parsed) else 1
+            healthy.append((idx, base, w))
+    healthy.sort(key=lambda x: (-x[2], x[0]))
+    return [(base, w) for _, base, w in healthy]
+
+
+def build_weighted_pool(healthy_workers: list[tuple[str, int]]) -> list[str]:
+    if not healthy_workers:
+        return []
+    max_w = max(w for _, w in healthy_workers)
+    pool: list[str] = []
+    for rnd in range(max_w):
+        for base, w in healthy_workers:
+            if rnd < w:
+                pool.append(base)
+    return pool
 
 
 def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
@@ -345,7 +377,7 @@ def format_short_kickoff(ts_ms: int, schedule_fallback: str, now_dt: datetime) -
     return "Upcoming"
 
 
-def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[str]) -> tuple[str, str]:
+def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[str], weighted_pool: list[str]) -> tuple[str, str]:
     raw_channels = probe_and_filter_channels(list(data.get("channels", [])), active_workers)
     categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
@@ -406,12 +438,15 @@ def render_playlist_and_epg(data: dict, worker_base: str, active_workers: list[s
         "",
     ]
 
-    n_workers = len(active_workers)
+    pool = weighted_pool or active_workers
+    n_pool = len(pool)
+    rotate_slot = int(time.time() // 300)
     used_tvg_ids: set[str] = {"xr3ed-telegram", "xr3ed-coffee"}
 
     for idx, ch in enumerate(channels):
-        worker_url = active_workers[idx % n_workers]
         ch_id = ch["id"]
+        ch_hash = sum(ord(c) for c in str(ch_id))
+        worker_url = pool[(ch_hash + rotate_slot + idx) % n_pool]
         raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
         g_raw = (ch.get("group") or "General").strip()
         g_disp = resolve_group_label(ch).replace('"', "'")
@@ -504,10 +539,12 @@ def main():
     except Exception:
         pass
 
-    active_workers = check_healthy_workers(WORKER_URLS)
-    print(f"Worker sehat: {len(active_workers)}/{len(WORKER_URLS)}", flush=True)
+    healthy_weighted = check_healthy_workers(WORKER_URLS)
+    active_workers = [base for base, _ in healthy_weighted]
+    weighted_pool = build_weighted_pool(healthy_weighted)
+    print(f"Worker sehat: {len(active_workers)}/{len(WORKER_URLS)} | pool={len(weighted_pool)}", flush=True)
     data, worker_base = fetch_catalog(active_workers)
-    m3u_text, xml_text = render_playlist_and_epg(data, worker_base, active_workers)
+    m3u_text, xml_text = render_playlist_and_epg(data, worker_base, active_workers, weighted_pool)
 
     out_path = REPO_ROOT / OUTPUT_FILE
     out_path.parent.mkdir(parents=True, exist_ok=True)
