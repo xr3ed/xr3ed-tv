@@ -923,7 +923,8 @@ def main():
         server_info = f"{server_count} Server (Auto-Failover)" if server_count > 1 else "Server 1"
 
         # Daftarkan EPG (detail liga & jadwal ada di EPG supaya judul channel ringkas)
-        epg_display_title = f"🔴 [S1] {m['title']}" if m['is_live'] else f"⏳ {short_time} [S1] {m['title']}"
+        epg_srv_prefix = "[S1] " if server_count > 1 else ""
+        epg_display_title = f"🔴 {epg_srv_prefix}{m['title']}" if m['is_live'] else f"⏳ {short_time} {epg_srv_prefix}{m['title']}"
         append_match_epg(
             epg_channels,
             epg_programmes,
@@ -942,11 +943,11 @@ def main():
 
         used_bases = set()
         for s_idx in range(server_count):
-            srv_tag = f"[S{s_idx + 1}]"
+            srv_tag = f"[S{s_idx + 1}] " if server_count > 1 else ""
             if m['is_live']:
-                full_title = f"🔴 {srv_tag} {m['title']}"
+                full_title = f"🔴 {srv_tag}{m['title']}"
             else:
-                full_title = f"⏳ {short_time} {srv_tag} {m['title']}"
+                full_title = f"⏳ {short_time} {srv_tag}{m['title']}"
 
             logo_attr = f' tvg-logo="{poster_url}"' if poster_url else ''
             m3u_lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{full_title}"{logo_attr} group-title="{group_name}",{full_title}')
