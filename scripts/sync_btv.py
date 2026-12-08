@@ -3,8 +3,8 @@
 sync_btv.py
 Generator playlist xr3ed-btv.m3u dan XMLTV EPG xr3ed-btv.xml untuk repo xr3ed/xr3ed-tv.
 Mengambil katalog terdekripsi dari btv-resolver-worker (5 akun hybrid pool),
-memvalidasi saluran prioritas lewat /probe-batch, membersihkan judul & kategori,
-dan mendistribusikan URL stream (/s redirect & /ev proxy + /lic Widevine) secara merata.
+memvalidasi saluran 24/7 prioritas lewat /probe-batch sambil mempertahankan seluruh
+kategori Live Event & Liga secara utuh, dan mendistribusikan URL stream (/s & /ev + /lic).
 """
 
 import json
@@ -36,22 +36,36 @@ COFFEE_LINK = f"{RAW_BASE}/assets/info_qris.m3u8"
 COFFEE_LOGO = f"{RAW_BASE}/assets/coffee.png"
 
 CATEGORY_LABELS = {
-    "EVENT HOT": "🔥 Event Hot",
+    "EVENT HOT": "🔥 EVENT HOT",
+    "🔴LIVE EVENT NOW 1🔴": "🔴 LIVE EVENT NOW 1",
+    "🔴LIVE EVENT NOW 2🔴": "🔴 LIVE EVENT NOW 2",
+    "🟡LIVE EVENT RBTV🟡": "🟡 LIVE EVENT RBTV",
+    "🔵LIVE EVENT JALA🔵": "🔵 LIVE EVENT JALA",
+    "🟢LIVE EVENT APP & 90s🟢": "🟢 LIVE EVENT APP & 90s",
+    "🟢LIVE EVENT KOI & GLTV🔵": "🟢 LIVE EVENT KOI & GLTV",
+    "🔴LIVE EVENT | XOILACZ🔴": "🔴 LIVE EVENT XOILACZ",
+    "🔔JADWAL LIVE (UPCOMING)": "🔔 JADWAL LIVE (UPCOMING)",
+    "🔥LIVE EVENT | FIGHT🥊": "🥊 LIVE EVENT FIGHT",
+    "LIVE EVENT | BULUTANGKIS 🏸": "🏸 LIVE EVENT BULUTANGKIS",
+    "LIVE EVENT | VOLI 🏐": "🏐 LIVE EVENT VOLI",
+    "LIVE EVENT | NBA-MLB-NFL": "🏀 LIVE EVENT NBA-MLB-NFL",
+    "LIVE EVENT | TENNIS 🎾": "🎾 LIVE EVENT TENNIS",
+    "🇮🇩BRI SUPER LEAGUE | BONE TV": "🇮🇩 BRI SUPER LEAGUE",
+    "🇮🇩CHAMPIONSHIP LIGA 2 INDONESIA | BONE TV": "🇮🇩 LIGA 2 INDONESIA",
+    "🟢AFC U20 Asian Cup | BONE TV🟢": "🟢 AFC U20 ASIAN CUP",
+    "CHANNEL |  MOTOGP & F1": "🏎️ MOTOGP & F1",
+    "LIGA CHAMPION🏆": "🏆 LIGA CHAMPION",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿LIGA INGGRIS": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIGA INGGRIS",
+    "🇪🇸LIGA SPANYOL": "🇪🇸 LIGA SPANYOL",
+    "🇮🇹LIGA ITALIA": "🇮🇹 LIGA ITALIA",
+    "🇩🇪LIGA JERMAN": "🇩🇪 LIGA JERMAN",
+    "🇳🇱LIGA BELANDA EREDIVISIE": "🇳🇱 LIGA BELANDA",
     "INDONESIA TV": "🇮🇩 NASIONAL",
     "DENS TV": "📺 DENS TV",
     "DUNGU TV": "📡 DTV FEED",
     "VIP - SPORTS ⭐": "⭐ VIP SPORTS",
     "BEIN SPORTS TV": "🏆 BEIN SPORTS",
     "SKY SPORTS TV": "📡 SKY SPORTS",
-    "CHANNEL |  MOTOGP & F1": "🏎️ MOTOGP & F1",
-    "LIGA CHAMPION🏆": "🏆 LIGA CHAMPION",
-    "🇮🇩BRI SUPER LEAGUE | BONE TV": "🇮🇩 BRI SUPER LEAGUE",
-    "🇮🇩CHAMPIONSHIP LIGA 2 INDONESIA | BONE TV": "🇮🇩 LIGA 2 INDONESIA",
-    "🏴󠁧󠁢󠁥󠁮󠁧󠁿LIGA INGGRIS": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIGA INGGRIS",
-    "🇪🇸LIGA SPANYOL": "🇪🇸 LIGA SPANYOL",
-    "🇮🇹LIGA ITALIA": "🇮🇹 LIGA ITALIA",
-    "🇩🇪LIGA JERMAN": "🇩🇪 LIGA JERMAN",
-    "🇳🇱LIGA BELANDA EREDIVISIE": "🇳🇱 LIGA BELANDA",
     "SPORTS BONE TV 2 🔵": "⚽ SPORTS 2",
     "SPORTS BONE TV 3 🔵": "🏟️ SPORTS 3",
     "MOVIES 🇮🇩": "🎬 MOVIES",
@@ -69,17 +83,17 @@ CATEGORY_LABELS = {
     "🇸🇦 ARABIC TV (TIMUR TENGAH) 👳‍♀️": "🇸🇦 ARABIC TV",
 }
 
+CATEGORY_ORDER = list(CATEGORY_LABELS.keys())
+CATEGORY_ORDER_INDEX = {k: i for i, k in enumerate(CATEGORY_ORDER)}
+
+# Probe hanya kategori TV 24/7 utama agar live event yang belum kickoff tidak terhapus
 PRIORITY_PROBE_GROUPS = {
-    "EVENT HOT",
     "INDONESIA TV",
     "DENS TV",
     "VIP - SPORTS ⭐",
     "BEIN SPORTS TV",
     "SKY SPORTS TV",
     "CHANNEL |  MOTOGP & F1",
-    "LIGA CHAMPION🏆",
-    "🇮🇩BRI SUPER LEAGUE | BONE TV",
-    "🇮🇩CHAMPIONSHIP LIGA 2 INDONESIA | BONE TV",
     "MOVIES 🇮🇩",
     "HBO GROUP",
     "MALAYSIA",
@@ -116,10 +130,13 @@ SPORT_POSTERS = {
     "handball": "handball.png",
 }
 
-STATUS_BRACKET_RE = re.compile(r"^\s*\[(?:🔴\s*LIVE|⏰\s*UPCOMING)[^\]]*\]\s*", re.IGNORECASE)
+STATUS_BRACKET_RE = re.compile(
+    r"^\s*(?:🔴\s*)?\[(?:🔴\s*LIVE|⏰\s*UPCOMING|⏳\s*UPCOMING|LIVE)[^\]]*\]\s*(?:⏰\s*\d{1,2}:\d{2}\s*WIB\s*)?(?:\d{1,2}:\d{2}\s*WIB(?:\s+\d{1,2}/\d{1,2})?\s*-\s*)?",
+    re.IGNORECASE,
+)
 LEAGUE_BRACKET_RE = re.compile(r"^\s*\[([^\]]+)\]\s*(.+)$")
-TRAILING_TAG_RE = re.compile(r"\s*\[(?:RBTV|App|90S|GL|ODI|SEA|LNS)\]\s*$", re.IGNORECASE)
-UPCOMING_TIME_RE = re.compile(r"\[⏰\s*UPCOMING\s*([^\]]+)\]", re.IGNORECASE)
+TRAILING_TAG_RE = re.compile(r"\s*\[(?:RBTV|App|90S|GL|ODI|SEA|LNS|Zhubo|HOST[^\]]*)\]\s*$", re.IGNORECASE)
+UPCOMING_TIME_RE = re.compile(r"(?:\[⏰\s*UPCOMING\s*([^\]]+)\]|⏰\s*(\d{1,2}:\d{2})\s*WIB|(\d{1,2}:\d{2})\s*WIB)", re.IGNORECASE)
 
 
 def clean_env(name: str, default: str = "") -> str:
@@ -243,11 +260,9 @@ def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
 
 
 def should_probe_channel(ch: dict) -> bool:
-    if ch.get("isUpcomingEvent"):
+    if ch.get("isEvent") or ch.get("isLiveEvent") or ch.get("isUpcomingEvent"):
         return False
     if PROBE_ALL:
-        return True
-    if ch.get("isLiveEvent") or ch.get("isEvent"):
         return True
     return (ch.get("group") or "").strip() in PRIORITY_PROBE_GROUPS
 
@@ -314,7 +329,7 @@ def probe_and_filter_channels(channels: list[dict], workers: list[str]) -> list[
         updated["headers"] = res.get("headers") or {}
         filtered.append(updated)
 
-    print(f"Probe BoneTV selesai: {len(filtered)} aktif, {removed} saluran mati disaring.", flush=True)
+    print(f"Probe BoneTV selesai: {len(filtered)} aktif, {removed} saluran 24/7 mati disaring.", flush=True)
     return filtered
 
 
@@ -368,7 +383,9 @@ def format_short_kickoff(start_sec: int, raw_name: str, now_dt: datetime) -> str
         return dt.strftime("%d/%m %H:%M")
     m = UPCOMING_TIME_RE.search(raw_name or "")
     if m:
-        return m.group(1).split("WIB")[0].strip() or "Upcoming"
+        val = (m.group(1) or m.group(2) or m.group(3) or "").split("WIB")[0].strip()
+        if val:
+            return val
     return "Upcoming"
 
 
@@ -415,10 +432,6 @@ def append_linear_epg(
 
 def resolve_group_label(c: dict) -> str:
     g_raw = (c.get("group") or "Lainnya").strip()
-    if g_raw == "EVENT HOT":
-        return "🔴 Live Event" if c.get("isLiveEvent") else "🔥 Event Hot"
-    if c.get("isEvent") or c.get("isLiveEvent") or c.get("isUpcomingEvent"):
-        return "🔴 Live Event" if c.get("isLiveEvent") else "⏳ Upcoming Event"
     if g_raw in CATEGORY_LABELS:
         return CATEGORY_LABELS[g_raw]
     cleaned = g_raw.replace("| BONE TV 🇮🇩", "").replace("| BONE TV", "").replace("| BONE 🇮🇩", "").strip()
@@ -434,31 +447,23 @@ def render_playlist_and_epg(
 ) -> tuple[str, str]:
     raw_channels = probe_and_filter_channels(list(data.get("channels", [])), active_workers)
     categories = list(data.get("categories", []))
-    cat_rank = {c: i for i, c in enumerate(categories)}
+    raw_cat_rank = {c: i for i, c in enumerate(categories)}
 
-    live_events = []
-    hot_upcoming = []
-    other_upcoming = []
-    linear_channels = []
-
-    for c in raw_channels:
-        if c.get("isLiveEvent"):
-            live_events.append(c)
-        elif c.get("isUpcomingEvent"):
-            if (c.get("group") or "").strip() == "EVENT HOT":
-                hot_upcoming.append(c)
-            else:
-                other_upcoming.append(c)
+    def group_sort_key(ch: dict) -> tuple:
+        g_raw = (ch.get("group") or "Lainnya").strip()
+        curated_idx = CATEGORY_ORDER_INDEX.get(g_raw)
+        if curated_idx is not None:
+            cat_pos = (0, curated_idx)
+        elif "LIVE" in g_raw.upper() or "EVENT" in g_raw.upper():
+            cat_pos = (1, raw_cat_rank.get(g_raw, 999))
         else:
-            linear_channels.append(c)
+            cat_pos = (2, raw_cat_rank.get(g_raw, 999))
+        is_live_rank = 0 if ch.get("isLiveEvent") else 1
+        start_sec = int(ch.get("startEpochSec") or 0)
+        start_rank = start_sec if start_sec > 0 else 9_999_999_999
+        return (cat_pos, is_live_rank, start_rank, int(ch.get("order") or 0))
 
-    live_events.sort(key=lambda c: (0 if c.get("group") == "EVENT HOT" else 1, c.get("startEpochSec") or 9_999_999_999, c.get("order", 0)))
-    hot_upcoming.sort(key=lambda c: (c.get("startEpochSec") or 9_999_999_999, c.get("order", 0)))
-    other_upcoming.sort(key=lambda c: (c.get("startEpochSec") or 9_999_999_999, c.get("order", 0)))
-    upcoming_events = hot_upcoming + other_upcoming[:30]
-    linear_channels.sort(key=lambda c: (cat_rank.get(c.get("group", ""), 999), c.get("order", 0)))
-
-    channels = live_events + upcoming_events + linear_channels
+    channels = sorted(raw_channels, key=group_sort_key)
 
     now_dt = datetime.now(WIB)
     epg_file = os.path.splitext(OUTPUT_FILE)[0] + ".xml"
@@ -503,7 +508,8 @@ def render_playlist_and_epg(
 
         g_disp = resolve_group_label(ch).replace('"', "'")
         is_live = bool(ch.get("isLiveEvent"))
-        is_event = bool(ch.get("isEvent") or is_live or ch.get("isUpcomingEvent"))
+        is_upcoming = bool(ch.get("isUpcomingEvent"))
+        is_event = bool(ch.get("isEvent") or is_live or is_upcoming)
         mode = ch.get("mode", "s")
 
         target_pool = seg_pool if mode == "ev" else pool
@@ -513,7 +519,7 @@ def render_playlist_and_epg(
 
         if is_event and is_live:
             display_name = f"🔴 [LIVE] {clean_name}"
-        elif is_event:
+        elif is_event and is_upcoming:
             short_time = format_short_kickoff(start_sec, raw_name, now_dt)
             display_name = f"⏳ {short_time} {clean_name}"
         else:
@@ -539,7 +545,7 @@ def render_playlist_and_epg(
                 ts_ms=ts_ms,
                 is_live=is_live,
                 match_title=clean_name,
-                league=league or "Live Sports",
+                league=league or g_disp,
                 sport_name="Sports",
                 server_info=ch.get("dataSource") or "Hybrid Edge",
             )
@@ -600,7 +606,7 @@ def main():
     weighted_pool = build_weighted_pool([(base, w) for _, base, w in healthy_indexed])
     event_pool = build_event_pool(healthy_indexed, len(WORKER_URLS), weighted_pool or active_workers)
     print(
-        f"Worker sehat BoneTV: {len(active_workers)}/{len(WORKER_URLS)} | pool={len(weighted_pool)} | ev_pool={len(event_pool)}",
+        f"Worker sehat BTV: {len(active_workers)}/{len(WORKER_URLS)} | pool={len(weighted_pool)} | ev_pool={len(event_pool)}",
         flush=True,
     )
     data, worker_base = fetch_catalog(active_workers)
