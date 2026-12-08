@@ -114,6 +114,17 @@ jobs:
         run: |
           python scripts/sync_dtv.py
 
+      - name: Sync BoneTV Playlist (xr3ed-btv.m3u)
+        continue-on-error: true
+        env:
+          BTV_WORKER_URLS: ${{ secrets.BTV_WORKER_URLS }}
+          BTV_WORKER_WEIGHTS: '1,1,3,3,3'
+          BTV_EVENT_WEIGHTS: '0,0,1,1,1'
+          BTV_WORKER_KEY: ${{ secrets.BTV_WORKER_KEY }}
+          BTV_OUTPUT: 'xr3ed-btv.m3u'
+        run: |
+          python scripts/sync_btv.py
+
       - name: Commit and Push
         run: |
           git config --global user.name "github-actions[bot]"
