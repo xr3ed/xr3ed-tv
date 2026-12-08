@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_liveevents_44503289_s1">
+    <display-name lang="id">🔴 [S1] Lukas Heinzl vs Tomas Liska</display-name>
+    <display-name>🔴 [S1] Lukas Heinzl vs Tomas Liska</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_liveevents_44505205_s1">
     <display-name lang="id">🔴 [S1] Rodin Oleksii vs Oleksandr Storozhenko</display-name>
     <display-name>🔴 [S1] Rodin Oleksii vs Oleksandr Storozhenko</display-name>
@@ -30,24 +35,9 @@
     <display-name>🔴 [S1] Vlastimil Honemann vs Leon Kolman</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44504193_s1">
-    <display-name lang="id">🔴 [S1] Sergey Maluk vs Oleksandr Ziakun</display-name>
-    <display-name>🔴 [S1] Sergey Maluk vs Oleksandr Ziakun</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_liveevents_44505495_s1">
     <display-name lang="id">🔴 [S1] Vasyl Matviichuk vs Anatoliy Lysyi</display-name>
     <display-name>🔴 [S1] Vasyl Matviichuk vs Anatoliy Lysyi</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
-  <channel id="kltra_liveevents_44504957_s1">
-    <display-name lang="id">🔴 [S1] Roman Konkulovskyi vs Dmytro Shchegelskyi</display-name>
-    <display-name>🔴 [S1] Roman Konkulovskyi vs Dmytro Shchegelskyi</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
-  <channel id="kltra_liveevents_44505464_s1">
-    <display-name lang="id">🔴 [S1] Oleksandr Seliuchenko vs Yehor Riadynskyi</display-name>
-    <display-name>🔴 [S1] Oleksandr Seliuchenko vs Yehor Riadynskyi</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="od_tsdb-2627015_s1">
@@ -234,7 +224,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261208124643 +0700" stop="20261209144643 +0700" channel="xr3ed-telegram">
+  <programme start="20261208125001 +0700" stop="20261209145001 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -242,13 +232,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208124643 +0700" stop="20261209144643 +0700" channel="xr3ed-coffee">
+  <programme start="20261208125001 +0700" stop="20261209145001 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261208144500 +0700" stop="20261208181500 +0700" channel="kltra_liveevents_44503289_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Lukas Heinzl vs Tomas Liska
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 14:45 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261208143500 +0700" stop="20261208180500 +0700" channel="kltra_liveevents_44505205_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
@@ -294,17 +295,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261208143000 +0700" stop="20261208180000 +0700" channel="kltra_liveevents_44504193_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Sergey Maluk vs Oleksandr Ziakun
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 14:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261208143000 +0700" stop="20261208180000 +0700" channel="kltra_liveevents_44505495_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
@@ -312,28 +302,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Vasyl Matviichuk vs Anatoliy Lysyi
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 14:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261208142500 +0700" stop="20261208175500 +0700" channel="kltra_liveevents_44504957_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Roman Konkulovskyi vs Dmytro Shchegelskyi
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 14:25 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261208142000 +0700" stop="20261208175000 +0700" channel="kltra_liveevents_44505464_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Oleksandr Seliuchenko vs Yehor Riadynskyi
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 14:20 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
