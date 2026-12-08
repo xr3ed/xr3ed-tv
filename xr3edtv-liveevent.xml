@@ -100,11 +100,6 @@
     <display-name>⏳ 08:00 [S1] Racing United vs Cavalier</display-name>
     <icon src="https://damitv.st/img/cards/m/ed43336e503b63b7.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_mm-raw-20261207_s1">
-    <display-name lang="id">⏳ 08:00 [S1] WWE Monday Night Raw</display-name>
-    <display-name>⏳ 08:00 [S1] WWE Monday Night Raw</display-name>
-    <icon src="https://ondemand.st/posters/wwe-raw.jpg" />
-  </channel>
   <channel id="kltra_113bea32-cd48-42a4-8f4a-eb54495dc4ff_s1">
     <display-name lang="id">⏳ 08:15 [S1] Seattle Seahawks vs Dallas Cowboys</display-name>
     <display-name>⏳ 08:15 [S1] Seattle Seahawks vs Dallas Cowboys</display-name>
@@ -255,6 +250,11 @@
     <display-name>⏳ 09/12 03:00 [S2] Napoli vs Club Brugge</display-name>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915287.jpg?v=img1nf" />
   </channel>
+  <channel id="od_mm-own-79462e5276_s1">
+    <display-name lang="id">⏳ 09/12 03:00 [S1] Birmingham City vs Watford</display-name>
+    <display-name>⏳ 09/12 03:00 [S1] Birmingham City vs Watford</display-name>
+    <icon src="https://damitv.st/img/cards/eng.2/401880112.jpg?v=3nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -290,7 +290,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261208055139 +0700" stop="20261209075139 +0700" channel="xr3ed-telegram">
+  <programme start="20261208055630 +0700" stop="20261209075630 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -298,7 +298,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208055139 +0700" stop="20261209075139 +0700" channel="xr3ed-coffee">
+  <programme start="20261208055630 +0700" stop="20261209075630 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -324,7 +324,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Toronto Raptors vs Charlotte Hornets
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/745IgW4NSvnRxg-W9oczmQ_96x96.png" />
   </programme>
@@ -503,17 +503,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/ed43336e503b63b7.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261208080000 +0700" stop="20261208113000 +0700" channel="od_mm-raw-20261207_s1">
-    <title lang="id">WWE • Kickoff 08:00 WIB</title>
-    <title>WWE • Kickoff 08:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: WWE
-⚔️ Pertandingan: WWE Monday Night Raw
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ondemand.st/posters/wwe-raw.jpg" />
   </programme>
   <programme start="20261208081500 +0700" stop="20261208114500 +0700" channel="kltra_113bea32-cd48-42a4-8f4a-eb54495dc4ff_s1">
     <title lang="id">NFL • Kickoff 08:15 WIB</title>
@@ -844,6 +833,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Champions League EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915287.jpg?v=img1nf" />
+  </programme>
+  <programme start="20261209030000 +0700" stop="20261209063000 +0700" channel="od_mm-own-79462e5276_s1">
+    <title lang="id">Champ • Kickoff 03:00 WIB</title>
+    <title>Champ • Kickoff 03:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Championship
+⚔️ Pertandingan: Birmingham City vs Watford
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/eng.2/401880112.jpg?v=3nf" />
   </programme>
   <programme start="20261208000000 +0700" stop="20261209000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
