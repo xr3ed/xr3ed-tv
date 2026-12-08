@@ -40,14 +40,14 @@
     <display-name>🔴 [S1] Hungkuk W vs IBK W</display-name>
     <icon src="https://s.312977.com/data/6f09b3493aaa7fcc98e7bc7b1aa29cf4.png" />
   </channel>
-  <channel id="kltra_liveevents_44503000_s1">
-    <display-name lang="id">🔴 [S1] Serhii Semenets vs Stefan Yakimenko</display-name>
-    <display-name>🔴 [S1] Serhii Semenets vs Stefan Yakimenko</display-name>
+  <channel id="kltra_liveevents_44505458_s1">
+    <display-name lang="id">🔴 [S1] Yehor Riadynskyi vs Aleksandr Zhirnov</display-name>
+    <display-name>🔴 [S1] Yehor Riadynskyi vs Aleksandr Zhirnov</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44545531_s1">
-    <display-name lang="id">🔴 [S1] Pavlo Ostrovskyi vs Oleksandr Durduka</display-name>
-    <display-name>🔴 [S1] Pavlo Ostrovskyi vs Oleksandr Durduka</display-name>
+  <channel id="kltra_liveevents_44505393_s1">
+    <display-name lang="id">🔴 [S1] Lukas Svoboda vs Vyskocil Marek</display-name>
+    <display-name>🔴 [S1] Lukas Svoboda vs Vyskocil Marek</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="kltra_eda04b49-6a9b-45fb-ab94-6201066_s1">
@@ -114,11 +114,6 @@
     <display-name lang="id">🔴 [S1] Qingdao Eagles (Res) vs Shanxi Loongs (Res)</display-name>
     <display-name>🔴 [S1] Qingdao Eagles (Res) vs Shanxi Loongs (Res)</display-name>
     <icon src="https://s.312977.com/data/160120abd41843a32afcbbaa8de43d67.png" />
-  </channel>
-  <channel id="kltra_cec5f80b-188a-4035-993f-6174132_s1">
-    <display-name lang="id">⏳ 19:20 [S1] AL Jabalain FC vs Al Jandal</display-name>
-    <display-name>⏳ 19:20 [S1] AL Jabalain FC vs Al Jandal</display-name>
-    <icon src="https://s.312977.com/data/b2d3dfb234c4fd7c8a113255a11b619c.png" />
   </channel>
   <channel id="bs_amarante-vs-avs-202612061530_s1">
     <display-name lang="id">⏳ 20:30 [S1] Amarante vs AVS</display-name>
@@ -275,6 +270,11 @@
     <display-name>⏳ 09/12 01:00 [S1] Al Ittihad Alexandria vs ENPPI</display-name>
     <icon src="https://damitv.st/img/cards/m/a2aba741c2ef14a0.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_tsdb-2561163_s1">
+    <display-name lang="id">⏳ 09/12 01:00 [S1] Ceramica Cleopatra vs Al-Mokawloon al-Arab</display-name>
+    <display-name>⏳ 09/12 01:00 [S1] Ceramica Cleopatra vs Al-Mokawloon al-Arab</display-name>
+    <icon src="https://damitv.st/img/cards/m/2ff7b3bae900ee7f.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -310,7 +310,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261208171706 +0700" stop="20261209191706 +0700" channel="xr3ed-telegram">
+  <programme start="20261208172138 +0700" stop="20261209192138 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -318,7 +318,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208171706 +0700" stop="20261209191706 +0700" channel="xr3ed-coffee">
+  <programme start="20261208172138 +0700" stop="20261209192138 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -392,24 +392,24 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/6f09b3493aaa7fcc98e7bc7b1aa29cf4.png" />
   </programme>
-  <programme start="20261208191000 +0700" stop="20261208224000 +0700" channel="kltra_liveevents_44503000_s1">
+  <programme start="20261208192000 +0700" stop="20261208225000 +0700" channel="kltra_liveevents_44505458_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Serhii Semenets vs Stefan Yakimenko
+⚔️ Pertandingan: Yehor Riadynskyi vs Aleksandr Zhirnov
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 19:10 WIB
+⏰ Kickoff: 19:20 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
-  <programme start="20261208190500 +0700" stop="20261208223500 +0700" channel="kltra_liveevents_44545531_s1">
+  <programme start="20261208191500 +0700" stop="20261208224500 +0700" channel="kltra_liveevents_44505393_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Pavlo Ostrovskyi vs Oleksandr Durduka
+⚔️ Pertandingan: Lukas Svoboda vs Vyskocil Marek
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 19:05 WIB
+⏰ Kickoff: 19:15 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
@@ -556,17 +556,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/160120abd41843a32afcbbaa8de43d67.png" />
-  </programme>
-  <programme start="20261208192000 +0700" stop="20261208225000 +0700" channel="kltra_cec5f80b-188a-4035-993f-6174132_s1">
-    <title lang="id">Saudi Arabia First Division • Kickoff 19:20 WIB</title>
-    <title>Saudi Arabia First Division • Kickoff 19:20 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Saudi Arabia First Division
-⚔️ Pertandingan: AL Jabalain FC vs Al Jandal
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:20 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/b2d3dfb234c4fd7c8a113255a11b619c.png" />
   </programme>
   <programme start="20261208203000 +0700" stop="20261209000000 +0700" channel="bs_amarante-vs-avs-202612061530_s1">
     <title lang="id">Segunda Liga • Kickoff 20:30 WIB</title>
@@ -908,6 +897,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/a2aba741c2ef14a0.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261209010000 +0700" stop="20261209043000 +0700" channel="od_tsdb-2561163_s1">
+    <title lang="id">Egyptian Premier League • Kickoff 01:00 WIB</title>
+    <title>Egyptian Premier League • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Egyptian Premier League
+⚔️ Pertandingan: Ceramica Cleopatra vs Al-Mokawloon al-Arab
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/2ff7b3bae900ee7f.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261208000000 +0700" stop="20261209000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
