@@ -10,24 +10,19 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_liveevents_44505203_s1">
+    <display-name lang="id">🔴 [S1] Rodin Oleksii vs Yaroslav Vorsulyak</display-name>
+    <display-name>🔴 [S1] Rodin Oleksii vs Yaroslav Vorsulyak</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_liveevents_44503435_s1">
     <display-name lang="id">🔴 [S1] Vlastimil Honemann vs Miroslav Hajek</display-name>
     <display-name>🔴 [S1] Vlastimil Honemann vs Miroslav Hajek</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44504201_s1">
-    <display-name lang="id">🔴 [S1] Serhii Miroshnychenko vs Sergey Maluk</display-name>
-    <display-name>🔴 [S1] Serhii Miroshnychenko vs Sergey Maluk</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_liveevents_44505499_s1">
     <display-name lang="id">🔴 [S1] Anatoliy Lysyi vs Victor Giryavy</display-name>
     <display-name>🔴 [S1] Anatoliy Lysyi vs Victor Giryavy</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
-  <channel id="kltra_liveevents_44504965_s1">
-    <display-name lang="id">🔴 [S1] Roman Konkulovskyi vs Alexander Pogonov</display-name>
-    <display-name>🔴 [S1] Roman Konkulovskyi vs Alexander Pogonov</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </channel>
   <channel id="od_tsdb-2627015_s1">
@@ -214,7 +209,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261208113627 +0700" stop="20261209133627 +0700" channel="xr3ed-telegram">
+  <programme start="20261208114149 +0700" stop="20261209134149 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -222,7 +217,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261208113627 +0700" stop="20261209133627 +0700" channel="xr3ed-coffee">
+  <programme start="20261208114149 +0700" stop="20261209134149 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -230,22 +225,22 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
+  <programme start="20261208133500 +0700" stop="20261208170500 +0700" channel="kltra_liveevents_44505203_s1">
+    <title lang="id">Men Setka Cup • LIVE</title>
+    <title>Men Setka Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Setka Cup
+⚔️ Pertandingan: Rodin Oleksii vs Yaroslav Vorsulyak
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 13:35 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
   <programme start="20261208133000 +0700" stop="20261208170000 +0700" channel="kltra_liveevents_44503435_s1">
     <title lang="id">Men Setka Cup • LIVE</title>
     <title>Men Setka Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Men Setka Cup
 ⚔️ Pertandingan: Vlastimil Honemann vs Miroslav Hajek
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 13:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261208133000 +0700" stop="20261208170000 +0700" channel="kltra_liveevents_44504201_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Serhii Miroshnychenko vs Sergey Maluk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 13:30 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
@@ -259,17 +254,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Anatoliy Lysyi vs Victor Giryavy
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 13:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
-  <programme start="20261208132500 +0700" stop="20261208165500 +0700" channel="kltra_liveevents_44504965_s1">
-    <title lang="id">Men Setka Cup • LIVE</title>
-    <title>Men Setka Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Men Setka Cup
-⚔️ Pertandingan: Roman Konkulovskyi vs Alexander Pogonov
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 13:25 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
