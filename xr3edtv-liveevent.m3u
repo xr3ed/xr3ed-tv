@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml" x-tvg-url="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml"
-# XR3ED LIVE SPORTS PLAYLIST — Updated: 2026-12-08 08:01 WIB
+# XR3ED LIVE SPORTS PLAYLIST — Updated: 2026-12-08 08:06 WIB
 # Categories: 📢 INFO | 🇮🇩 Indonesia | 🔥 Hot Event | 🔴 Live Event | ⏳ Upcoming Event | ⚽ 24/7 Sports Channels
 
 #EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" group-title="📢 INFO",📢 Gabung Telegram: t.me/CloudstreamXR
@@ -11,40 +11,46 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.m3u8
 #EXTINF:-1 tvg-id="kltra_85705ace-7039-4385-a827-e78a9c5570ed_s1" tvg-name="🔴 [S1] Chicago Bulls vs Brooklyn Nets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" group-title="🔥 Hot Event",🔴 [S1] Chicago Bulls vs Brooklyn Nets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/asGUhiHIxH3lJB9P-ucE-JyglqnZOKKd5fTNsBj2yDBLgv4WkoDHWV2q.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/kbK0LbovDCPeWnKBnEz1KT6H-Qoe2F4XuAcM5nNhghhogQ98uvrHWum7.m3u8
 
 #EXTINF:-1 tvg-id="kltra_85705ace-7039-4385-a827-e78a9c5570ed_s2" tvg-name="🔴 [S2] Chicago Bulls vs Brooklyn Nets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" group-title="🔥 Hot Event",🔴 [S2] Chicago Bulls vs Brooklyn Nets
-#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-referrer=https://live.kltratv.site/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962045.m3u8?txSecret=8c8402a9108aadefdc0684b61370904b&txTime=6B1768BB
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://live.kltratv.site/"}
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b07a9960fc8939509f5cbede4fa7753b:858e8be3fc4d17266e7d9f27b1a99c77
+#EXTVLCOPT:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:inputstream.adaptive.license_key=b07a9960fc8939509f5cbede4fa7753b:858e8be3fc4d17266e7d9f27b1a99c77
+https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022601214bkn1000450chi/index.m3u8?start=2026-12-07T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=b073ba53-40d3-41bb-8c18-0da2d8867302
 
 #EXTINF:-1 tvg-id="kltra_5d35d119-143c-45f7-991a-4c4fd3eeb55d_s1" tvg-name="🔴 [S1] New Orleans Pelicans vs Golden State Warriors" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/JCQO978-AWbg00TQUNPUVg_96x96.png" group-title="🔥 Hot Event",🔴 [S1] New Orleans Pelicans vs Golden State Warriors
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/c5beAs2zVhdR5xY_j8WmrXjCjsFOWl2g05VvgLfFsbzWqp6qLslpliWj.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Z6aeboawPZZUhW-pPWz6rxkFIixSghFEWMkShHBRse79l8HAsd2bUdmb.m3u8
 
 #EXTINF:-1 tvg-id="kltra_5d35d119-143c-45f7-991a-4c4fd3eeb55d_s2" tvg-name="🔴 [S2] New Orleans Pelicans vs Golden State Warriors" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/JCQO978-AWbg00TQUNPUVg_96x96.png" group-title="🔥 Hot Event",🔴 [S2] New Orleans Pelicans vs Golden State Warriors
 #EXTVLCOPT:http-referrer=https://player.online909.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962050.m3u8?txSecret=86802e24913e8704430c7e7ae55478d9&txTime=6B1768BB
+https://live.vivo155.com/live/hd-en-2-3962050.m3u8?txSecret=6230fa4da2e14b493247ff6d5156531e&txTime=6B1768BB
 
 #EXTINF:-1 tvg-id="kltra_1ed573a2-0da8-46dc-8f39-fb2d9f36ab3a_s1" tvg-name="🔴 [S1] Toronto Raptors vs Charlotte Hornets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/745IgW4NSvnRxg-W9oczmQ_96x96.png" group-title="🔥 Hot Event",🔴 [S1] Toronto Raptors vs Charlotte Hornets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/tSgIu7d7ujsS1iQ7nXbiLN9HHy0CJP2dpVfnuuc9K-kfR09M863j3fco.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/n9CNq72INDI_XYhDgJpUTTt4sYYyr1H5gFFPX-WBeZl1RStxEoKOx2dw.m3u8
 
 #EXTINF:-1 tvg-id="kltra_1ed573a2-0da8-46dc-8f39-fb2d9f36ab3a_s2" tvg-name="🔴 [S2] Toronto Raptors vs Charlotte Hornets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/745IgW4NSvnRxg-W9oczmQ_96x96.png" group-title="🔥 Hot Event",🔴 [S2] Toronto Raptors vs Charlotte Hornets
 #EXTVLCOPT:http-referrer=https://player.online909.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962048.m3u8?txSecret=d7201fe970aa1c7eceff827e93ca0af4&txTime=6B176134
+https://live.vivo155.com/live/hd-en-2-3962048.m3u8?txSecret=b9e229e4e7091054b471adf53a47e326&txTime=6B176134
 
 #EXTINF:-1 tvg-id="kltra_478f124e-42e2-4d32-97e2-6bddf233557d_s1" tvg-name="🔴 [S1] Indiana Pacers vs Miami Heat" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" group-title="🔥 Hot Event",🔴 [S1] Indiana Pacers vs Miami Heat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/khkiIs8KhforCx5J2B8zzyLgkrU-GxD_K_ZMzIwu46C3sXfsQqk-5pca.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Iq85vTpZw62WTbLl9TeeuKHjYNetpiwKGUbb_3aSZTpf57mv-SsNgDU0.m3u8
 
 #EXTINF:-1 tvg-id="kltra_478f124e-42e2-4d32-97e2-6bddf233557d_s2" tvg-name="🔴 [S2] Indiana Pacers vs Miami Heat" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" group-title="🔥 Hot Event",🔴 [S2] Indiana Pacers vs Miami Heat
 #EXTVLCOPT:http-referrer=https://live.kltratv.site/
@@ -61,60 +67,61 @@ https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022601212mia1001489ind/index.m3
 #EXTINF:-1 tvg-id="kltra_85705ace-7039-4385-a827-e78a9c5570ed_s1" tvg-name="🔴 [S1] Chicago Bulls vs Brooklyn Nets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" group-title="🔴 Live Event",🔴 [S1] Chicago Bulls vs Brooklyn Nets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/asGUhiHIxH3lJB9P-ucE-JyglqnZOKKd5fTNsBj2yDBLgv4WkoDHWV2q.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/kbK0LbovDCPeWnKBnEz1KT6H-Qoe2F4XuAcM5nNhghhogQ98uvrHWum7.m3u8
 
 #EXTINF:-1 tvg-id="kltra_85705ace-7039-4385-a827-e78a9c5570ed_s2" tvg-name="🔴 [S2] Chicago Bulls vs Brooklyn Nets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" group-title="🔴 Live Event",🔴 [S2] Chicago Bulls vs Brooklyn Nets
-#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-referrer=https://live.kltratv.site/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962045.m3u8?txSecret=8c8402a9108aadefdc0684b61370904b&txTime=6B1768BB
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://live.kltratv.site/"}
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b07a9960fc8939509f5cbede4fa7753b:858e8be3fc4d17266e7d9f27b1a99c77
+#EXTVLCOPT:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:inputstream.adaptive.license_key=b07a9960fc8939509f5cbede4fa7753b:858e8be3fc4d17266e7d9f27b1a99c77
+https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022601214bkn1000450chi/index.m3u8?start=2026-12-07T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=b073ba53-40d3-41bb-8c18-0da2d8867302
 
 #EXTINF:-1 tvg-id="kltra_5d35d119-143c-45f7-991a-4c4fd3eeb55d_s1" tvg-name="🔴 [S1] New Orleans Pelicans vs Golden State Warriors" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/JCQO978-AWbg00TQUNPUVg_96x96.png" group-title="🔴 Live Event",🔴 [S1] New Orleans Pelicans vs Golden State Warriors
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/c5beAs2zVhdR5xY_j8WmrXjCjsFOWl2g05VvgLfFsbzWqp6qLslpliWj.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Z6aeboawPZZUhW-pPWz6rxkFIixSghFEWMkShHBRse79l8HAsd2bUdmb.m3u8
 
 #EXTINF:-1 tvg-id="kltra_5d35d119-143c-45f7-991a-4c4fd3eeb55d_s2" tvg-name="🔴 [S2] New Orleans Pelicans vs Golden State Warriors" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/JCQO978-AWbg00TQUNPUVg_96x96.png" group-title="🔴 Live Event",🔴 [S2] New Orleans Pelicans vs Golden State Warriors
 #EXTVLCOPT:http-referrer=https://player.online909.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962050.m3u8?txSecret=86802e24913e8704430c7e7ae55478d9&txTime=6B1768BB
+https://live.vivo155.com/live/hd-en-2-3962050.m3u8?txSecret=6230fa4da2e14b493247ff6d5156531e&txTime=6B1768BB
 
-#EXTINF:-1 tvg-id="kltra_liveevents_44429073_s1" tvg-name="🔴 [S1] Jaroslav Prokupek vs Jiri Plachy" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" group-title="🔴 Live Event",🔴 [S1] Jaroslav Prokupek vs Jiri Plachy
+#EXTINF:-1 tvg-id="kltra_liveevents_44445829_s1" tvg-name="🔴 [S1] Ivan Kozachuk vs Nazar Kovalchuck" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" group-title="🔴 Live Event",🔴 [S1] Ivan Kozachuk vs Nazar Kovalchuck
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://w1.soft4game.com/o18/stream318/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMDgvMjAyNiAxOjAxOjM1IEFNJmhhc2hfdmFsdWU9b2l0bEtvcjlmKzlkWnRySFJXbXlGUT09JnZhbGlkbWludXRlcz0yMCZpZD0xOA==
+https://w1.soft4game.com/o18/stream553/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMDgvMjAyNiAxOjA2OjM1IEFNJmhhc2hfdmFsdWU9UW5CbW1hUUFEZDNKa0lMWUdMOUJjUT09JnZhbGlkbWludXRlcz0yMCZpZD0xOA==
 
-#EXTINF:-1 tvg-id="kltra_liveevents_44429801_s1" tvg-name="🔴 [S1] Tomas Regner vs Vaclav Dolezal" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" group-title="🔴 Live Event",🔴 [S1] Tomas Regner vs Vaclav Dolezal
+#EXTINF:-1 tvg-id="od_espn-401918458_s1" tvg-name="🔴 [S1] Ole Miss Rebels vs William & Mary Tribe" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401918458.jpg?v=3nf" group-title="🔴 Live Event",🔴 [S1] Ole Miss Rebels vs William & Mary Tribe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://w1.soft4game.com/o18/stream323/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMDgvMjAyNiAxOjAxOjM1IEFNJmhhc2hfdmFsdWU9b2l0bEtvcjlmKzlkWnRySFJXbXlGUT09JnZhbGlkbWludXRlcz0yMCZpZD0xOA==
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/BxOSPZVZnym0BCvLqa_E0PnIm3lOU0hDOFTtA8dfCdBIRQRvk9OwDJEi.m3u8
 
-#EXTINF:-1 tvg-id="kltra_liveevents_44444176_s1" tvg-name="🔴 [S1] Ponomarenko Tymur vs Spartak Abalmaz" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" group-title="🔴 Live Event",🔴 [S1] Ponomarenko Tymur vs Spartak Abalmaz
+#EXTINF:-1 tvg-id="od_espn-401918458_s2" tvg-name="🔴 [S2] Ole Miss Rebels vs William & Mary Tribe" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401918458.jpg?v=3nf" group-title="🔴 Live Event",🔴 [S2] Ole Miss Rebels vs William & Mary Tribe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://w1.soft4game.com/o18/stream285/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMDgvMjAyNiAxOjAxOjM1IEFNJmhhc2hfdmFsdWU9b2l0bEtvcjlmKzlkWnRySFJXbXlGUT09JnZhbGlkbWludXRlcz0yMCZpZD0xOA==
-
-#EXTINF:-1 tvg-id="kltra_liveevents_44444039_s1" tvg-name="🔴 [S1] Denys Kozoriz vs Volodymyr Korobko" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" group-title="🔴 Live Event",🔴 [S1] Denys Kozoriz vs Volodymyr Korobko
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://w1.soft4game.com/o18/stream290/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMDgvMjAyNiAxOjAxOjM1IEFNJmhhc2hfdmFsdWU9b2l0bEtvcjlmKzlkWnRySFJXbXlGUT09JnZhbGlkbWludXRlcz0yMCZpZD0xOA==
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/RDemim6GsSpkdgCe3C-99VmuvNFHglgZ_LC53ZSQAnYHeluODlEnotnS0hOiFODRaCA2ewU8UQ.m3u8
 
 #EXTINF:-1 tvg-id="kltra_1ed573a2-0da8-46dc-8f39-fb2d9f36ab3a_s1" tvg-name="🔴 [S1] Toronto Raptors vs Charlotte Hornets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/745IgW4NSvnRxg-W9oczmQ_96x96.png" group-title="🔴 Live Event",🔴 [S1] Toronto Raptors vs Charlotte Hornets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/tSgIu7d7ujsS1iQ7nXbiLN9HHy0CJP2dpVfnuuc9K-kfR09M863j3fco.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/n9CNq72INDI_XYhDgJpUTTt4sYYyr1H5gFFPX-WBeZl1RStxEoKOx2dw.m3u8
 
 #EXTINF:-1 tvg-id="kltra_1ed573a2-0da8-46dc-8f39-fb2d9f36ab3a_s2" tvg-name="🔴 [S2] Toronto Raptors vs Charlotte Hornets" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/745IgW4NSvnRxg-W9oczmQ_96x96.png" group-title="🔴 Live Event",🔴 [S2] Toronto Raptors vs Charlotte Hornets
 #EXTVLCOPT:http-referrer=https://player.online909.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-2-3962048.m3u8?txSecret=d7201fe970aa1c7eceff827e93ca0af4&txTime=6B176134
+https://live.vivo155.com/live/hd-en-2-3962048.m3u8?txSecret=b9e229e4e7091054b471adf53a47e326&txTime=6B176134
 
 #EXTINF:-1 tvg-id="kltra_478f124e-42e2-4d32-97e2-6bddf233557d_s1" tvg-name="🔴 [S1] Indiana Pacers vs Miami Heat" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" group-title="🔴 Live Event",🔴 [S1] Indiana Pacers vs Miami Heat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/khkiIs8KhforCx5J2B8zzyLgkrU-GxD_K_ZMzIwu46C3sXfsQqk-5pca.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Iq85vTpZw62WTbLl9TeeuKHjYNetpiwKGUbb_3aSZTpf57mv-SsNgDU0.m3u8
 
 #EXTINF:-1 tvg-id="kltra_478f124e-42e2-4d32-97e2-6bddf233557d_s2" tvg-name="🔴 [S2] Indiana Pacers vs Miami Heat" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" group-title="🔴 Live Event",🔴 [S2] Indiana Pacers vs Miami Heat
 #EXTVLCOPT:http-referrer=https://live.kltratv.site/
@@ -131,62 +138,52 @@ https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022601212mia1001489ind/index.m3
 #EXTINF:-1 tvg-id="od_espn-401921882_s1" tvg-name="🔴 [S1] Iowa Hawkeyes vs Indiana Hoosiers" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401921882.jpg?v=3nf" group-title="🔴 Live Event",🔴 [S1] Iowa Hawkeyes vs Indiana Hoosiers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/XJ7U-I9sbMNxZcehzytchs6upRrJMtid8UUxTM8WpUxWgpyZ8F4rdFI9.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/7AUKkryRHGu6gQdTdDixONJtAWUy7pzC7kl0PIrTIgAWIOibq6UEi9aJ.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401921882_s2" tvg-name="🔴 [S2] Iowa Hawkeyes vs Indiana Hoosiers" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401921882.jpg?v=3nf" group-title="🔴 Live Event",🔴 [S2] Iowa Hawkeyes vs Indiana Hoosiers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/DjA4T-9ntKzK1z02PsPN5_tdtrgLSlbXTWeHIEmsvhn7GRp6_9Eh2fD5xd9Tcl8CR9PBoGUABw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/m4M8QaJzvjifCVeQLlPfPcS8Uk6w9qFMqQJr-nxr6d3bdzGD9e0OO5_EPqDqd8kBrArdoHPjLg.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892878_s1" tvg-name="🔴 [S1] Tampa Bay Lightning vs Columbus Blue Jackets" tvg-logo="https://damitv.st/img/cards/nhl/401892878.jpg?v=spl2nf" group-title="🔴 Live Event",🔴 [S1] Tampa Bay Lightning vs Columbus Blue Jackets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/T5V9G4jFL1pkd6ou_MdoNi13UndlvCGFE5-m3HRPzsVSIheOXKlu2-rn.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/WDFlc4gxG4134-Dp9EKYpSKHXcH39kiW_MVa0jTwHe1wmQ4sUgKbaBkL.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892878_s2" tvg-name="🔴 [S2] Tampa Bay Lightning vs Columbus Blue Jackets" tvg-logo="https://damitv.st/img/cards/nhl/401892878.jpg?v=spl2nf" group-title="🔴 Live Event",🔴 [S2] Tampa Bay Lightning vs Columbus Blue Jackets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/l7q4bsc5I68hjxph9EO23nFFKJowVrLZABZxa_aJ5E_6ue9sRrJu2G3WWjWDxkqo5pKjfaDg.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/0LXtxJJmKKNV0P58SWYtcP2sBXBuwR_mEAsAyr7x67Kn7ZMbt4_DjcDmeRAmXLsegPWRepY9.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892879_s1" tvg-name="🔴 [S1] New York Rangers vs New Jersey Devils" tvg-logo="https://damitv.st/img/cards/nhl/401892879.jpg?v=spl2nf" group-title="🔴 Live Event",🔴 [S1] New York Rangers vs New Jersey Devils
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Qtt8_umfi5XVHzZwtwOazGuh5Lk_ZdsK7iAAMRuTJLr5lfWRprELzb0H.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/PW1A8IclYSC9SQBkQom8iyPqBH-4Df2ODNJfoO2JHJhnNB_TSGJlVgBD.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892879_s2" tvg-name="🔴 [S2] New York Rangers vs New Jersey Devils" tvg-logo="https://damitv.st/img/cards/nhl/401892879.jpg?v=spl2nf" group-title="🔴 Live Event",🔴 [S2] New York Rangers vs New Jersey Devils
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/DG0PU5FjMGlzCJs-TWkTeUT0DZMteFPgGUOePuHEdqv6L-zBCGccdTuZlpZBCO4-xbi35ISc.m3u8
-
-#EXTINF:-1 tvg-id="od_espn-401918458_s1" tvg-name="⏳ 08:00 [S1] Ole Miss Rebels vs William & Mary Tribe" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401918458.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 08:00 [S1] Ole Miss Rebels vs William & Mary Tribe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/_9syZxi__LuMisiWZVsPECbR0SKbYP4i1HTIJKYzV4eFKP69ZsaURZFn.m3u8
-
-#EXTINF:-1 tvg-id="od_espn-401918458_s2" tvg-name="⏳ 08:00 [S2] Ole Miss Rebels vs William & Mary Tribe" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401918458.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 08:00 [S2] Ole Miss Rebels vs William & Mary Tribe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/71nWTyYx_Mfhw-A35qND1AZTI9TaCpIZW6TxUMzjBNNJK58VrAWkBNlzA6RgucMH0lRn5aAMNg.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/JnS5LC1J0nrEA_cEXMAysGnqyv4PmwAqhAfTUWEWdrPWNND6d3oOSZMHLHLFOx9dTjzaExuX.m3u8
 
 #EXTINF:-1 tvg-id="kltra_113bea32-cd48-42a4-8f4a-eb54495dc4ff_s1" tvg-name="⏳ 08:15 [S1] Seattle Seahawks vs Dallas Cowboys" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/-JYGEMKqZXTaYmRKYXzmCw_96x96.png" group-title="⏳ Upcoming Event",⏳ 08:15 [S1] Seattle Seahawks vs Dallas Cowboys
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/BeHsiN47aRetSvKpkQ54hoWyTmT_-I2pny48Wxg0NN9RIYicdbC8i0iE.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/EAJzarX7Z1t0HTbhonhtJ9fmFN21_0VaMcouCGPnc8se0f5szqgEsSwZ.m3u8
 
 #EXTINF:-1 tvg-id="kltra_113bea32-cd48-42a4-8f4a-eb54495dc4ff_s2" tvg-name="⏳ 08:15 [S2] Seattle Seahawks vs Dallas Cowboys" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/-JYGEMKqZXTaYmRKYXzmCw_96x96.png" group-title="⏳ Upcoming Event",⏳ 08:15 [S2] Seattle Seahawks vs Dallas Cowboys
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/oRVH1XplGDG67gCBMmDZL4TZrk3VswkdTnziNb9N5IdV6gJeXFinhThOE3e_sl-5ql-LEQolDg.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/WexWmEosVq-_TbtVQMDzwerQ9nKk-OvE40dz_AVCEqpTNhgnUufSZNqs7RjqoeJcw6bBpENkfA.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892880_s1" tvg-name="⏳ 09:00 [S1] Vancouver Canucks vs Washington Capitals" tvg-logo="https://damitv.st/img/cards/nhl/401892880.jpg?v=spl2nf" group-title="⏳ Upcoming Event",⏳ 09:00 [S1] Vancouver Canucks vs Washington Capitals
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/HstTWDAAB5mNSdiua1pcQMcq8XZiK33torQonC7_ykDakHMe4ITu6Ybd.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/q-BQ5AIMg_-QTPpx0qyX2rqBk5cjHbD5__V44QLxq_92_3j5e1DpY-yx.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401892880_s2" tvg-name="⏳ 09:00 [S2] Vancouver Canucks vs Washington Capitals" tvg-logo="https://damitv.st/img/cards/nhl/401892880.jpg?v=spl2nf" group-title="⏳ Upcoming Event",⏳ 09:00 [S2] Vancouver Canucks vs Washington Capitals
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/JRVqPmr8c6JDe2dCUteKZqpmnSdrRI1BsruNHPACmlVg8x897gnnkoQmd0fKv_lJGwFZv-2uPw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/VnJIK6ZIgNdPvDIBS4g3kZtX-1AHX-58KRXNoOiEbH-awsGfGSSnObe5SW4gqHkrv_Bfuvtfyw.m3u8
 
 #EXTINF:-1 tvg-id="bs_amarante-vs-avs-202612061530_s1" tvg-name="⏳ 20:30 [S1] Amarante vs AVS" tvg-logo="https://i0.wp.com/static.cdnpro.sbs//football/teams/4725.png" group-title="⏳ Upcoming Event",⏳ 20:30 [S1] Amarante vs AVS
 #EXTVLCOPT:http-referrer=https://new-player.greenvora.net
@@ -197,13 +194,13 @@ https://enewl.greenvora.net/Portugal-Sport-TV-1-BU/index.jpg?fastoken=784fd036-0
 #EXTINF:-1 tvg-id="od_tsdb-2607244_s1" tvg-name="⏳ 22:30 [S1] Maccabi Petah Tikva Elitzur vs Maccabi Kiryat Gat BC" tvg-logo="https://damitv.st/img/cards/m/3dffa993fe7daa44.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 22:30 [S1] Maccabi Petah Tikva Elitzur vs Maccabi Kiryat Gat BC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/uMBBowyApWgo4OTxFH-_DHovpTuPXqr7GHZNalrOoOMkXdr4KB2XIQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/5h0DxP8EVWeEYAqn3VbGKraUJBxtZBhL0sX77jkdGPjnbnCp_59Daw.m3u8
 
 #EXTINF:-1 tvg-id="bs_al-gharafa-vs-al-nassr-202612081530_s1" tvg-name="⏳ 22:30 [S1] Al-Gharafa vs Al-Nassr" tvg-logo="https://media.api-sports.io/football/teams/2903.png" group-title="⏳ Upcoming Event",⏳ 22:30 [S1] Al-Gharafa vs Al-Nassr
 #EXTVLCOPT:http-referrer=https://new-player.greenvora.net
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://new-player.greenvora.net"}
-https://enewl.greenvora.net/NL-ESPN-2/index.jpg?fastoken=784fd036-0599-4081-b39a-4d562abadea1
+https://enewl.greenvora.net/NL-ESPN-2/index.jpg?fastoken=784fd036-0599-4081-b39a-4d562abadea2
 
 #EXTINF:-1 tvg-id="bs_vvv-venlo-vs-waalwijk-202611271830_s1" tvg-name="⏳ 09/12 00:15 [S1] VVV Venlo vs Waalwijk" tvg-logo="https://i0.wp.com/static.cdnpro.sbs//football/teams/204.png" group-title="⏳ Upcoming Event",⏳ 09/12 00:15 [S1] VVV Venlo vs Waalwijk
 #EXTVLCOPT:http-referrer=https://new-player.greenvora.net
@@ -214,174 +211,184 @@ https://enewl.greenvora.net/NL-ESPN-4/index.jpg?fastoken=784fd036-0599-4081-b39a
 #EXTINF:-1 tvg-id="od_mm-own-734b6b8f25_s1" tvg-name="⏳ 09/12 00:45 [S1] Viking FK vs Feyenoord Rotterdam" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915290.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 00:45 [S1] Viking FK vs Feyenoord Rotterdam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/IcuJm2Azu8LexfhyNEhYfD0QTbZIqt2Wp3tblCBI70AtqqZmtUAMMPJIW9uO.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/luqVqNn_2mlYkwffHKawT7zhJZrqyMk0idPDzfrARbJ717JtFTNLSYJn_5ug.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-734b6b8f25_s2" tvg-name="⏳ 09/12 00:45 [S2] Viking FK vs Feyenoord Rotterdam" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915290.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 00:45 [S2] Viking FK vs Feyenoord Rotterdam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/DVO5vyiAcJP5MZ7Pu2K25Etd45tsOuf18RsBW0gOmlpsOw9OZ4JgBZI3Pg4aC7bdcYB9UEA_Gw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/YcVlA9O6-dPfiDwMY9SCsLJXevVHZbfO4u3k_gRB31djWo0wpok45DQojLTWlk8N2WQ9c1qz4Q.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-350452bc9a_s1" tvg-name="⏳ 09/12 00:45 [S1] Villarreal vs Sabah FK" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915372.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 00:45 [S1] Villarreal vs Sabah FK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/HJhbN6PPmKjI26cOnsypTa_kzn5IJbrCNTLA5XZPmoQmCuVlgV80QO9aqgiP.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/muXQk-xzNGEhlc2Fmar93Ox2wrs2iRrkaK4cserUCj0e1fAo8Arx3c-vHcqD.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-350452bc9a_s2" tvg-name="⏳ 09/12 00:45 [S2] Villarreal vs Sabah FK" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915372.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 00:45 [S2] Villarreal vs Sabah FK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/8q5M0CIjRNK41RE91EJ6SLi1sF191KSzFujO4QFOSDROucI7VDbppbLf9PlMtaU_7V6t-rYlEw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/1jQWGUWgx_C6Q4qBnzviElLinU--kpkYwpAcPI-xCm9LXQGpD4Mc-YfTqJvhGmFMILPNTUYe6Q.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-359d4cdb61_s1" tvg-name="⏳ 09/12 02:45 [S1] Blackburn Rovers vs Norwich City" tvg-logo="https://damitv.st/img/cards/eng.2/401880111.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] Blackburn Rovers vs Norwich City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/L0XKp6ddA8Fo2q8JurdhKdtppnCI8i6PsDv_XjjG1FFZYOpJWhUJ235vuVhE.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/mg12p2B_lVGsXuTBrr6c2JxdM4kFvyWTJsqGHAGrIiPfph3D-aIEwBn5aMqE.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-3d77e012fb_s1" tvg-name="⏳ 09/12 02:45 [S1] Millwall vs Sheffield United" tvg-logo="https://damitv.st/img/cards/eng.2/401880110.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] Millwall vs Sheffield United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/oWpN89s-cjx6db3OKBUlONc41gIN6GEU9udm0GuRSd-Tmw2fOLPeJRIK_FUz.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/yQXtZ4AL8lH0xfq1KhmmtbPl3T8WfjCElA-NtJt-e_PJukGqHDjCT-gNIefG.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-458c6e35b2_s1" tvg-name="⏳ 09/12 02:45 [S1] Queens Park Rangers vs Wolverhampton Wanderers" tvg-logo="https://damitv.st/img/cards/eng.2/401880109.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] Queens Park Rangers vs Wolverhampton Wanderers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/92fsssueZ_N3ZUcMQKoJR6vvoFq3w8h86P1IhYYa4xKynMCU5I3MOHcprA3E.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/mQB-Ukps4lut49hhfqBdwIlmJ-MUeTEkrx_sqmnZXPDZoulHWxQAdBNIkR3h.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-5bcea2f9c2_s1" tvg-name="⏳ 09/12 02:45 [S1] Swansea City vs Bolton Wanderers" tvg-logo="https://damitv.st/img/cards/eng.2/401880108.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] Swansea City vs Bolton Wanderers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/txZROUIaCI5hx0S8UT_Jrmz9VgvqOBLwLLCD1V-TU8gTB8Mm9jm3anFXytPq.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/bp-uT2mjP_0HH__kOI3UNRX6riwvLMhVRjvBwdsiaFfYoTrj1Q2E_oLkx88J.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c77af94f21_s1" tvg-name="⏳ 09/12 02:45 [S1] West Bromwich Albion vs Cardiff City" tvg-logo="https://damitv.st/img/cards/eng.2/401880107.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] West Bromwich Albion vs Cardiff City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/fnX6wYQPKAs3y_kfWHBdMcfrhC1XtNApzEnHkwHXWXqRNqq9oZoSOsDrcj4n.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/S_mOyt8crtStqsHds3blJ0IRSZWBw-lFd0NEjjfA0uWGKjKSUOcngRUc6EnI.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9c12040e66_s1" tvg-name="⏳ 09/12 02:45 [S1] Wrexham vs Charlton Athletic" tvg-logo="https://damitv.st/img/cards/eng.2/401880105.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 02:45 [S1] Wrexham vs Charlton Athletic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/t4SdpraWJTwqsNdtlW9RQ-ydxbam4PP_y0sI9DDsnezNqbNu92OEi076Exro.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/yrMr7ns9h6dkwv63BgpxC7HOsEcXyEI9mlD5NQHAPQy_LLE0hQOhul4rdZz0.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-e0ac8e1faa_s1" tvg-name="⏳ 09/12 03:00 [S1] AEK Athens vs Galatasaray" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915289.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] AEK Athens vs Galatasaray
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/HxxFZHuqpFsYPTckWqcLnBNrH0JG7isZAjxinPVxjsbXv63dwACCHuOtU4fp.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/YKL48U2BjiFpP9QFl1MtyIAWnSZkrZFqOGwv2ERqMHXwKcX7hzAKJsLaIsQD.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-e0ac8e1faa_s2" tvg-name="⏳ 09/12 03:00 [S2] AEK Athens vs Galatasaray" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915289.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] AEK Athens vs Galatasaray
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/fadGXbR2Adn5CXYOCmr1kSdE6DCsFAyo9f_SzDlAN2bNfVc8di3J_9qWW9G36-Ofd4dxwyw2Rw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/khdBc93vL1aIccXb8JiJ3i_LiQkCI0jTNt8-pqU-fu237dKHqibDPLCetDrYhDcSXx23rghzDg.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-69f9f32b2f_s1" tvg-name="⏳ 09/12 03:00 [S1] AS Roma vs Sporting CP" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915288.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] AS Roma vs Sporting CP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/q9FIITDP4dH6Q73HJPZb5AZ-SpSche0gFy-qw6erZCAeXS63CdfCthDFSTQp.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/z0FDmFSZvyZcSHQbt2gog5zXMvXnjowct1vDcL1R204wwcZa84AwaUf6rd7L.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-69f9f32b2f_s2" tvg-name="⏳ 09/12 03:00 [S2] AS Roma vs Sporting CP" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915288.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] AS Roma vs Sporting CP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/ssnHHHMFlQcUkdBmyGNEanpjBLxSqQfXaKrD1s5f09iTOCL6GyvPHj7fwesAw8u8IYaukl_1MTs.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Ds5pCXHWo32IbUyUkp51IlW-f4CGqV5Kojs4ZA2klB5P7sRuvjhqaH9ZSJC4m-2qdHWdZYG8sMk.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-3653874c82_s1" tvg-name="⏳ 09/12 03:00 [S1] Aston Villa vs Paris Saint-Germain" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915286.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] Aston Villa vs Paris Saint-Germain
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/AmudOvIN45MC6b8BX8A7cJUmzKIgq8-blgTIQ4AjvPxZZ2j-wFg4ssVN_UOD.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/dcf0mI-8zayTpPgX_V5M-ORXW015kEWH-t6HDRSyZddzoTjJuH2dNVJnaFfE.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-3653874c82_s2" tvg-name="⏳ 09/12 03:00 [S2] Aston Villa vs Paris Saint-Germain" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915286.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] Aston Villa vs Paris Saint-Germain
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/UoFluih8vNrxEozivdK_T8xNlNAU_FFdvjXglGnbH6CgONkhvzOxtaahcpTWfqKVP0waqzcJBQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/i3SllhNOFwPFrQQtJB2ooGZzABHLWhxhL5jiWcKynLUIGsPAKQsg13rsJZGffKm0m_qqvwk6jQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-fcf6904b48_s1" tvg-name="⏳ 09/12 03:00 [S1] Barcelona vs Manchester City" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915285.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] Barcelona vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/8j-rUfKQuCoiBaKJvXHmikF1OQKwvM8bJE1xI3r4npKMJTAe_hGSPcPuXx-V.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/QLrQRdwCTrlOX_f2mFdiVfss30y-h0F5AqDP-b_rwcJCdSc-zt7hqAX1N-g9.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-fcf6904b48_s2" tvg-name="⏳ 09/12 03:00 [S2] Barcelona vs Manchester City" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915285.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] Barcelona vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/6MGbH3ZLj2Az3tK-GTi0E8da_Jod_b_49Fvge4fRE25bnH6F_KDRy8rF82-a.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/wTem-xPCoqzTaSCc5Oi7Lr6yuVsqySUOVSyE93ZDDBsYg-4fx52xnvaBNJFQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7798f7bf9c_s1" tvg-name="⏳ 09/12 03:00 [S1] Bayern Munich vs Slavia Prague" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915284.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] Bayern Munich vs Slavia Prague
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/dr9E5bgSTYHQAh0iBwt2Ij8beqOZ7ICUjIMJuCVip0oMD-B_emi3FXTqolAG.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/OInCcqCT1X8dkFvJDIA1GrNx-W4qeYlQstY8LLkyvLxkGY6KTQTIKSPBhLrk.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7798f7bf9c_s2" tvg-name="⏳ 09/12 03:00 [S2] Bayern Munich vs Slavia Prague" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915284.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] Bayern Munich vs Slavia Prague
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/st04mP5ur-JxJrSCfk36irhQQ2WqZ2Bs-VJ4TyysRBYaOLrzz5Zm8oZxp3EYBIYKPjEz0lYLcQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/j-BRgr_kErif7lppv7Iy4Pk8_NxBS7BEprpTe7ZGWZ2syD6ng587USBsVfuFim24y7w1wI45Sw.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9c8d53ea8d_s1" tvg-name="⏳ 09/12 03:00 [S1] Napoli vs Club Brugge" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915287.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] Napoli vs Club Brugge
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/_z3ZOCXbbqrW5rgX5fNaaEJBGviN_-kVvteBia9mYTHBODylV6Sm_1Pr985z.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Z75OgCkHKGA9TBrRygTtLlSO9ZV1BMEJ6ku_-BeZM_2jQygY1Gtq957aXQly.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9c8d53ea8d_s2" tvg-name="⏳ 09/12 03:00 [S2] Napoli vs Club Brugge" tvg-logo="https://damitv.st/img/cards/uefa.champions/401915287.jpg?v=img1nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S2] Napoli vs Club Brugge
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Aak3hEPGpm_d4E6pIyz46JncI2qNT1X7PyeyOfHTL8k2AjOnJACNKg2xOSfyIQGwofCep7zm3g.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/wNrM9ark5hDaRyc-JJ57XXPENTA1e5wgKSNWJGzuxQ2FzGs1FCtNVR-zJlfjOuXge68x636VbQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-79462e5276_s1" tvg-name="⏳ 09/12 03:00 [S1] Birmingham City vs Watford" tvg-logo="https://damitv.st/img/cards/eng.2/401880112.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] Birmingham City vs Watford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/AbwxPNC-1TKyWD0YpUcKv_HLKwM0EmuYf05zWwPm4O7LuV9pEt62PattvA9e.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/r6csNM8pzXdolf2nWcQtbb7Lmh3DM4FqCPpCFExkz2EGm7_wiee4yCxqFCKA.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c4a66823d5_s1" tvg-name="⏳ 09/12 03:00 [S1] West Ham United vs Middlesbrough" tvg-logo="https://damitv.st/img/cards/eng.2/401880106.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 03:00 [S1] West Ham United vs Middlesbrough
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/XP4-EE8esWANalg5VE7_4M2qxTo4ZEWAr_-DmolcC1SAjOBBOYxYsfPjLhQz.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/mDX2BWPs0mkS5BBxvB5hisfos69TpKh3WWspjtmTspuEAtORvh0mkSmmOieP.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401906764_s1" tvg-name="⏳ 09/12 06:30 [S1] Houston Cougars vs Alabama Crimson Tide" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401906764.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 06:30 [S1] Houston Cougars vs Alabama Crimson Tide
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/zdnJ-ZvKF1M-MMtb2SlWTpzAOzxj6MBnrzoNpoS9J55ZU36BDngpZgJH.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/owv1_ae0sdf7_r4fImpItcMeW8WGf59HcNN0XvATD8PbafVgJNySe2e_.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401906764_s2" tvg-name="⏳ 09/12 06:30 [S2] Houston Cougars vs Alabama Crimson Tide" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401906764.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 06:30 [S2] Houston Cougars vs Alabama Crimson Tide
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/1ilLm-zxdqbUyjh-WwEdS44CZHotsPp2_dK5Qc1pMM_PptPAvyLsC2-JgjBPPtm0EjxSy4Y5og.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/O3ayL24QQ24HMyniLsgg98Dzpuzhp4crUbBXpdM2YhpLleXsAAjZv812brP9HkmX_9XiAD13Qw.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401920684_s1" tvg-name="⏳ 09/12 06:30 [S1] St. John's Red Storm vs Wagner Seahawks" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401920684.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 06:30 [S1] St. John's Red Storm vs Wagner Seahawks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/CFEMq8po5nVNA8In3b1naNhOM__JDDefrZXavNhvoMe34bDZE_qcbmwq.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/-xxyKQJU_3z-LIc3Rj482LDDHxYdfFS_bRzkje-Mp9D4H9WlX-C3Ldm5.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-401920684_s2" tvg-name="⏳ 09/12 06:30 [S2] St. John's Red Storm vs Wagner Seahawks" tvg-logo="https://damitv.st/img/cards/mens-college-basketball/401920684.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 09/12 06:30 [S2] St. John's Red Storm vs Wagner Seahawks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/6c0PzZAGdkU5FMheMt4srPx8crwap9JcmZSaetOzKsAPjJ7IbbN_O6Lx8W3NRR2amq6PNZ8PPA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/PD2DJGyf5WuEIhS2ESYlQamD_YBdAq-zi2Xjak7_MYJTH60FK9oilSkCDbuUVHMzMAGxyPSTDw.m3u8
+
+#EXTINF:-1 tvg-id="od_espn-401937079_s1" tvg-name="⏳ 09/12 07:00 [S1] Atlanta Hawks vs Boston Celtics" tvg-logo="https://damitv.st/img/cards/nba/401937079.jpg?v=ghst2nf" group-title="⏳ Upcoming Event",⏳ 09/12 07:00 [S1] Atlanta Hawks vs Boston Celtics
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Rbv9s3ybH8EAdeNsHq8KhtrY4wxxVn19lIx9UHg-RcxNklJsFIEEG-vU.m3u8
+
+#EXTINF:-1 tvg-id="od_espn-401937079_s2" tvg-name="⏳ 09/12 07:00 [S2] Atlanta Hawks vs Boston Celtics" tvg-logo="https://damitv.st/img/cards/nba/401937079.jpg?v=ghst2nf" group-title="⏳ Upcoming Event",⏳ 09/12 07:00 [S2] Atlanta Hawks vs Boston Celtics
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/4vIY8MyYdYfZJasLh2CEuDWRIhSQtBP9Uky4B_crqcq3G6pTB1UgaZ9T7rMtF7AS36t82XSCQA.m3u8
 
 #EXTINF:-1 tvg-id="od_247-nfl-network_s1" tvg-name="[S1] NFL Network" tvg-logo="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] NFL Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/NJatQWcV1sSkiSRX9xA6XKx_xXSnXYHdP89iSFUNe8gmW5TQOsFFcvKp8Q.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/L94xQ2jq_ZAH2KaJAyL7tLhfb-zW7oVsKnc3tc26PF_u2rJj-ka4fmGHNQ.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-footy_s1" tvg-name="[S1] Fox Footy" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox Footy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/7y-B9gtpnSfvkwSp59GRfnqvCtbT8zO7i7OgAv4H06HuYRewdXQoQB0s6WIr.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/dzKbZZewO1_2PSf9PVuB-cd7Tq_VRcowRnrzNwTIF7ABdexc5jKRHES4tIYQ.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-willow_s1" tvg-name="[S1] Willow" tvg-logo="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Willow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/eNa39k54nACZwc0j98H3yJHD-brqNaH-yqhUGdUw3vjY8It1FSfKTZ8S.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/K22DDJOva_mlRBHM3faxYS5UZP5mC2sEtZoB1R52QT5hGPKCafm1CNEk.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-cricket_s1" tvg-name="[S1] Fox Cricket" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox Cricket
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/_5qeq-WrNT1gv7e2eDMovPp4ZunMRTc6Kja-Wfah2U9ewt4B-y-O6LN-6UpzYkQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/QvHrFuEBn7-jsK_yX-jS3A-nkX-X3yNG5NcfR3IUvLN4vB2wfukmBoFr8AIO5jU.m3u8
 
 #EXTINF:-1 tvg-id="od_247-nhl-network-29780_s1" tvg-name="[S1] NHL Network" tvg-logo="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] NHL Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/pv7ZBmS1UxVlyM1CEiziS9xd2h_Vi1hMxgyWtJ7v47_TAlqB8AyESgJ7zl383l9emg.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/74N2Uam6Nxq6FmOfy2xkl-rruEJ2VeXFhZ2FaUdL4s5sEDkoeckfDO_kFUaDNDqIQQ.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-league_s1" tvg-name="[S1] Fox League" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/O_Jaz6CooEdvz7l7mZJHrXupk3VWDE1aEb1-SXCssRGs3ZNgsFm-HYDCekH8kw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/zctNNFyfQnX0TrlGzGsSlyq-1CEJZ9ucjoWAHXo4PrbAp9d4i4d5AA1RwYL9Nw.m3u8
 
 #EXTINF:-1 tvg-id="od_247-rally-tv_s1" tvg-name="[S1] Rally TV" tvg-logo="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Rally TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Ks15hJwh8KNxM2Vy2CPrwjYCAtLaVousXQuROSmAC2mCm5WaWIqPkw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/wvDiqea_wqzGcSrGA2CK8mS_wNjnU4po-1Zp9Av30bZrnjn1GDV9pQ.m3u8
