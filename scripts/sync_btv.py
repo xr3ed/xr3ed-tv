@@ -333,7 +333,7 @@ def probe_and_filter_channels(channels: list[dict], workers: list[str]) -> list[
     return filtered
 
 
-def clean_channel_parts(raw_name: str) -> tuple[str, str]:
+def clean_channel_parts(raw_name: str, is_scheduled_match: bool = False) -> tuple[str, str]:
     text = STATUS_BRACKET_RE.sub("", (raw_name or "").strip())
     text = TRAILING_TAG_RE.sub("", text).strip()
     league = ""
@@ -342,7 +342,10 @@ def clean_channel_parts(raw_name: str) -> tuple[str, str]:
         league = m.group(1).strip()
         inner = m.group(2).strip()
         if inner:
-            text = inner
+            if is_scheduled_match or " vs " in inner.lower():
+                text = inner
+            elif league:
+                text = f"{league} • {inner}"
     return text or (raw_name or "").strip(), league
 
 
@@ -504,12 +507,11 @@ def render_playlist_and_epg(
         ch_id = ch["id"]
         ch_hash = sum(ord(c) for c in str(ch_id))
         raw_name = (ch.get("name") or ch_id).replace("\n", " ").strip()
-        clean_name, league = clean_channel_parts(raw_name)
-
         g_disp = resolve_group_label(ch).replace('"', "'")
         is_live = bool(ch.get("isLiveEvent"))
         is_upcoming = bool(ch.get("isUpcomingEvent"))
         is_event = bool(ch.get("isEvent") or is_live or is_upcoming)
+        clean_name, league = clean_channel_parts(raw_name, is_scheduled_match=is_event)
         mode = ch.get("mode", "s")
 
         target_pool = seg_pool if mode == "ev" else pool
