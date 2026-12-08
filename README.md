@@ -10,7 +10,7 @@ Otomatisasi sinkronisasi playlist IPTV terlengkap yang menggabungkan **🔴 Siar
 - ⚡ **Live Sports Event 2 (`xr3edtv-liveevent2.m3u`)**: Playlist olahraga RBTV+ dengan prioritas kategori Timnas/Klub Indonesia dan Cloudflare edge resolver.
 - 🌐 **Live Sports Event 3 (`xr3edtv-liveevent3.m3u`)**: Playlist siaran langsung olahraga direct HLS m3u8 (multi-server tanpa proxy) dengan kategori Indonesia, Live, dan Upcoming.
 - 🛰️ **Live TV & Sports Edge (`xr3ed-dtv.m3u`)**: Playlist TV Nasional, Olahraga, Blockbuster, Kids, News, dan Live Event aktif dengan Edge Worker resolver, pemilihan server hidup otomatis, EPG XML lengkap (`xr3ed-dtv.xml`), poster bersih otomatis, serta dukungan `#KODIPROP` (ClearKey & Widevine).
-- 🦴 **BoneTV Hybrid Edge (`xr3ed-btv.m3u`)**: Playlist ribuan saluran TV Nasional, Sports, Liga Eropa/Indonesia, Movies, Internasional & Live Event dengan hybrid 5-akun Cloudflare Worker (`302` CDN publik + proxy segmen terenkripsi + proxy lisensi Widevine) serta panduan EPG XML (`xr3ed-btv.xml`).
+- 🦴 **BTV Hybrid Edge (`xr3ed-btv.m3u`)**: Playlist ribuan saluran TV Nasional, Sports, Liga Eropa/Indonesia, Movies, Internasional & Live Event dengan hybrid 5-akun Cloudflare Worker (`302` CDN publik + proxy segmen terenkripsi + proxy lisensi Widevine) serta panduan EPG XML (`xr3ed-btv.xml`).
 - 🔴 **Sinkronisasi Otomatis**: GitHub Actions workflow berjalan otomatis setiap 5 menit untuk memperbarui jadwal pertandingan dan token stream live terkini.
 - 📺 **TV Nasional & Internasional 24/7**: Channel TV Indonesia (RCTI, Trans, SCTV, Indosiar, TVRI, dll) dengan sistem cadangan `Server 1`, `Server 2`, `Server 3` dan logo resmi beresolusi tinggi.
 - ⚡ **Multi-Server & Anti-Duplikat**: Menggabungkan beberapa link sumber per channel ke dalam satu nama channel terstruktur, otomatis membuang duplikat mati.
@@ -77,7 +77,7 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.m3u
 
 ---
 
-### 🦴 7. BoneTV Hybrid Edge Playlist (TV 24/7 + Liga & Live Event + EPG)
+### 🦴 7. BTV Hybrid Edge Playlist (TV 24/7 + Liga & Live Event + EPG)
 > **Hybrid 5-Akun Edge Resolver** — Ribuan saluran TV Nasional, Liga Eropa & Indonesia, Sports, Movies, Internasional, dan Live Event aktif dengan dukungan ClearKey & Widevine proxy serta EPG (`xr3ed-btv.xml`).
 
 ```text
@@ -185,5 +185,5 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-btv.m3u
 ---
 
 ## ⚡ Otomasi CI/CD
-- **Sinkronisasi Multi-Playlist** (`.github/workflows/update_playlist.yml`): Berjalan otomatis tiap 5 menit (`*/5 * * * *`) untuk Master (`xr3dtv.m3u8`), 24/7 (`nasional.m3u`), Live Event 1 (`xr3edtv-liveevent.m3u`), Live Event 2 (`xr3edtv-liveevent2.m3u`), Live Event 3 (`xr3edtv-liveevent3.m3u`), Live TV & Sports Edge (`xr3ed-dtv.m3u`), dan BoneTV Hybrid (`xr3ed-btv.m3u`).
+- **Sinkronisasi Multi-Playlist** (`.github/workflows/update_playlist.yml`): Berjalan otomatis tiap 5 menit (`*/5 * * * *`) untuk Master (`xr3dtv.m3u8`), 24/7 (`nasional.m3u`), Live Event 1 (`xr3edtv-liveevent.m3u`), Live Event 2 (`xr3edtv-liveevent2.m3u`), Live Event 3 (`xr3edtv-liveevent3.m3u`), Live TV & Sports Edge (`xr3ed-dtv.m3u`), dan BTV Hybrid (`xr3ed-btv.m3u`).
 - **GitHub Secrets & Edge Worker Protection**: Seluruh kredensial, endpoint sumber, dan logika dekripsi diamankan menggunakan GitHub Secrets dan Cloudflare Worker terproteksi. Skrip runner di repositori publik bersifat agnostik dan bebas dari bocoran data upstream.
