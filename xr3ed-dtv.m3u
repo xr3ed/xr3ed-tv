@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.xml" x-tvg-url="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3ed-dtv.xml"
-# XR3ED-DTV PLAYLIST — Updated: 2026-12-09 04:57 WIB
+# XR3ED-DTV PLAYLIST — Updated: 2026-12-09 05:02 WIB
 # Categories: 📢 INFO | 🔴 Live Event | ⏳ Upcoming Event | 🇮🇩 NASIONAL | ⚽ SPORTS | 🏟️ SPORT+ | 🎬 BLOCKBUSTER | 🧒 KIDS | 📚 KNOWLEDGE | 📰 NEWS | 🕌 RELIGION
 
 #EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" group-title="📢 INFO",📢 Gabung Telegram: t.me/CloudstreamXR
@@ -11,9 +11,6 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.m3u8
 #EXTINF:-1 tvg-id="event_dtv_4502449" tvg-name="🔴 [LIVE] UEFA Champions League: AEK Athens vs Galatasaray" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: AEK Athens vs Galatasaray
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4502449.m3u8
 
-#EXTINF:-1 tvg-id="event_dtv_4502450" tvg-name="🔴 [LIVE] UEFA Champions League: AS Roma vs Sporting CP" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: AS Roma vs Sporting CP
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4502450.m3u8
-
 #EXTINF:-1 tvg-id="event_dtv_4487331" tvg-name="🔴 [LIVE] UEFA Champions League: Napoli vs Club Brugge" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: Napoli vs Club Brugge
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4487331.m3u8
 
@@ -22,6 +19,9 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4488379.m3u8
 
 #EXTINF:-1 tvg-id="event_dtv_4490277" tvg-name="🔴 [LIVE] UEFA Champions League: Bayern Munchen vs Slavia Praha" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: Bayern Munchen vs Slavia Praha
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4490277.m3u8
+
+#EXTINF:-1 tvg-id="event_dtv_4502450" tvg-name="🔴 [LIVE] UEFA Champions League: AS Roma vs Sporting CP" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: AS Roma vs Sporting CP
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4502450.m3u8
 
 #EXTINF:-1 tvg-id="event_dtv_4502451" tvg-name="🔴 [LIVE] UEFA Champions League: Aston Villa vs Paris Saint Germain (PSG)" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/posters/dtv_e605b4e6a0da.png" group-title="🔴 Live Event",🔴 [LIVE] UEFA Champions League: Aston Villa vs Paris Saint Germain (PSG)
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4502451.m3u8
@@ -62,32 +62,32 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/ev/event_dtv_4480522.m3u8
 #EXTINF:-1 tvg-id="rcti" tvg-name="RCTI" tvg-logo="https://iili.io/3xLPH7I.png" group-title="🇮🇩 NASIONAL",RCTI
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787450765602.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787450765602.m3u8
 
 #EXTINF:-1 tvg-id="mnctv" tvg-name="MNCTV" tvg-logo="https://iili.io/3xLsieS.png" group-title="🇮🇩 NASIONAL",MNCTV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787450817465.m3u8
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787450817465.m3u8
 
 #EXTINF:-1 tvg-id="gtv" tvg-name="GTV" tvg-logo="https://iili.io/3xLL4Cg.png" group-title="🇮🇩 NASIONAL",GTV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787450850111.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787450850111.m3u8
 
 #EXTINF:-1 tvg-id="indosiar" tvg-name="INDOSIAR" tvg-logo="https://iili.io/JMp3wV1.png" group-title="🇮🇩 NASIONAL",INDOSIAR
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787458777866.mpd
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787458777866.mpd
 
 #EXTINF:-1 tvg-id="sctv" tvg-name="SCTV" tvg-logo="https://iili.io/JMp3iiX.png" group-title="🇮🇩 NASIONAL",SCTV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787458809953.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787458809953.mpd
 
 #EXTINF:-1 tvg-id="trans.tv" tvg-name="TRANS TV" tvg-logo="https://iili.io/JMp3ZUG.png" group-title="🇮🇩 NASIONAL",TRANS TV
 #EXTVLCOPT:http-referrer=https://20.detik.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787459543958.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459543958.m3u8
 
 #EXTINF:-1 tvg-id="trans.7" tvg-name="TRANS 7" tvg-logo="https://iili.io/JMp3Qls.png" group-title="🇮🇩 NASIONAL",TRANS 7
 #EXTVLCOPT:http-referrer=https://20.detik.com/
@@ -95,29 +95,25 @@ https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787459543958.m3u8
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459600207.m3u8
 
 #EXTINF:-1 tvg-id="antv" tvg-name="ANTV" tvg-logo="https://iili.io/JMp31cb.png" group-title="🇮🇩 NASIONAL",ANTV
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459692296.m3u8
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459692296.mpd
 
 #EXTINF:-1 tvg-id="moji.tv" tvg-name="MOJI TV" tvg-logo="https://iili.io/JMp3vUJ.png" group-title="🇮🇩 NASIONAL",MOJI TV
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459719794.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459719794.m3u8
 
 #EXTINF:-1 tvg-id="mdtv" tvg-name="MDTV" tvg-logo="https://iili.io/2Sg7qyF.png" group-title="🇮🇩 NASIONAL",MDTV
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459776926.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459776926.m3u8
 
 #EXTINF:-1 tvg-id="rtv" tvg-name="RTV" tvg-logo="https://iili.io/JMp3PVt.png" group-title="🇮🇩 NASIONAL",RTV
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787459880543.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787459880543.m3u8
 
 #EXTINF:-1 tvg-id="tvone" tvg-name="TVONE" tvg-logo="https://iili.io/JV3xDo7.png" group-title="🇮🇩 NASIONAL",TVONE
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459919272.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459919272.m3u8
 
 #EXTINF:-1 tvg-id="metro.tv" tvg-name="METRO TV" tvg-logo="https://iili.io/JV3xZtS.png" group-title="🇮🇩 NASIONAL",METRO TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
@@ -125,7 +121,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459946217.m3u8
 
 #EXTINF:-1 tvg-id="kompas.tv" tvg-name="KOMPAS TV" tvg-logo="https://iili.io/JV3x6cG.png" group-title="🇮🇩 NASIONAL",KOMPAS TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787459977907.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787459977907.m3u8
 
 #EXTINF:-1 tvg-id="inews" tvg-name="INEWS" tvg-logo="https://iili.io/JV3x4Fs.png" group-title="🇮🇩 NASIONAL",INEWS
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -140,12 +136,12 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787460030906.m3u8
 #EXTINF:-1 tvg-id="cnbc.indonesia" tvg-name="CNBC INDONESIA" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dc57da9a-b87b-4145-b2ac-fead00387d1e.jpg" group-title="🇮🇩 NASIONAL",CNBC INDONESIA
 #EXTVLCOPT:http-referrer=https://www.cnbcindonesia.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787460057206.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787460057206.m3u8
 
 #EXTINF:-1 tvg-id="sindonews.tv" tvg-name="SINDONEWS TV" tvg-logo="https://iili.io/JV3xQN2.png" group-title="🇮🇩 NASIONAL",SINDONEWS TV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787460117965.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787460117965.m3u8
 
 #EXTINF:-1 tvg-id="tvri.world" tvg-name="TVRI WORLD" tvg-logo="https://iili.io/JV3xmPe.png" group-title="🇮🇩 NASIONAL",TVRI WORLD
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787460170134.m3u8
@@ -155,26 +151,21 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787562213650.m3u8
 
 #EXTINF:-1 tvg-id="bn.channel" tvg-name="BN Channel" tvg-logo="https://iili.io/JbtCoiu.png" group-title="🇮🇩 NASIONAL",BN Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787460196743.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787460196743.m3u8
 
 #EXTINF:-1 tvg-id="hanacaraka.tv" tvg-name="HANACARAKA TV" tvg-logo="https://iili.io/3qbEGje.png" group-title="🇮🇩 NASIONAL",HANACARAKA TV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787542677347.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787542677347.m3u8
 
 #EXTINF:-1 tvg-id="jtv" tvg-name="JTV" tvg-logo="https://iili.io/JbtoFZ7.png" group-title="🇮🇩 NASIONAL",JTV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787560813528.mpd
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787560813528.mpd
 
 #EXTINF:-1 tvg-id="daai.tv" tvg-name="DAAI TV" tvg-logo="https://iili.io/JMp3WNV.png" group-title="🇮🇩 NASIONAL",DAAI TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787560849335.m3u8
-
-#EXTINF:-1 tvg-id="nusantara.tv" tvg-name="NUSANTARA TV" tvg-logo="https://thumbor.prod.vidiocdn.com/JOevGN45gmuWOy0d36IGBEqDb00=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/7432/nusantara-tv-b373d0.jpg" group-title="🇮🇩 NASIONAL",NUSANTARA TV
-#EXTVLCOPT:http-referrer=http://dens.tv/
-#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787560886260.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787560849335.m3u8
 
 #EXTINF:-1 tvg-id="garuda.tv" tvg-name="GARUDA TV" tvg-logo="https://thumbor.prod.vidiocdn.com/HBAQU6IMcV4WjpksrE1sj5htPa4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/18162/garuda-tv-b27da3.jpg" group-title="🇮🇩 NASIONAL",GARUDA TV
 https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787560908684.m3u8
@@ -222,7 +213,7 @@ https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1787561199566.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=hN3lYrPLYmMQuWV2IRfn1K63WV0c0qGSLfLDmqfGC6mDwqbsAyCaGx1Q3hiLE3XzJi9IpuXiStYRLNeexVslumjXmvmdtwoCLy-u3ig4QqTbF7h9WCoU6KEBsvCvt0MywnLg_mS73CgPcmJHxD-u07CistG_W65bGXECrBa7XQ70Zl5LSiLGhlJ4j8ysflM1aggJlQUNkItS0GJ58W_1tH43b8LuiNIC9i_iVBzsoD4wa1dAhbXgzvNtNnKFIFcILkegwcE7-U3e8_Tmc8iDNx0dh01EyPQBGHtlilBIEktgN_CKfTA1Upxyul89WYiUIyErV0EeTCkO_dsC4hMmUGnfGvuKk6wUCCspWHPcSfidVVrAQdnMcFzjakc9OmGyWy_3RsP_zUdhGjtCRxe5TRr9ZXWCjfQCM_azTsH9FRXi3ntxMKkqVnWvVFgPnO_W
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=rgLTK36bwHMWDsd8uL7EAhqCtC0CcBt-F_OUV4tSMQR6ZcSLlMui0Jelto1Hrk27s30gyL3111gKYBVlnkOLzLWec5uyk8OADtOKuXAx48LEcw5buArDdCxQuR5k3OhQ6vy1t2zXrqdHYPILv2pIJvVFcIU66vc4Z-RqJiv15vMOOjIZZsd0VeLatkr2U2JkkbW46Vq_OkmZftd5Q-jNNFI6KlSbs-V7KRXYQ9geMa6DO_8vDOsfSJF2xBcL0H-ntpNeGJNFWLpyhMrQ_DeTXWfQ5gF654bTaaF2RVSQS0bYrqkbxHYPWeQlG-EJTP2iXdVTCryQ9vJEdMxbBm9_unvbAHbbGKjDTqBCtomHLPnGcNAmmAOt1rC1Usvy_VgD42wsCbuqhyCgklUJ4UMXKVGZWps2SPBvvbMEx56Py4mb8caLJSi-A5JgtYBJTD9h
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561262864.mpd
 
 #EXTINF:-1 tvg-id="bein.sports.5" tvg-name="BEIN SPORTS 5" tvg-logo="https://iili.io/JhkQzk7.png" group-title="⚽ SPORTS",BEIN SPORTS 5
@@ -230,7 +221,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561262864.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=a0DdeRQLOreI282fbosD4Gzk9mnuq4CHb8WNoyhfZK-C7UCskwMP-fU6xdx5Vg959vIPVqnrOFxkqbRqtLxiojvmImcVJKcDrwdbygHauKAfl1TmYNlIo1CwKsS3k1L4Qhy1B3tEyBKF3fvK_PnPBbJTxpWPJT2_1quTLWGNH_nCxws8a1TW94j2FCO7q0oMyE2IJ_sk3Oa2ZxaR_ZQSAIplnjm6QA0ApIo6IFEHqWUcxc2tOym_erfkmdC7j93pOP1VftomE82sn5H-Ns3WG6DOO05nLZN3AMfpFyQ1_HPXYbeRCwBePbfALaARKDIfhm9MYkFt95dHEECi-8-pgRGweBAmfUlcbdTSGeydoXH2SVGZrhppwM0KezqxfnZtOW2O6Shd66mWutDXupDI6iJJ7hbzqIUz3ITcSOTbYSJN-Dcf4Ex3uS9jiXfARm0h
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=N_wp4_3LvOzzpc6qOABfa_8c7-pW5svASNnDyQD1xpxPhSHoJyhjh7n7wmlPN8hrV57IULVBgPXLfUP7AMP5kQryyabE1dBAnaEKVw8-f-8fgqNzGBmGOqbaMG321JgnntuUFzGnjx_iQBvYeWDvd9XogDBaBQGBccZ9hIZlwcJaPMqX-S5enEIGWTd9am4we1TAr1_1pGRJtszcPB_fam5Ug8RqYRQyUVB5_CgA0_KLjplFfigVwmEu9_AlU2GiYsVQ8xPwUkbMGpu4ULNXd2HS_el8c8Uyeo81gCZgUAFhXcTsXf5C-oDmwqttwLuuhD50QBbbcUB4uKpJoh8Voajsr6hvYzvxaOpHCXek5QoFJ54BmnVZ1UlwLDuuzjOgTISM2YjKQw4UKIShjvcQYd07naeSAdiZBDKyQdc--F_72Jy1_hDe5Ef6aaQ2q7ZE
 https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787561326054.mpd
 
 #EXTINF:-1 tvg-id="spotv" tvg-name="SPOTV" tvg-logo="https://iili.io/JjzVsK7.png" group-title="⚽ SPORTS",SPOTV
@@ -248,7 +239,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561567359.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=PxEc5pyhhQeYg5IUBBUqcT6pOCEzqChRjYeCz-z030EwIqEuKgBScOBwU-TPy8VmQbjVVUAHwMmRJlo9pekrPGU7ABrh7rwrnpd5lW1lfbBu8UPIiw8vMzv2B3wr_k7biPCv_-AHDC7VMCGNq8NhEpme5nBwhJF9bSSCx6BLsI96eRrNWHTqmlZy_xx2gy2pnvoIvelBFIJ1WVp8cOgsTWrSmSe1WKzKk4Dkuz1FXNMptwM2ratqmhPahj1rktcfX4y0xpZnP2eIe2Z4bI4dnJE8HmdNfgfJRS5rPziIU-A5sZpn7kOupRiqt16yDupfFLzLDHhAM0WXyFr06KBF_4PeqnrD32aClvqM77UUnlK9LrRuAeh5pUuzOeaYjo8C1M3mLgBxpO8zEedgTdyuh8gDKHS1CJoLm2n8MoCYKkc59H79CIYQpjMTrLyfHndD
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=1P6XWkvSnwqZ_SWRAeW5c9tWtpYuX9Hesn6MKnUQUAp527Pic1Q-pcaXF7lkMkXz2VKGazIinKufTlSm_wKIKtWhHY8uLpAKcBV3WqTdp0PiZ4erBg-2CUCCZknwIvljiTpXRlqy-y8nxXzELWz7v--LLelst9_wC0XlQcpFUHRCM_lRGz18uxrqQbhFGrTAru4ABlLZkVIoTq5BqzqRifH6yFmCyBbwlKlzDMBZIK5tAHq94T9V1jkfCjZv9ZY1F4AqVVkkuD3bpzy0qTIBs9yBSmtMbFO9UuEYtUBkIOymR8Ju9-iri-9BLBhPMnpTyz1--je-1VeiNLFIiRjp6LVGJCMv6ANxShYMBSDLBon54bq_2T8eLRleSYEkcLqzAUW5nSAunBVh5CSkHfZfMyZbLCMA1ZzP-na1GmdAUq2bQSe5BG9zvE2vGBRi3owr
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561650557.mpd
 
 #EXTINF:-1 tvg-id="sportstarts.2" tvg-name="SPORTSTARTS 2" tvg-logo="https://iili.io/JjzV89s.png" group-title="⚽ SPORTS",SPORTSTARTS 2
@@ -256,7 +247,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561650557.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=qVj_-49bmSdEpHR_lsnfrS0bxVNUrK-9OF3USPVhSZGXKP-rbdeCLbDqst4gatcu6KiLplOVHGNN6-Lf4uHZVjVi3PwQBaqalloXLoXx6qlHDpzg6_jGqzRTEKUxXpxB04NrPyzdWLqKqresPv29sXJTfK8TfFn4xFvWj1hmtpN0HQGQuUz_8pkWN043b6zXdSfsjyoL7xomQyOOpieRlROfsgUB6ZwGrrIsA9DG-rDKgGuhbNwE3DJUsXXX6siiINRV8tB47LNm51i7Um9vBUptyLd1ZtsIHlg71ac24sxm8cK1EPhcapgg1Ugnrwy1nVl6sSmyPgtKB_o1IT4jodAaWzZDfIndtV4jNIb2Xtd3oBhA7wpus7jZoJgZA3sWO2WGocLdZM62ZMn6mQWrQGPB2lc2l6TKSxr-qzsfBmRL5QiacqlHNh1yh2Uyr886
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=gltxFEGcoPeNfVND9TOx914X3eY6lOK_fDKn8tTyqIttNpOwjYZ-oF-IZISjlaHFIU4POXA0-OJLhVIdYzZ2JtwQnGAfekiaO-bnFtnTc_krBO8yqr0nnQfalbK1U6Bk-T9vsP7ZhwjhvAcG-S5mCeERq5ZAhHxhaGzlFgpHFdKcA_PWuVC6EbF0NDYF8fYivHSnaaEDQ8T85Jsx1pjrD36QpL1jWEWtrAlgxfLzAqQb1fN5Jq9LF839fo28bDKEJHI4BPIyhymuI4x7g5zHsOHU9V2jp4Xp4z2lfkM4SvRs1tB8dbwE-O4jnVREE5cbfiNGwJJd2D4JeJKA5df-E-faZV0JojIp5DVqJAe0L6Ebg5UzRdebke8i6yzOPdvVs6642QZ23mkdLykfvgkQNF2wpPh_-qDhFArRFMcsTA37bFdnuLoVMXet4rhzUjQk
 https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787561692446.mpd
 
 #EXTINF:-1 tvg-id="sportstarts.3" tvg-name="SPORTSTARTS 3" tvg-logo="https://iili.io/3H605iv.png" group-title="⚽ SPORTS",SPORTSTARTS 3
@@ -264,7 +255,7 @@ https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1787561692446.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=Z0SFiD9iVywfswlaK1PRRM-x1iYmvk6FJvn9DfHblJmGlCuQU5gDhlJIw8Ha8E765FjC8nPFUZH-0vxFT3xBWsjCFcUo824TqaeQk_4Oxn4s-7CD-BPf2GuX1adpMO85DzEj4OpsNCWCKUZzeXM0Rb8qXXGiLI-LZpUN2Gyp7l9wWgU9OBeI0Wfd2srLE9mjRcfY7o_HJD3D97wn-KM61QXgEHXSmwZ7YP9O0H61LncI2bWoTZAUfGMvPhYMnp9NP-WUnji_7bK0_PP3nFmOOwYXbNZyYBFu_U12FU7eN_kcFdsGNaK9WUei4SRGMvBVKpxyn2kUzHwQ4BdET2n94Tt1_jqQAyoa-IsxGDecXhXHMGojvs1-FhZGoYbyX9vvumqF101ogPMlKWPcEVDy2exumQFuO0i-SCo__ZXEilAoHwgOHNFU0ZGb8UEyanPH
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=26u2XudXz7dvuBKi8qRv-gXkdn-bU5jFWump1SOaSDnKiW54KjBdfjrbf0dufsOTwfxAUGK5NCjiIg5UhUttufyn5ac07gJTLcc33BsrzlkZz1hmcilTlqKQcGZMfDofEjKm_0sDkV0iLDxRahoi48EYwwwic9fjGKMfQuyVdrFi3tz_S5lSd5lfQQxEei2-tSscjdd8dnlXvGdhswwXK8eh2hMZJyNkdp1_L4iOkI9Tq5wwK9QEq-QQR6eDfDTIM0yrLqW6P5WrMf8OyYaV6AguCZkUhq98m9duIaGFwi2oj285x-uhQ_BY01s-9rpO0RMOZ9dZyvod2W1G7TfZyL0Jn1vUP3Y3nca0f61GPyC23AGFcm4kjUQzqCK2V7wHjUWdIEbDDvYrCPyT0arqyIevnEY8ME_Vsu61Kydht_ZKPcdwheApcQBR7t7PCm4s
 https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1787561739741.mpd
 
 #EXTINF:-1 tvg-id="fight.sports" tvg-name="FIGHT SPORTS" tvg-logo="https://iili.io/JjzVgt4.png" group-title="⚽ SPORTS",FIGHT SPORTS
@@ -580,6 +571,10 @@ https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1788171423857.mpd
 #KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
 https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1788171374865.mpd
 
+#EXTINF:-1 tvg-id="my.cinema.europe" tvg-name="My Cinema Europe" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/My_Cinema_Europe_HD_1.jpg" group-title="🎬 BLOCKBUSTER",My Cinema Europe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1788251075988.m3u8
+
 #EXTINF:-1 tvg-id="miramax.film" tvg-name="Miramax Film" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/16/HITS_Movies_logo.png" group-title="🎬 BLOCKBUSTER",Miramax Film
 #EXTVLCOPT:http-user-agent=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -599,12 +594,12 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1788251213499.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1788251314359.mpd
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1788251314359.mpd
 
 #EXTINF:-1 tvg-id="animax" tvg-name="ANIMAX" tvg-logo="https://www.visionplus.id/images/repository/849/522849-LOGO-l.png" group-title="🧒 KIDS",ANIMAX
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1789460272295.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789460272295.m3u8
 
 #EXTINF:-1 tvg-id="kids.tv" tvg-name="KIDS TV" tvg-logo="https://www.visionplus.id/images/repository/255/514255-LOGO-l.png" group-title="🧒 KIDS",KIDS TV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -616,13 +611,13 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789460322187.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/lic?t=HXJvZ1wckGttGK7yTJwSomGmhp8amNhtJyGMf6BJ_0FthFv8Kn0Gwq_OPmldSa5L0doRs4SJpiSdugiWND5OQ8UexpmhufuH0wnYp3ecntDctuSrTE6e681NtMUU1bTDPLW1384oj7beYGk_bAGo5yzlHcdV_Y1nmdg2nbMAhn0gmiTk8EVW5pfHPTQZRVqFkhMp8SPVa5Kd-ohXB05QJ8XElRu6Xtt8X3lCNjIvYmpJ8_N9YUIJ3Q5-lWydG14tbhlHunSIYGFn95B2YkoTtc0IPwbBU6N5-2FcI8Qs_8LEbsWYbjN2YkTSM2nPRlIoEoEJGVEBvSYV9lOUjrUopI9AJj47BvgW_Gjos2wZokRfKkL-PuC8T3E_nNk6boy2QYOCAIvGvJlJVsQsJcXNUlB0veRXS0wjkHWBT7QNJMY-wTeHNhCrFMG6CzCJqBU
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1789460422394.mpd
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=NJ0S10oiF6DIs-qFMlCte2zXdv0VoGCCZfKu2wfmYZ4_XoN27NK5mau0QRncQ8nOs0uSoN1uDmHRPn3hLtzue6y5BrVeHNt9eMxEMTiHPqDNp5debeiU7f03Jgdrh1QNOYN-oZOSKUwAH_hyYcEQvWL9COTiI5_eXrzgJcmWs_LDSLpLHkNGfT78Lc7TEZHF1Jej0jc9D4-jDj3oNem6BFtxLFd_kq0NT9j6k6ilJSqdmV7eun6rhwTdLxkmQmUUmrHjT78c9nk0vCnx4afpnac97G-wkRMVUASTgrD-WdHFvC7ePhjZe92_XI7_2-N9FUJNNzY6j0L5Q3xdF6Qv5GOXvailp00joMQeIkwiUfuSOkbJ05ZDvm2RUwKIw2aSrW35iA2gbr3fjzcsgnLd9ZDKz0LQat3n5nE8DFMft3lbXN4AX7vpJB_ORZeymu0
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1789460422394.mpd
 
 #EXTINF:-1 tvg-id="nick" tvg-name="NICK" tvg-logo="https://www.visionplus.id/images/repository/507/514507-LOGO-l.png" group-title="🧒 KIDS",NICK
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789460492840.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1789460492840.m3u8
 
 #EXTINF:-1 tvg-id="nick.jr" tvg-name="NICK JR" tvg-logo="https://www.visionplus.id/images/repository/505/514505-LOGO-l.png" group-title="🧒 KIDS",NICK JR
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -632,7 +627,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789460545097.m3u8
 #EXTINF:-1 tvg-id="cbeebies" tvg-name="CBEEBIES" tvg-logo="https://www.visionplus.id/images/repository/228/494228-LOGO-l.png" group-title="🧒 KIDS",CBEEBIES
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1789460635719.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1789460635719.m3u8
 
 #EXTINF:-1 tvg-id="moonbug" tvg-name="MOONBUG" tvg-logo="https://www.visionplus.id/images/repository/754/507754-LOGO-l.png" group-title="🧒 KIDS",MOONBUG
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -647,28 +642,28 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789460798251.m3u8
 #EXTINF:-1 tvg-id="zoo.moo" tvg-name="ZOO MOO" tvg-logo="https://www.visionplus.id/images/repository/503/514503-LOGO-l.png" group-title="🧒 KIDS",ZOO MOO
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1789461138581.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1789461138581.m3u8
 
 #EXTINF:-1 tvg-id="bbc.earth" tvg-name="BBC Earth" tvg-logo="https://www.visionplus.id/images/repository/671/493671-LOGO-l.png" group-title="📚 KNOWLEDGE",BBC Earth
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791040190455.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791040190455.m3u8
 
 #EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://www.visionplus.id/images/repository/680/680-LOGO-l.png" group-title="📚 KNOWLEDGE",CGTN
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791040343760.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791040343760.m3u8
 
 #EXTINF:-1 tvg-id="cgtn.doc" tvg-name="CGTN DOC" tvg-logo="https://www.visionplus.id/images/repository/679/679-LOGO-l.png" group-title="📚 KNOWLEDGE",CGTN DOC
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791040491630.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791040491630.m3u8
 
 #EXTINF:-1 tvg-id="history" tvg-name="HISTORY" tvg-logo="https://www.visionplus.id/images/repository/650/650-LOGO-l.png" group-title="📚 KNOWLEDGE",HISTORY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a598d133e3ea508a29255f58e09758bf:ad64ce2c7864315dfd293f454f54bea0
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791040758560.mpd
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791040758560.mpd
 
 #EXTINF:-1 tvg-id="history.2" tvg-name="HISTORY 2" tvg-logo="https://www.visionplus.id/images/repository/650/650-LOGO-l.png" group-title="📚 KNOWLEDGE",HISTORY 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -677,17 +672,17 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791040792712.m3u8
 #EXTINF:-1 tvg-id="outdoor.channel" tvg-name="OUTDOOR CHANNEL" tvg-logo="https://www.visionplus.id/images/repository/647/647-LOGO-l.png" group-title="📚 KNOWLEDGE",OUTDOOR CHANNEL
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791040929167.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791040929167.m3u8
 
 #EXTINF:-1 tvg-id="love.nature" tvg-name="LOVE NATURE" tvg-logo="https://www.visionplus.id/images/repository/682/295682-LOGO-l.png" group-title="📚 KNOWLEDGE",LOVE NATURE
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791041007344.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791041007344.m3u8
 
 #EXTINF:-1 tvg-id="crime+.investigation" tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://www.visionplus.id/images/repository/646/646-LOGO-l.png" group-title="📚 KNOWLEDGE",CRIME+ INVESTIGATION
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791041379706.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791041379706.m3u8
 
 #EXTINF:-1 tvg-id="nhk.world.premium" tvg-name="NHK World Premium" tvg-logo="https://www.visionplus.id/images/repository/636/636-LOGO-l.png" group-title="📚 KNOWLEDGE",NHK World Premium
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -697,12 +692,12 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791043447533.m3u8
 #EXTINF:-1 tvg-id="bbc.world.news" tvg-name="BBC NEWS" tvg-logo="https://www.visionplus.id/images/repository/672/493672-LOGO-l.png" group-title="📰 NEWS",BBC NEWS
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791041539256.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791041539256.m3u8
 
 #EXTINF:-1 tvg-id="dw.english" tvg-name="DW ENGLISH" tvg-logo="https://www.visionplus.id/images/repository/670/670-LOGO-l.png" group-title="📰 NEWS",DW ENGLISH
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791041696080.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791041696080.m3u8
 
 #EXTINF:-1 tvg-id="fox.news" tvg-name="FOX NEWS" tvg-logo="https://www.visionplus.id/images/repository/662/662-LOGO-l.png" group-title="📰 NEWS",FOX NEWS
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -717,50 +712,50 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791043786006.m3u8
 #EXTINF:-1 tvg-id="france24" tvg-name="FRANCE24" tvg-logo="https://www.visionplus.id/images/repository/671/671-LOGO-l.png" group-title="📰 NEWS",FRANCE24
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791043849996.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791043849996.m3u8
 
 #EXTINF:-1 tvg-id="trt.world" tvg-name="TRT WORLD" tvg-logo="https://www.visionplus.id/images/repository/672/672-LOGO-l.png" group-title="📰 NEWS",TRT WORLD
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=RfCJCT0A7kMH4wvWR9uVpAAIZ9NWBUraUgqe5kOP_1HaMtJ6HNK3NV9Je46GT68kanfyO8NEBrF4gEY3yWjyLa0lwtyUerUO7zT6VF8lif3uqWsm-YqgwkYVe4mtFpDuXuNH2k7oNIXwLSaAoGecIduVlBURc7vLRqcN-iuXwVIE_R0--wiOTb2V6i9UyIqICxhWjOyK3MJ6seRMecMFd7Tque_RAHMGiuV9IsuosGRmwuJ1lKf5ndfknc6T-s-bVP7lfJzxE2FTD2tdNHo1rG7pwoiObG4xvoDraHwKQQmUxYxYkBtlNoX9Sm6tZPnZCl9cOO7dMmoZvZXPX5TImjQhtE_EfTAOjA6NeqYa80hB_1A0nidl3lmQKB_pQjreb0U0oMrNJ667tubhRG1Ikb631gjDBV6js76K14QvW78eYjR5cjOPlJ216LtCquka
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791043925247.m3u8
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=Zt6FlCgwKVwIQaMAekmncvEJKc59CcwXMMiWLJZHswCbpIkdwI6ea2K1kI0E2cs4zHxWujJpCGLQpNnuQe0SrFvDM_bfEcUT-RuGEOSvDN3HKqGi9JBsDeyqemk9q9csVV1WWyczALYLEi7IHfzZ91YjFgpJGFvai0KJZ7mFLy1vdFnTEuNbosY9NNOl4PKrLHk-6OfixmjulKOQY5aNZc37vlq-OQ8kuMx51CFpSD9VmLJ2HZKsDv7hygCV1tH0fulfvtFLgK-RlC94YeyoqaIUR_256u2H0R6EYmvg0CUpXUAK7B-xqThhKK6RiauM1JDLVMLEN1mdhkSUmbu3KK3ZuY3gwCZ7mBdxpmr1kbfSA97AgJvP-bQvIGd_WL4e5t8YqYTPHk1AuO_vwHEv3U8_W-OPuzTbhTg5HZU6YVsdq6yHij7thOhZx_IJYMHr
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791043925247.m3u8
 
 #EXTINF:-1 tvg-id="aljazeera" tvg-name="ALJAZEERA" tvg-logo="https://www.visionplus.id/images/repository/850/850-LOGO-l.png" group-title="📰 NEWS",ALJAZEERA
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791044004312.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791044004312.m3u8
 
 #EXTINF:-1 tvg-id="rt.news" tvg-name="RT NEWS" tvg-logo="https://www.visionplus.id/images/repository/674/674-LOGO-l.png" group-title="📰 NEWS",RT NEWS
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/lic?t=ZFZ0gCdJb-KAHnXHEAxFpw6q9MeOE4_R4UFq3hNppRxJS4LAdoqwZUch19zxiMc0RFN_EBtc2_cy_632XNcQQYmcQWuNbKou1bYR9EdvbkH6OzlsUGnlA1x5UEN8dfbXp-zZifE-EoVcuwvK9URxRHiNw2qg69Fk9tDiLGasERBX_inP-mqW_kKmrALUBLFS_FiHJ1PjoORDOCeriMAdKH0vYIEinuiho9sE5ufHWSonA7wQSY9kZ5MsNpUbSXzq9R-9BQvu2a7xZBJ1KPrMXdyLin3tKxYsc-NSEJHI9PVLa3jK51VXOOddlUQdrszcq0z1_BAJyKAV8Y1d9GesrZ-E5ajkZeGTipGTXyCQoezDe6Jz5z7eNWS5rH7HCwA-43Zzq6M8c787-LHg3r3nJJ0loZlZKiS58pA85lPzvPuQZL9PVkBsJIClsZqcjoD5
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791044104416.mpd
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=GrOe9Lp3NIPMfjyjPJhqdHwDUnxQf4Za4T8MUDqgS-QoS0cTfMpESX4kI9vOFLYd3hIWyOy6bGxx6VSAce1XLpzvq4qRI1G52Us_Ozbm6jg5sSFlfYmIzNZNPWvkwjv8N_S3neAR3TCM_iBdceBxCfhN1RblQZyWvg4xjX501n_8-CCmUlo2qRYb9sXaHqoKToauV3C8WMq00P9ZfUMa793iFtjUF-MZ1gcVOF7x7MUynl9jnjpujJXK0LVs9lEG3wDKSnOYk5XlzFH6fVjTkDSADPDNdZquhKVRb-VjGwBt-rmnPnivfYDnQJ0vXWU6fUr-9ZnGVj_gTGPjRX3tK83z5c2jUwhhyazEAhUdEssdI0GSwu-ej_m-DxgXmWlUkeajmvDK6m5n69dHLM5wK5KfPKHWI1IhzNMMUSN3rs7sstq1X3JMmRUsKbixtBJ7
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791044104416.mpd
 
 #EXTINF:-1 tvg-id="euronews" tvg-name="EURONEWS" tvg-logo="https://www.visionplus.id/images/repository/675/675-LOGO-l.png" group-title="📰 NEWS",EURONEWS
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791044175344.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791044175344.m3u8
 
 #EXTINF:-1 tvg-id="channel.news.asia" tvg-name="Channel News Asia" tvg-logo="https://www.visionplus.id/images/repository/847/847-LOGO-l.png" group-title="📰 NEWS",Channel News Asia
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791044299468.m3u8
+https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791044299468.m3u8
 
 #EXTINF:-1 tvg-id="dmi.tv" tvg-name="DMI TV" tvg-logo="https://www.visionplus.id/images/repository/839/437839-LOGO-l.png" group-title="🕌 RELIGION",DMI TV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/lic?t=Ix3kvnv26KcnoACrEYwRJmcC1iF0ethznmZtbuex2hHg1pGzSzQBg_uIWj9c-gZA3lr3WGP5DQlEL640msuV3hOpE2EssZvFtYQqoxumxkDVp-KWabelAF_O2zWFbNKQ1GJlT9EC7bFQvqxbLnbqVL6Kmh-d5QdTd_HzessXuMhTnZVXLiY0tSXaUHtnSWjbC7pt4QefA3PbpcIqFRmdsYIPj51qykiRruLbhtuD_3kSuOqv6f_uhv3dF-0Q91geCHKxvdX870MKM8s5_Ut27yvwRTBBSPoATt3xQiSNNM_cdl8a4T_AZCr7uTP2WbbcsFkifNe3QUvKVZ9-vLwVcdRYiD8Z_FOUBcpDDd15iCgrrd-maipztWEgcimJ8SbuuomQnxYcVrN9GK3PFNxudDqXy52QH3VoBI0ZYE99ICkFi3Rk2hTQdxnH9DzvIc4
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791130749771.mpd
+#KODIPROP:inputstream.adaptive.license_key=https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/lic?t=hzOPJM23NmtzEMONcMSZGnrgJC7IFvNLpszXWtAbSA6lEjildZRh_R-yy_F8amUXEF55lkayHDjTvelcKvn0d-FAPL_TOh3x21Fhtn6XwVv33S26Ys-0C_YjCyCChYEs5B4CNf72-iSPlgsU89C2HpOLHkOsDK0z7jfmCFc8KlM9uMp1LOwDJHSCin7kiwv98lbMStvy_FCrLYLX8MDaOTLfiVSH-m2thy-B9AUCnr4ChBrQvQDuDVcXtSyiiCAqRnqCYynqvS9_dofAXOdNKVssJ7cqrFBlxfv1PqlFws7NBaf07jfHfE2E7c2Rdw_Zd8JtLW-2-pLdYqnI8h5nAL7yx5vNsSTCVBXujZoVXyJu1Zmm7s5Z4BO2TK8aWioDILSgLxDdEM9pgbk05sc32c0x5rZPP_IyBckENujET_BlVqtx27XztRjv9EYn81w
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791130749771.mpd
 
 #EXTINF:-1 tvg-id="tvmu" tvg-name="TVMU" tvg-logo="https://www.visionplus.id/images/repository/603/603-LOGO-l.png" group-title="🕌 RELIGION",TVMU
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791130839501.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791130839501.m3u8
 
 #EXTINF:-1 tvg-id="muslim.tv" tvg-name="MUSLIM TV" tvg-logo="https://www.visionplus.id/images/repository/664/664-LOGO-l.png" group-title="🕌 RELIGION",MUSLIM TV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -775,7 +770,7 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791131016198.m3u8
 #EXTINF:-1 tvg-id="ewtn" tvg-name="EWTN" tvg-logo="https://www.visionplus.id/images/repository/678/678-LOGO-l.png" group-title="🕌 RELIGION",EWTN
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791131208663.m3u8
+https://xr3ed-dtv-w1.xr3ed-edge.workers.dev/s/ch_1791131208663.m3u8
 
 #EXTINF:-1 tvg-id="life" tvg-name="LIFE" tvg-logo="https://www.visionplus.id/images/repository/665/665-LOGO-l.png" group-title="🕌 RELIGION",LIFE
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -785,9 +780,9 @@ https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791131401715.m3u8
 #EXTINF:-1 tvg-id="reformed.21" tvg-name="Reformed 21" tvg-logo="https://www.visionplus.id/images/repository/666/666-LOGO-l.png" group-title="🕌 RELIGION",Reformed 21
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1791131488708.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1791131488708.m3u8
 
 #EXTINF:-1 tvg-id="rodja.tv" tvg-name="Rodja TV" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501810_tvchannels_v1.jpg" group-title="🕌 RELIGION",Rodja TV
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://xr3ed-dtv-w2.xr3ed-cdn.workers.dev/s/ch_1794898079997.m3u8
+https://xr3ed-dtv-w5.xr3ed-cdn5.workers.dev/s/ch_1794898079997.m3u8
