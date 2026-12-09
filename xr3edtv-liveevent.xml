@@ -35,11 +35,6 @@
     <display-name>🔴 [S1] Fubon Braves vs Nagasaki Velca</display-name>
     <icon src="https://s.312977.com/data/2203ef2e57badc60e0aecfc94d19a892.png" />
   </channel>
-  <channel id="kltra_42f8f77a-a34c-44ef-9586-6175537_s1">
-    <display-name lang="id">🔴 [S1] Bangkok FC vs Buriram United FC</display-name>
-    <display-name>🔴 [S1] Bangkok FC vs Buriram United FC</display-name>
-    <icon src="https://s.312977.com/data/b58b7a44a24d65378e05186dda1324a3.png" />
-  </channel>
   <channel id="kltra_cb4fb955-96ec-4707-997f-6191050_s1">
     <display-name lang="id">🔴 [S1] Mahasarakham SBT FC vs Chiangrai United</display-name>
     <display-name>🔴 [S1] Mahasarakham SBT FC vs Chiangrai United</display-name>
@@ -58,6 +53,11 @@
   <channel id="kltra_7635c870-5cca-40c8-98b3-6210985_s1">
     <display-name lang="id">🔴 [S1] Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)</display-name>
     <display-name>🔴 [S1] Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)</display-name>
+    <icon src="https://s.312977.com/data/ae810a3711eb1a775d9b545171f7e4f7.png" />
+  </channel>
+  <channel id="kltra_7635c870-5cca-40c8-98b3-6210985_s2">
+    <display-name lang="id">🔴 [S2] Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)</display-name>
+    <display-name>🔴 [S2] Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)</display-name>
     <icon src="https://s.312977.com/data/ae810a3711eb1a775d9b545171f7e4f7.png" />
   </channel>
   <channel id="kltra_1f2f68e6-b333-4455-ab11-6166617_s1">
@@ -205,6 +205,11 @@
     <display-name>🔴 [S1] Karvan Evlakh vs Shahdagh Samur Gusar</display-name>
     <icon src="https://s.312977.com/data/36834305e37a883be93c53d0780996a7.png" />
   </channel>
+  <channel id="kltra_215cdfb3-92ef-4d30-ac5a-6155539_s2">
+    <display-name lang="id">🔴 [S2] Karvan Evlakh vs Shahdagh Samur Gusar</display-name>
+    <display-name>🔴 [S2] Karvan Evlakh vs Shahdagh Samur Gusar</display-name>
+    <icon src="https://s.312977.com/data/36834305e37a883be93c53d0780996a7.png" />
+  </channel>
   <channel id="kltra_63cc5506-6b9b-4b12-8953-5953508_s1">
     <display-name lang="id">🔴 [S1] Seoul Samsung Thunders vs Busan KCC Egis</display-name>
     <display-name>🔴 [S1] Seoul Samsung Thunders vs Busan KCC Egis</display-name>
@@ -238,11 +243,6 @@
   <channel id="kltra_d8b2dd74-9b8f-406a-865b-5993534_s1">
     <display-name lang="id">🔴 [S1] Dinamo Vladivostok vs MBA Moscow</display-name>
     <display-name>🔴 [S1] Dinamo Vladivostok vs MBA Moscow</display-name>
-    <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
-  </channel>
-  <channel id="kltra_d8b2dd74-9b8f-406a-865b-5993534_s2">
-    <display-name lang="id">🔴 [S2] Dinamo Vladivostok vs MBA Moscow</display-name>
-    <display-name>🔴 [S2] Dinamo Vladivostok vs MBA Moscow</display-name>
     <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
   </channel>
   <channel id="kltra_9f3ac057-20fc-4709-bce2-6196060_s1">
@@ -450,7 +450,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261209161145 +0700" stop="20261210181145 +0700" channel="xr3ed-telegram">
+  <programme start="20261209161645 +0700" stop="20261210181645 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -458,7 +458,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209161145 +0700" stop="20261210181145 +0700" channel="xr3ed-coffee">
+  <programme start="20261209161645 +0700" stop="20261210181645 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -521,17 +521,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/2203ef2e57badc60e0aecfc94d19a892.png" />
   </programme>
-  <programme start="20261209180000 +0700" stop="20261209213000 +0700" channel="kltra_42f8f77a-a34c-44ef-9586-6175537_s1">
-    <title lang="id">Thai Federation Cup • LIVE</title>
-    <title>Thai Federation Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Thai Federation Cup
-⚔️ Pertandingan: Bangkok FC vs Buriram United FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 18:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/b58b7a44a24d65378e05186dda1324a3.png" />
-  </programme>
   <programme start="20261209180000 +0700" stop="20261209213000 +0700" channel="kltra_cb4fb955-96ec-4707-997f-6191050_s1">
     <title lang="id">Thai Federation Cup • LIVE</title>
     <title>Thai Federation Cup • LIVE</title>
@@ -572,7 +561,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/ae810a3711eb1a775d9b545171f7e4f7.png" />
+  </programme>
+  <programme start="20261209180000 +0700" stop="20261209213000 +0700" channel="kltra_7635c870-5cca-40c8-98b3-6210985_s2">
+    <title lang="id">China Basketball Development League • LIVE</title>
+    <title>China Basketball Development League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: China Basketball Development League
+⚔️ Pertandingan: Shanxi Loongs (Res) vs Shandong Hi Speed Kirin (Res)
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 18:00 WIB
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/ae810a3711eb1a775d9b545171f7e4f7.png" />
   </programme>
@@ -715,7 +715,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Yamagata Wyverns vs Fukui Blowinds
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/165cfa3556493ba257f5d0a05c02e4ec.png" />
   </programme>
@@ -726,7 +726,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Yamagata Wyverns vs Fukui Blowinds
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/165cfa3556493ba257f5d0a05c02e4ec.png" />
   </programme>
@@ -737,7 +737,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Kumamoto Volters vs Tokyo Hachioji Trains
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e38ac2c28486e1ca4daab48c4b40638d.png" />
   </programme>
@@ -748,7 +748,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Kumamoto Volters vs Tokyo Hachioji Trains
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e38ac2c28486e1ca4daab48c4b40638d.png" />
   </programme>
@@ -825,7 +825,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Kanazawa Samuraiz vs Ehime Orange Vikings
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/35bd39ebd334a94037fab33d9c217cca.png" />
   </programme>
@@ -836,7 +836,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Kanazawa Samuraiz vs Ehime Orange Vikings
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:05 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/35bd39ebd334a94037fab33d9c217cca.png" />
   </programme>
@@ -891,7 +891,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Karvan Evlakh vs Shahdagh Samur Gusar
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/36834305e37a883be93c53d0780996a7.png" />
+  </programme>
+  <programme start="20261209170000 +0700" stop="20261209203000 +0700" channel="kltra_215cdfb3-92ef-4d30-ac5a-6155539_s2">
+    <title lang="id">Azerbaijan First Division • LIVE</title>
+    <title>Azerbaijan First Division • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Azerbaijan First Division
+⚔️ Pertandingan: Karvan Evlakh vs Shahdagh Samur Gusar
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 17:00 WIB
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/36834305e37a883be93c53d0780996a7.png" />
   </programme>
@@ -902,7 +913,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Seoul Samsung Thunders vs Busan KCC Egis
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c7bf4f5522d9dcae3a666f318c4a37c8.png" />
   </programme>
@@ -913,7 +924,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Seoul Samsung Thunders vs Busan KCC Egis
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 17:00 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c7bf4f5522d9dcae3a666f318c4a37c8.png" />
   </programme>
@@ -968,18 +979,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Dinamo Vladivostok vs MBA Moscow
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 16:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
-  </programme>
-  <programme start="20261209163000 +0700" stop="20261209200000 +0700" channel="kltra_d8b2dd74-9b8f-406a-865b-5993534_s2">
-    <title lang="id">VTB United League • LIVE</title>
-    <title>VTB United League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: VTB United League
-⚔️ Pertandingan: Dinamo Vladivostok vs MBA Moscow
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:30 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
   </programme>
