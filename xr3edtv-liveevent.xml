@@ -40,16 +40,6 @@
     <display-name>🔴 [S2] Lens vs Bodo/Glimt</display-name>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
   </channel>
-  <channel id="od_mm-own-a1350d58d2_s1">
-    <display-name lang="id">🔴 [S1] Liverpool vs FC Porto</display-name>
-    <display-name>🔴 [S1] Liverpool vs FC Porto</display-name>
-    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
-  </channel>
-  <channel id="od_mm-own-a1350d58d2_s2">
-    <display-name lang="id">🔴 [S2] Liverpool vs FC Porto</display-name>
-    <display-name>🔴 [S2] Liverpool vs FC Porto</display-name>
-    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
-  </channel>
   <channel id="od_mm-own-bb1cddcc4e_s1">
     <display-name lang="id">🔴 [S1] PSV Eindhoven vs Atlético Madrid</display-name>
     <display-name>🔴 [S1] PSV Eindhoven vs Atlético Madrid</display-name>
@@ -88,6 +78,11 @@
   <channel id="kltra_5d6d0a2a-f8a0-45cf-8269-6bc3907562b5_s1">
     <display-name lang="id">🔴 [S1] Lincoln City vs Stoke City</display-name>
     <display-name>🔴 [S1] Lincoln City vs Stoke City</display-name>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/snKsegS9M33O-mzAYPlOaQ_96x96.png" />
+  </channel>
+  <channel id="kltra_5d6d0a2a-f8a0-45cf-8269-6bc3907562b5_s2">
+    <display-name lang="id">🔴 [S2] Lincoln City vs Stoke City</display-name>
+    <display-name>🔴 [S2] Lincoln City vs Stoke City</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/snKsegS9M33O-mzAYPlOaQ_96x96.png" />
   </channel>
   <channel id="kltra_be46955a-6194-4374-a227-3c29a5b1154d_s1">
@@ -365,6 +360,16 @@
     <display-name>⏳ 03:00 [S1] Granada vs Tenerife</display-name>
     <icon src="https://damitv.st/img/cards/esp.2/401883142.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-own-a1350d58d2_s1">
+    <display-name lang="id">⏳ 03:00 [S1] Liverpool vs FC Porto</display-name>
+    <display-name>⏳ 03:00 [S1] Liverpool vs FC Porto</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
+  </channel>
+  <channel id="od_mm-own-a1350d58d2_s2">
+    <display-name lang="id">⏳ 03:00 [S2] Liverpool vs FC Porto</display-name>
+    <display-name>⏳ 03:00 [S2] Liverpool vs FC Porto</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
+  </channel>
   <channel id="od_espn-401909712_s1">
     <display-name lang="id">⏳ 06:00 [S1] Pittsburgh Panthers vs West Virginia Mountaineers</display-name>
     <display-name>⏳ 06:00 [S1] Pittsburgh Panthers vs West Virginia Mountaineers</display-name>
@@ -490,11 +495,6 @@
     <display-name>⏳ 09:00 [S1] Alajuelense vs Deportivo Saprissa</display-name>
     <icon src="https://damitv.st/img/cards/m/e2612352112b98f4.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_tsdb-2630202_s1">
-    <display-name lang="id">⏳ 09:07 [S1] CD Guadalajara Femenil vs Monterrey Femenil</display-name>
-    <display-name>⏳ 09:07 [S1] CD Guadalajara Femenil vs Monterrey Femenil</display-name>
-    <icon src="https://damitv.st/img/cards/m/5a535ba1fd774ee4.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -530,7 +530,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261210003739 +0700" stop="20261211023739 +0700" channel="xr3ed-telegram">
+  <programme start="20261210004220 +0700" stop="20261211024220 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -538,7 +538,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261210003739 +0700" stop="20261211023739 +0700" channel="xr3ed-coffee">
+  <programme start="20261210004220 +0700" stop="20261211024220 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -546,189 +546,178 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-4c20c95c8b_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-4c20c95c8b_s1">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: Borussia Dortmund vs Internazionale
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915368.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-4c20c95c8b_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-4c20c95c8b_s2">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: Borussia Dortmund vs Internazionale
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - TNT Sports 5</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915368.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-088bff10f1_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-088bff10f1_s1">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: LASK Linz vs Fenerbahce
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915281.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-088bff10f1_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-088bff10f1_s2">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: LASK Linz vs Fenerbahce
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - UEFA 05</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915281.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s1">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: Lens vs Bodo/Glimt
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN)</desc>
+⏰ Kickoff: 02:12 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s2">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: Lens vs Bodo/Glimt
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - UEFA 06</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-a1350d58d2_s1">
-    <title lang="id">Champions League • LIVE</title>
-    <title>Champions League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Champions League
-⚔️ Pertandingan: Liverpool vs FC Porto
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
-  </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-a1350d58d2_s2">
-    <title lang="id">Champions League • LIVE</title>
-    <title>Champions League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Champions League
-⚔️ Pertandingan: Liverpool vs FC Porto
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
-  </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-bb1cddcc4e_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-bb1cddcc4e_s1">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: PSV Eindhoven vs Atlético Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+⏰ Kickoff: 02:12 WIB
+📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915366.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-bb1cddcc4e_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-bb1cddcc4e_s2">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: PSV Eindhoven vs Atlético Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - UEFA 08</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915366.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-f77e4c6ad1_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-f77e4c6ad1_s1">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: VfB Stuttgart vs Lille
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+⏰ Kickoff: 02:12 WIB
+📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915365.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-f77e4c6ad1_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-f77e4c6ad1_s2">
     <title lang="id">Champions League • LIVE</title>
     <title>Champions League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Champions League
 ⚔️ Pertandingan: VfB Stuttgart vs Lille
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - UEFA 09</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915365.jpg?v=img1nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-6be797341b_s1">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-6be797341b_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
 ⚔️ Pertandingan: Southampton vs Burnley
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S1] - Beesport - Sky Sports Main Event</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/eng.2/401880101.jpg?v=3nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210063000 +0700" channel="od_mm-own-6be797341b_s2">
+  <programme start="20261210021220 +0700" stop="20261210063000 +0700" channel="od_mm-own-6be797341b_s2">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
 ⚔️ Pertandingan: Southampton vs Burnley
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S2] - Beesport - Sky Sports Football</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/eng.2/401880101.jpg?v=3nf" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210061500 +0700" channel="kltra_49162238-8123-4b1f-b1a3-76e46fc308c5_s1">
+  <programme start="20261210021220 +0700" stop="20261210061500 +0700" channel="kltra_49162238-8123-4b1f-b1a3-76e46fc308c5_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
 ⚔️ Pertandingan: Derby County vs Bristol City
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S1] - Beesport - Sky Sports 5</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/PvtlG2gQHu9CD8NvqJWTXA_96x96.png" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210061500 +0700" channel="kltra_5d6d0a2a-f8a0-45cf-8269-6bc3907562b5_s1">
+  <programme start="20261210021220 +0700" stop="20261210061500 +0700" channel="kltra_5d6d0a2a-f8a0-45cf-8269-6bc3907562b5_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
 ⚔️ Pertandingan: Lincoln City vs Stoke City
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
-📡 Jalur: [S1] - Beesport - Sky Sports 4</desc>
+⏰ Kickoff: 02:12 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/snKsegS9M33O-mzAYPlOaQ_96x96.png" />
   </programme>
-  <programme start="20261210020739 +0700" stop="20261210061500 +0700" channel="kltra_be46955a-6194-4374-a227-3c29a5b1154d_s1">
+  <programme start="20261210021220 +0700" stop="20261210061500 +0700" channel="kltra_5d6d0a2a-f8a0-45cf-8269-6bc3907562b5_s2">
+    <title lang="id">Champ • LIVE</title>
+    <title>Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Championship
+⚔️ Pertandingan: Lincoln City vs Stoke City
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 02:12 WIB
+📡 Jalur: [S2] - Beesport - Sky Sports 4</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/snKsegS9M33O-mzAYPlOaQ_96x96.png" />
+  </programme>
+  <programme start="20261210021220 +0700" stop="20261210061500 +0700" channel="kltra_be46955a-6194-4374-a227-3c29a5b1154d_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
 ⚔️ Pertandingan: Preston North End vs Portsmouth
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:07 WIB
+⏰ Kickoff: 02:12 WIB
 📡 Jalur: [S1] - Beesport - Sky Sports 6</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/2NRxn9AO_zb45mFCRIdCYQ_96x96.png" />
@@ -883,7 +872,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:45 WIB
-📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
@@ -894,7 +883,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:45 WIB
-📡 Jalur: [S2] - Beesport - UEFA 02</desc>
+📡 Jalur: [S2] - Beesport - Liga De Campeones 5</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
@@ -1147,7 +1136,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slask Wroclaw vs Aquila Basket Trento
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/43a84bc487dbcf254bb93d70f8d2175a.png" />
   </programme>
@@ -1158,7 +1147,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slask Wroclaw vs Aquila Basket Trento
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/43a84bc487dbcf254bb93d70f8d2175a.png" />
   </programme>
@@ -1326,6 +1315,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.2/401883142.jpg?v=3nf" />
+  </programme>
+  <programme start="20261210030000 +0700" stop="20261210063000 +0700" channel="od_mm-own-a1350d58d2_s1">
+    <title lang="id">Champions League • Kickoff 03:00 WIB</title>
+    <title>Champions League • Kickoff 03:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Champions League
+⚔️ Pertandingan: Liverpool vs FC Porto
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
+  </programme>
+  <programme start="20261210030000 +0700" stop="20261210063000 +0700" channel="od_mm-own-a1350d58d2_s2">
+    <title lang="id">Champions League • Kickoff 03:00 WIB</title>
+    <title>Champions League • Kickoff 03:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Champions League
+⚔️ Pertandingan: Liverpool vs FC Porto
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | Stan Sport EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915369.jpg?v=img1nf" />
   </programme>
   <programme start="20261210060000 +0700" stop="20261210093000 +0700" channel="od_espn-401909712_s1">
     <title lang="id">NCAA Men's Basketball • Kickoff 06:00 WIB</title>
@@ -1601,17 +1612,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/e2612352112b98f4.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261210090700 +0700" stop="20261210123700 +0700" channel="od_tsdb-2630202_s1">
-    <title lang="id">Mexican Liga Femenil • Kickoff 09:07 WIB</title>
-    <title>Mexican Liga Femenil • Kickoff 09:07 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Mexican Liga Femenil
-⚔️ Pertandingan: CD Guadalajara Femenil vs Monterrey Femenil
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 09:07 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/5a535ba1fd774ee4.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
