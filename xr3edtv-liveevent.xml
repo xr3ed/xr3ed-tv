@@ -35,11 +35,6 @@
     <display-name>🔴 [Court 2] HSBC BWF World Tour Finals 2026</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </channel>
-  <channel id="kltra_liveevents_44602351_s1">
-    <display-name lang="id">🔴 [S1] Zustina Lukas vs Adam Strelec</display-name>
-    <display-name>🔴 [S1] Zustina Lukas vs Adam Strelec</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_4a8575c8-fb86-421d-be6d-6155965_s1">
     <display-name lang="id">🔴 [S1] Earthfriends Tokyo Z vs Iwate Big Bulls</display-name>
     <display-name>🔴 [S1] Earthfriends Tokyo Z vs Iwate Big Bulls</display-name>
@@ -48,6 +43,11 @@
   <channel id="kltra_d8b2dd74-9b8f-406a-865b-5993534_s1">
     <display-name lang="id">🔴 [S1] Dinamo Vladivostok vs MBA Moscow</display-name>
     <display-name>🔴 [S1] Dinamo Vladivostok vs MBA Moscow</display-name>
+    <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
+  </channel>
+  <channel id="kltra_d8b2dd74-9b8f-406a-865b-5993534_s2">
+    <display-name lang="id">🔴 [S2] Dinamo Vladivostok vs MBA Moscow</display-name>
+    <display-name>🔴 [S2] Dinamo Vladivostok vs MBA Moscow</display-name>
     <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
   </channel>
   <channel id="kltra_9f3ac057-20fc-4709-bce2-6196060_s1">
@@ -260,7 +260,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261209144144 +0700" stop="20261210164144 +0700" channel="xr3ed-telegram">
+  <programme start="20261209144641 +0700" stop="20261210164641 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +268,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209144144 +0700" stop="20261210164144 +0700" channel="xr3ed-coffee">
+  <programme start="20261209144641 +0700" stop="20261210164641 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -294,7 +294,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: PSIM Yogyakarta vs PSS Sleman
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
   </programme>
@@ -305,7 +305,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: PSIM Yogyakarta vs PSS Sleman
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
   </programme>
@@ -331,17 +331,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </programme>
-  <programme start="20261209164000 +0700" stop="20261209201000 +0700" channel="kltra_liveevents_44602351_s1">
-    <title lang="id">TT Cup • LIVE</title>
-    <title>TT Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: TT Cup
-⚔️ Pertandingan: Zustina Lukas vs Adam Strelec
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:40 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261209163500 +0700" stop="20261209200500 +0700" channel="kltra_4a8575c8-fb86-421d-be6d-6155965_s1">
     <title lang="id">Japan B. League One • LIVE</title>
     <title>Japan B. League One • LIVE</title>
@@ -360,7 +349,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Dinamo Vladivostok vs MBA Moscow
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 16:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
+  </programme>
+  <programme start="20261209163000 +0700" stop="20261209200000 +0700" channel="kltra_d8b2dd74-9b8f-406a-865b-5993534_s2">
+    <title lang="id">VTB United League • LIVE</title>
+    <title>VTB United League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: VTB United League
+⚔️ Pertandingan: Dinamo Vladivostok vs MBA Moscow
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:30 WIB
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/8962a8822d2d19a751048e9d03aa5b49.png" />
   </programme>
@@ -404,7 +404,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Cairns Taipans vs Adelaide 36Ers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/a3e40dec15a0423edd3c1ef1dd60323e.png" />
   </programme>
