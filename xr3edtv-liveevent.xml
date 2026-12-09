@@ -60,11 +60,6 @@
     <display-name>🔴 [S2] Trabzonspor vs BC Rytas Vilnius</display-name>
     <icon src="https://s.312977.com/data/cf6ba53a42da8051d803ce6abfd0e60c.png" />
   </channel>
-  <channel id="kltra_liveevents_44600560_s1">
-    <display-name lang="id">🔴 [S1] Ok Gacko vs Napredak</display-name>
-    <display-name>🔴 [S1] Ok Gacko vs Napredak</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
   <channel id="kltra_505eddde-4894-4a68-8ae8-d8443036a2c4_s1">
     <display-name lang="id">🔴 [S1] Club World Championship Women</display-name>
     <display-name>🔴 [S1] Club World Championship Women</display-name>
@@ -73,11 +68,6 @@
   <channel id="kltra_91166a36-1ef4-49d6-b77e-fb6640a33fc7_s1">
     <display-name lang="id">🔴 [S1] Al Wahda vs Nasaf</display-name>
     <display-name>🔴 [S1] Al Wahda vs Nasaf</display-name>
-    <icon src="https://s.312977.com/data/6d73d6b7fb8bd085b7511fa86e9ecce.png" />
-  </channel>
-  <channel id="kltra_91166a36-1ef4-49d6-b77e-fb6640a33fc7_s2">
-    <display-name lang="id">🔴 [S2] Al Wahda vs Nasaf</display-name>
-    <display-name>🔴 [S2] Al Wahda vs Nasaf</display-name>
     <icon src="https://s.312977.com/data/6d73d6b7fb8bd085b7511fa86e9ecce.png" />
   </channel>
   <channel id="kltra_29d7369e-03b3-414e-b521-fb7f9b41503e_s1">
@@ -235,11 +225,6 @@
     <display-name>🔴 [S2] Merkezefendi Belediyesi Denizli Basket vs Lions de Geneve</display-name>
     <icon src="https://s.312977.com/data/72fd45895e437c576cef14940295afd4.png" />
   </channel>
-  <channel id="kltra_liveevents_44174703_s1">
-    <display-name lang="id">🔴 [S1] Ceske Budejovice vs Spor Toto</display-name>
-    <display-name>🔴 [S1] Ceske Budejovice vs Spor Toto</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
   <channel id="kltra_liveevents_44555343_s1">
     <display-name lang="id">🔴 [S1] MAV Elore SC (w) vs Szent Benedek-Balatonfured (w)</display-name>
     <display-name>🔴 [S1] MAV Elore SC (w) vs Szent Benedek-Balatonfured (w)</display-name>
@@ -253,6 +238,11 @@
   <channel id="kltra_eb204c4a-a016-4425-ac12-5902189_s1">
     <display-name lang="id">🔴 [S1] Neftchi IK vs Fribourg Olympic</display-name>
     <display-name>🔴 [S1] Neftchi IK vs Fribourg Olympic</display-name>
+    <icon src="https://s.312977.com/data/1ce343304624ea2b1ca10a56433e8fdc.png" />
+  </channel>
+  <channel id="kltra_eb204c4a-a016-4425-ac12-5902189_s2">
+    <display-name lang="id">🔴 [S2] Neftchi IK vs Fribourg Olympic</display-name>
+    <display-name>🔴 [S2] Neftchi IK vs Fribourg Olympic</display-name>
     <icon src="https://s.312977.com/data/1ce343304624ea2b1ca10a56433e8fdc.png" />
   </channel>
   <channel id="kltra_liveevents_44564391_s1">
@@ -400,7 +390,42 @@
     <display-name>⏳ 03:00 [S1] Club World Championship Women</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Volleyball.png" />
   </channel>
-  <programme start="20261209223725 +0700" stop="20261211003725 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-nfl-network_s1">
+    <display-name lang="id">[S1] NFL Network</display-name>
+    <display-name>[S1] NFL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-willow_s1">
+    <display-name lang="id">[S1] Willow</display-name>
+    <display-name>[S1] Willow</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-cricket_s1">
+    <display-name lang="id">[S1] Fox Cricket</display-name>
+    <display-name>[S1] Fox Cricket</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </channel>
+  <channel id="od_247-nhl-network-29780_s1">
+    <display-name lang="id">[S1] NHL Network</display-name>
+    <display-name>[S1] NHL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-league_s1">
+    <display-name lang="id">[S1] Fox League</display-name>
+    <display-name>[S1] Fox League</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </channel>
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261209224223 +0700" stop="20261211004223 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -408,7 +433,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209223725 +0700" stop="20261211003725 +0700" channel="xr3ed-coffee">
+  <programme start="20261209224223 +0700" stop="20261211004223 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -416,47 +441,47 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261210000725 +0700" stop="20261210041500 +0700" channel="kltra_d617b883-f770-42fb-8240-ee203af0c679_s1">
+  <programme start="20261210001223 +0700" stop="20261210041500 +0700" channel="kltra_d617b883-f770-42fb-8240-ee203af0c679_s1">
     <title lang="id">UCL • LIVE</title>
     <title>UCL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UEFA Champions League
 ⚔️ Pertandingan: Real Betis vs Como
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:07 WIB
+⏰ Kickoff: 00:12 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/S0fDZjYYytbZaUt0f3cIhg_96x96.png" />
   </programme>
-  <programme start="20261210000725 +0700" stop="20261210041500 +0700" channel="kltra_d617b883-f770-42fb-8240-ee203af0c679_s2">
+  <programme start="20261210001223 +0700" stop="20261210041500 +0700" channel="kltra_d617b883-f770-42fb-8240-ee203af0c679_s2">
     <title lang="id">UCL • LIVE</title>
     <title>UCL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UEFA Champions League
 ⚔️ Pertandingan: Real Betis vs Como
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:07 WIB
+⏰ Kickoff: 00:12 WIB
 📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/S0fDZjYYytbZaUt0f3cIhg_96x96.png" />
   </programme>
-  <programme start="20261210000725 +0700" stop="20261210041500 +0700" channel="kltra_e88ff0f1-23b7-46ab-8a64-175fe1cbcc4e_s1">
+  <programme start="20261210001223 +0700" stop="20261210041500 +0700" channel="kltra_e88ff0f1-23b7-46ab-8a64-175fe1cbcc4e_s1">
     <title lang="id">UCL • LIVE</title>
     <title>UCL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UEFA Champions League
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:07 WIB
+⏰ Kickoff: 00:12 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
-  <programme start="20261210000725 +0700" stop="20261210041500 +0700" channel="kltra_e88ff0f1-23b7-46ab-8a64-175fe1cbcc4e_s2">
+  <programme start="20261210001223 +0700" stop="20261210041500 +0700" channel="kltra_e88ff0f1-23b7-46ab-8a64-175fe1cbcc4e_s2">
     <title lang="id">UCL • LIVE</title>
     <title>UCL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UEFA Champions League
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:07 WIB
-📡 Jalur: [S2] - Beesport - UEFA 02</desc>
+⏰ Kickoff: 00:12 WIB
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
@@ -511,7 +536,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Trabzonspor vs BC Rytas Vilnius
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/cf6ba53a42da8051d803ce6abfd0e60c.png" />
   </programme>
@@ -522,20 +547,9 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Trabzonspor vs BC Rytas Vilnius
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/cf6ba53a42da8051d803ce6abfd0e60c.png" />
-  </programme>
-  <programme start="20261210000000 +0700" stop="20261210033000 +0700" channel="kltra_liveevents_44600560_s1">
-    <title lang="id">EPL • LIVE</title>
-    <title>EPL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Premier League
-⚔️ Pertandingan: Ok Gacko vs Napredak
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261209233000 +0700" stop="20261210030000 +0700" channel="kltra_505eddde-4894-4a68-8ae8-d8443036a2c4_s1">
     <title lang="id">Club World Champ Women • LIVE</title>
@@ -555,18 +569,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Al Wahda vs Nasaf
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/6d73d6b7fb8bd085b7511fa86e9ecce.png" />
-  </programme>
-  <programme start="20261209230000 +0700" stop="20261210023000 +0700" channel="kltra_91166a36-1ef4-49d6-b77e-fb6640a33fc7_s2">
-    <title lang="id">ACL 2 • LIVE</title>
-    <title>ACL 2 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: AFC Champions League Two
-⚔️ Pertandingan: Al Wahda vs Nasaf
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 23:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/6d73d6b7fb8bd085b7511fa86e9ecce.png" />
   </programme>
@@ -654,7 +657,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Rigas Zelli vs Rostock Seawolves
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c0bf03b3ccb7fffeaf56be0b44cc99c6.png" />
   </programme>
@@ -665,7 +668,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Rigas Zelli vs Rostock Seawolves
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c0bf03b3ccb7fffeaf56be0b44cc99c6.png" />
   </programme>
@@ -676,7 +679,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Tofas SK Bursa vs JL Bourg
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/cf2dbd63b9c39d6b5f263e855436eb0d.png" />
   </programme>
@@ -687,7 +690,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Tofas SK Bursa vs JL Bourg
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/cf2dbd63b9c39d6b5f263e855436eb0d.png" />
   </programme>
@@ -720,7 +723,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: BK Opava vs KB Trepca
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/570faa5772304b441eeacbd8e9ce90e6.png" />
   </programme>
@@ -731,7 +734,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: BK Opava vs KB Trepca
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/570faa5772304b441eeacbd8e9ce90e6.png" />
   </programme>
@@ -786,7 +789,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nitra Blue Wings vs SLUC Nancy Basket
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/325f4f5325a88f03b331f26b7a7fe8a4.png" />
   </programme>
@@ -797,7 +800,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nitra Blue Wings vs SLUC Nancy Basket
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/325f4f5325a88f03b331f26b7a7fe8a4.png" />
   </programme>
@@ -911,17 +914,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/72fd45895e437c576cef14940295afd4.png" />
   </programme>
-  <programme start="20261210000000 +0700" stop="20261210033000 +0700" channel="kltra_liveevents_44174703_s1">
-    <title lang="id">Cev Cup • LIVE</title>
-    <title>Cev Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Cev Cup
-⚔️ Pertandingan: Ceske Budejovice vs Spor Toto
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
   <programme start="20261210000000 +0700" stop="20261210033000 +0700" channel="kltra_liveevents_44555343_s1">
     <title lang="id">Women Cup • LIVE</title>
     <title>Women Cup • LIVE</title>
@@ -952,6 +944,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:30 WIB
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/1ce343304624ea2b1ca10a56433e8fdc.png" />
+  </programme>
+  <programme start="20261209233000 +0700" stop="20261210030000 +0700" channel="kltra_eb204c4a-a016-4425-ac12-5902189_s2">
+    <title lang="id">European Club Professional Basketball League • LIVE</title>
+    <title>European Club Professional Basketball League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: European Club Professional Basketball League
+⚔️ Pertandingan: Neftchi IK vs Fribourg Olympic
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/1ce343304624ea2b1ca10a56433e8fdc.png" />
   </programme>
@@ -1273,5 +1276,82 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Volleyball.png" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-nfl-network_s1">
+    <title lang="id">NFL Network • 24/7 Sports</title>
+    <title>NFL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: American Football
+⚔️ Pertandingan: NFL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-247-willow_s1">
+    <title lang="id">Willow • 24/7 Sports</title>
+    <title>Willow • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Willow
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-247-fox-cricket_s1">
+    <title lang="id">Fox Cricket • 24/7 Sports</title>
+    <title>Fox Cricket • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Fox Cricket
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-nhl-network-29780_s1">
+    <title lang="id">NHL Network • 24/7 Sports</title>
+    <title>NHL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Ice Hockey
+⚔️ Pertandingan: NHL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-247-fox-league_s1">
+    <title lang="id">Fox League • 24/7 Sports</title>
+    <title>Fox League • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Rugby League
+⚔️ Pertandingan: Fox League
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
