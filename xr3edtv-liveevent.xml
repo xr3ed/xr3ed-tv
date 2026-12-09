@@ -25,6 +25,16 @@
     <display-name>🔴 [S1] Osasco W vs Alianza Lima W</display-name>
     <icon src="https://www.gstatic.com/onebox/sports/logos/crest_48dp.png" />
   </channel>
+  <channel id="od_espn-401921135_s1">
+    <display-name lang="id">🔴 [S1] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
+    <display-name>🔴 [S1] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
+  </channel>
+  <channel id="od_espn-401921135_s2">
+    <display-name lang="id">🔴 [S2] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
+    <display-name>🔴 [S2] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
+  </channel>
   <channel id="kltra_20ebc806-3947-4def-9cce-6148197_s1">
     <display-name lang="id">🔴 [S1] Virginia Cavaliers vs Bethune Cookman Wildcats</display-name>
     <display-name>🔴 [S1] Virginia Cavaliers vs Bethune Cookman Wildcats</display-name>
@@ -134,16 +144,6 @@
     <display-name lang="id">🔴 [S1] Universitario de Deportes vs Alianza Lima</display-name>
     <display-name>🔴 [S1] Universitario de Deportes vs Alianza Lima</display-name>
     <icon src="https://s.312977.com/data/5c455254d97637c578bc4e9220b97e5a.png" />
-  </channel>
-  <channel id="od_espn-401921135_s1">
-    <display-name lang="id">⏳ 07:30 [S1] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
-    <display-name>⏳ 07:30 [S1] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
-    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
-  </channel>
-  <channel id="od_espn-401921135_s2">
-    <display-name lang="id">⏳ 07:30 [S2] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
-    <display-name>⏳ 07:30 [S2] Texas Tech Red Raiders vs Omaha Mavericks</display-name>
-    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
   </channel>
   <channel id="od_espn-401892884_s1">
     <display-name lang="id">⏳ 07:30 [S1] Pittsburgh Penguins vs Chicago Blackhawks</display-name>
@@ -344,6 +344,16 @@
     <display-name>⏳ 10/12 03:00 [S2] LASK Linz vs Fenerbahce</display-name>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915281.jpg?v=img1nf" />
   </channel>
+  <channel id="od_mm-own-42ba825047_s1">
+    <display-name lang="id">⏳ 10/12 03:00 [S1] Lens vs Bodo/Glimt</display-name>
+    <display-name>⏳ 10/12 03:00 [S1] Lens vs Bodo/Glimt</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
+  </channel>
+  <channel id="od_mm-own-42ba825047_s2">
+    <display-name lang="id">⏳ 10/12 03:00 [S2] Lens vs Bodo/Glimt</display-name>
+    <display-name>⏳ 10/12 03:00 [S2] Lens vs Bodo/Glimt</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -379,7 +389,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261209053146 +0700" stop="20261210073146 +0700" channel="xr3ed-telegram">
+  <programme start="20261209053645 +0700" stop="20261210073645 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -387,7 +397,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209053146 +0700" stop="20261210073146 +0700" channel="xr3ed-coffee">
+  <programme start="20261209053645 +0700" stop="20261210073645 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -427,6 +437,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://www.gstatic.com/onebox/sports/logos/crest_48dp.png" />
+  </programme>
+  <programme start="20261209073000 +0700" stop="20261209110000 +0700" channel="od_espn-401921135_s1">
+    <title lang="id">NCAA Men's Basketball • LIVE</title>
+    <title>NCAA Men's Basketball • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Texas Tech Red Raiders vs Omaha Mavericks
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 07:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
+  </programme>
+  <programme start="20261209073000 +0700" stop="20261209110000 +0700" channel="od_espn-401921135_s2">
+    <title lang="id">NCAA Men's Basketball • LIVE</title>
+    <title>NCAA Men's Basketball • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Texas Tech Red Raiders vs Omaha Mavericks
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 07:30 WIB
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
   </programme>
   <programme start="20261209070000 +0700" stop="20261209103000 +0700" channel="kltra_20ebc806-3947-4def-9cce-6148197_s1">
     <title lang="id">NCAA • LIVE</title>
@@ -512,7 +544,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Montreal Canadiens vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892881.jpg?v=spl2nf" />
   </programme>
@@ -523,7 +555,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Montreal Canadiens vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892881.jpg?v=spl2nf" />
   </programme>
@@ -600,7 +632,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Winnipeg Jets vs Philadelphia Flyers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892887.jpg?v=spl2nf" />
   </programme>
@@ -611,7 +643,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Winnipeg Jets vs Philadelphia Flyers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892887.jpg?v=spl2nf" />
   </programme>
@@ -669,28 +701,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/5c455254d97637c578bc4e9220b97e5a.png" />
-  </programme>
-  <programme start="20261209073000 +0700" stop="20261209110000 +0700" channel="od_espn-401921135_s1">
-    <title lang="id">NCAA Men's Basketball • Kickoff 07:30 WIB</title>
-    <title>NCAA Men's Basketball • Kickoff 07:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
-⚔️ Pertandingan: Texas Tech Red Raiders vs Omaha Mavericks
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
-  </programme>
-  <programme start="20261209073000 +0700" stop="20261209110000 +0700" channel="od_espn-401921135_s2">
-    <title lang="id">NCAA Men's Basketball • Kickoff 07:30 WIB</title>
-    <title>NCAA Men's Basketball • Kickoff 07:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
-⚔️ Pertandingan: Texas Tech Red Raiders vs Omaha Mavericks
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/mens-college-basketball/401921135.jpg?v=3nf" />
   </programme>
   <programme start="20261209073000 +0700" stop="20261209110000 +0700" channel="od_espn-401892884_s1">
     <title lang="id">NHL • Kickoff 07:30 WIB</title>
@@ -1130,6 +1140,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Champions League EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915281.jpg?v=img1nf" />
+  </programme>
+  <programme start="20261210030000 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s1">
+    <title lang="id">Champions League • Kickoff 03:00 WIB</title>
+    <title>Champions League • Kickoff 03:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Champions League
+⚔️ Pertandingan: Lens vs Bodo/Glimt
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
+  </programme>
+  <programme start="20261210030000 +0700" stop="20261210063000 +0700" channel="od_mm-own-42ba825047_s2">
+    <title lang="id">Champions League • Kickoff 03:00 WIB</title>
+    <title>Champions League • Kickoff 03:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Champions League
+⚔️ Pertandingan: Lens vs Bodo/Glimt
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | Champions League EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.champions/401915370.jpg?v=img1nf" />
   </programme>
   <programme start="20261209000000 +0700" stop="20261210000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
