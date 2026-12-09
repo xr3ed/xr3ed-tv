@@ -10,6 +10,16 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+    <display-name lang="id">🔴 [Court 1 Alt] HSBC BWF World Tour Finals 2026</display-name>
+    <display-name>🔴 [Court 1 Alt] HSBC BWF World Tour Finals 2026</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </channel>
+  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
+    <display-name lang="id">🔴 [Court 2 Alt] HSBC BWF World Tour Finals 2026</display-name>
+    <display-name>🔴 [Court 2 Alt] HSBC BWF World Tour Finals 2026</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </channel>
   <channel id="od_mm-fight-ppv-33570_s1">
     <display-name lang="id">🔴 [S1] WWE NXT</display-name>
     <display-name>🔴 [S1] WWE NXT</display-name>
@@ -220,16 +230,6 @@
     <display-name>🔴 [S2] St. John's Red Storm vs Wagner Seahawks</display-name>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401920684.jpg?v=3nf" />
   </channel>
-  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
-    <display-name lang="id">⏳ 08:30 [Court 1 Alt] HSBC BWF World Tour Finals 2026</display-name>
-    <display-name>⏳ 08:30 [Court 1 Alt] HSBC BWF World Tour Finals 2026</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
-  </channel>
-  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
-    <display-name lang="id">⏳ 08:30 [Court 2 Alt] HSBC BWF World Tour Finals 2026</display-name>
-    <display-name>⏳ 08:30 [Court 2 Alt] HSBC BWF World Tour Finals 2026</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
-  </channel>
   <channel id="od_espn-401906786_s1">
     <display-name lang="id">⏳ 09:00 [S1] Duke Blue Devils vs Georgia Bulldogs</display-name>
     <display-name>⏳ 09:00 [S1] Duke Blue Devils vs Georgia Bulldogs</display-name>
@@ -404,6 +404,11 @@
     <display-name>⏳ 10/12 01:00 [S1] Hellas Verona vs US Avellino</display-name>
     <icon src="https://damitv.st/img/cards/ita.2/401899503.jpg?v=3nf" />
   </channel>
+  <channel id="od_espn-401882441_s1">
+    <display-name lang="id">⏳ 10/12 01:00 [S1] Eibar vs Dux Logroño</display-name>
+    <display-name>⏳ 10/12 01:00 [S1] Eibar vs Dux Logroño</display-name>
+    <icon src="https://damitv.st/img/cards/m/b486fdb419f1aa5b.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -439,7 +444,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261209062633 +0700" stop="20261210082633 +0700" channel="xr3ed-telegram">
+  <programme start="20261209063132 +0700" stop="20261210083132 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -447,13 +452,35 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209062633 +0700" stop="20261210082633 +0700" channel="xr3ed-coffee">
+  <programme start="20261209063132 +0700" stop="20261210083132 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261209083000 +0700" stop="20261209120000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+    <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
+⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:30 WIB
+📡 Jalur: [Court 1 Alt] - Kltra - COURT 1 [ANDROID]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </programme>
+  <programme start="20261209083000 +0700" stop="20261209120000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
+    <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
+⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:30 WIB
+📡 Jalur: [Court 2 Alt] - Kltra - COURT 2 [ANDROID]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </programme>
   <programme start="20261209080000 +0700" stop="20261209113000 +0700" channel="od_mm-fight-ppv-33570_s1">
     <title lang="id">WWE • LIVE</title>
@@ -462,7 +489,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: WWE NXT
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | CW on ESPN EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/x/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg" />
   </programme>
@@ -473,7 +500,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: WWE NXT
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | CW on ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/x/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg" />
   </programme>
@@ -594,7 +621,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Calgary Flames vs Nashville Predators
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892888.jpg?v=spl2nf" />
   </programme>
@@ -605,7 +632,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Calgary Flames vs Nashville Predators
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892888.jpg?v=spl2nf" />
   </programme>
@@ -671,7 +698,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Pittsburgh Penguins vs Chicago Blackhawks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892884.jpg?v=spl2nf" />
   </programme>
@@ -682,7 +709,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Pittsburgh Penguins vs Chicago Blackhawks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892884.jpg?v=spl2nf" />
   </programme>
@@ -770,7 +797,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Montreal Canadiens vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892881.jpg?v=spl2nf" />
   </programme>
@@ -781,7 +808,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Montreal Canadiens vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892881.jpg?v=spl2nf" />
   </programme>
@@ -858,7 +885,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Winnipeg Jets vs Philadelphia Flyers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892887.jpg?v=spl2nf" />
   </programme>
@@ -869,7 +896,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Winnipeg Jets vs Philadelphia Flyers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892887.jpg?v=spl2nf" />
   </programme>
@@ -880,7 +907,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Houston Cougars vs Alabama Crimson Tide
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 06:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401906764.jpg?v=3nf" />
   </programme>
@@ -891,7 +918,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Houston Cougars vs Alabama Crimson Tide
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 06:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401906764.jpg?v=3nf" />
   </programme>
@@ -902,7 +929,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: St. John's Red Storm vs Wagner Seahawks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 06:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401920684.jpg?v=3nf" />
   </programme>
@@ -913,31 +940,9 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: St. John's Red Storm vs Wagner Seahawks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 06:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401920684.jpg?v=3nf" />
-  </programme>
-  <programme start="20261209083000 +0700" stop="20261209120000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
-    <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 08:30 WIB</title>
-    <title>HSBC BWF World Tour Finals 2026 • Kickoff 08:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
-⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:30 WIB
-📡 Jalur: [Court 1 Alt] - Kltra - COURT 1 [ANDROID]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
-  </programme>
-  <programme start="20261209083000 +0700" stop="20261209120000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
-    <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 08:30 WIB</title>
-    <title>HSBC BWF World Tour Finals 2026 • Kickoff 08:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
-⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:30 WIB
-📡 Jalur: [Court 2 Alt] - Kltra - COURT 2 [ANDROID]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </programme>
   <programme start="20261209090000 +0700" stop="20261209123000 +0700" channel="od_espn-401906786_s1">
     <title lang="id">NCAA Men's Basketball • Kickoff 09:00 WIB</title>
@@ -1322,6 +1327,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ita.2/401899503.jpg?v=3nf" />
+  </programme>
+  <programme start="20261210010000 +0700" stop="20261210043000 +0700" channel="od_espn-401882441_s1">
+    <title lang="id">Spanish Liga F • Kickoff 01:00 WIB</title>
+    <title>Spanish Liga F • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Spanish Liga F
+⚔️ Pertandingan: Eibar vs Dux Logroño
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/b486fdb419f1aa5b.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261209000000 +0700" stop="20261210000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
