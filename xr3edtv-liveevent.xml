@@ -20,10 +20,15 @@
     <display-name>🔴 [S1] PSIM Yogyakarta vs PSS Sleman</display-name>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
   </channel>
-  <channel id="kltra_73d87a2b-0a6b-47a2-85cf-607b25c83582_s2">
-    <display-name lang="id">🔴 [S2] PSIM Yogyakarta vs PSS Sleman</display-name>
-    <display-name>🔴 [S2] PSIM Yogyakarta vs PSS Sleman</display-name>
-    <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
+  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+    <display-name lang="id">🔴 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
+    <display-name>🔴 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </channel>
+  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
+    <display-name lang="id">🔴 [Court 2] HSBC BWF World Tour Finals 2026</display-name>
+    <display-name>🔴 [Court 2] HSBC BWF World Tour Finals 2026</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </channel>
   <channel id="kltra_c05bb591-fa2e-4140-99cd-6167360_s1">
     <display-name lang="id">🔴 [S1] Cairns Taipans vs Adelaide 36Ers</display-name>
@@ -34,16 +39,6 @@
     <display-name lang="id">🔴 [S2] Cairns Taipans vs Adelaide 36Ers</display-name>
     <display-name>🔴 [S2] Cairns Taipans vs Adelaide 36Ers</display-name>
     <icon src="https://s.312977.com/data/a3e40dec15a0423edd3c1ef1dd60323e.png" />
-  </channel>
-  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
-    <display-name lang="id">⏳ 16:00 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
-    <display-name>⏳ 16:00 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
-  </channel>
-  <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
-    <display-name lang="id">⏳ 16:00 [Court 2] HSBC BWF World Tour Finals 2026</display-name>
-    <display-name>⏳ 16:00 [Court 2] HSBC BWF World Tour Finals 2026</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </channel>
   <channel id="od_tsdb-2625475_s1">
     <display-name lang="id">⏳ 18:00 [S1] Siarka Tarnobrzeg vs Stal Rzeszów</display-name>
@@ -195,6 +190,11 @@
     <display-name>⏳ 10/12 02:00 [S1] Palermo vs Cremonese</display-name>
     <icon src="https://damitv.st/img/cards/ita.2/401899501.jpg?v=3nf" />
   </channel>
+  <channel id="od_espn-401882437_s1">
+    <display-name lang="id">⏳ 10/12 02:00 [S1] Sevilla vs Granada</display-name>
+    <display-name>⏳ 10/12 02:00 [S1] Sevilla vs Granada</display-name>
+    <icon src="https://damitv.st/img/cards/m/323cae59c0d872c8.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -230,7 +230,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261209135638 +0700" stop="20261210155638 +0700" channel="xr3ed-telegram">
+  <programme start="20261209140133 +0700" stop="20261210160133 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -238,7 +238,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261209135638 +0700" stop="20261210155638 +0700" channel="xr3ed-coffee">
+  <programme start="20261209140133 +0700" stop="20261210160133 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -264,20 +264,31 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: PSIM Yogyakarta vs PSS Sleman
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
   </programme>
-  <programme start="20261209153000 +0700" stop="20261209190000 +0700" channel="kltra_73d87a2b-0a6b-47a2-85cf-607b25c83582_s2">
-    <title lang="id">Indonesia Super League • LIVE</title>
-    <title>Indonesia Super League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Indonesia Super League
-⚔️ Pertandingan: PSIM Yogyakarta vs PSS Sleman
+  <programme start="20261209160000 +0700" stop="20261209193000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+    <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
+⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+⏰ Kickoff: 16:00 WIB
+📡 Jalur: [Court 1] - Kltra - COURT 1 [HD]</desc>
     <category lang="id">Sports</category>
-    <icon src="https://tmssl.akamaized.net//images/wappen/head/70596.png?lm=1550315068" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </programme>
+  <programme start="20261209160000 +0700" stop="20261209193000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
+    <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
+⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:00 WIB
+📡 Jalur: [Court 2] - Kltra - COURT 2 [HD]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </programme>
   <programme start="20261209153000 +0700" stop="20261209190000 +0700" channel="kltra_c05bb591-fa2e-4140-99cd-6167360_s1">
     <title lang="id">Australian National Basketball League • LIVE</title>
@@ -286,7 +297,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Cairns Taipans vs Adelaide 36Ers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/a3e40dec15a0423edd3c1ef1dd60323e.png" />
   </programme>
@@ -297,31 +308,9 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Cairns Taipans vs Adelaide 36Ers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/a3e40dec15a0423edd3c1ef1dd60323e.png" />
-  </programme>
-  <programme start="20261209160000 +0700" stop="20261209193000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
-    <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 16:00 WIB</title>
-    <title>HSBC BWF World Tour Finals 2026 • Kickoff 16:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
-⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [Court 1] - Kltra - COURT 1 [HD]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
-  </programme>
-  <programme start="20261209160000 +0700" stop="20261209193000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c2">
-    <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 16:00 WIB</title>
-    <title>HSBC BWF World Tour Finals 2026 • Kickoff 16:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
-⚔️ Pertandingan: HSBC BWF World Tour Finals 2026
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [Court 2] - Kltra - COURT 2 [HD]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </programme>
   <programme start="20261209180000 +0700" stop="20261209213000 +0700" channel="od_tsdb-2625475_s1">
     <title lang="id">Polish Cup • Kickoff 18:00 WIB</title>
@@ -652,6 +641,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ita.2/401899501.jpg?v=3nf" />
+  </programme>
+  <programme start="20261210020000 +0700" stop="20261210053000 +0700" channel="od_espn-401882437_s1">
+    <title lang="id">Spanish Liga F • Kickoff 02:00 WIB</title>
+    <title>Spanish Liga F • Kickoff 02:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Spanish Liga F
+⚔️ Pertandingan: Sevilla vs Granada
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/323cae59c0d872c8.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261209000000 +0700" stop="20261210000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
