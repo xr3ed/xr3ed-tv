@@ -30,11 +30,6 @@
     <display-name>🔴 [S2] Rayo Vallecano vs Athletic Club</display-name>
     <icon src="https://damitv.st/img/cards/esp.1/401882849.jpg?v=3nf" />
   </channel>
-  <channel id="kltra_liveevents_44600787_s1">
-    <display-name lang="id">🔴 [S1] ZOK Igman Ilidza (w) vs Brcko (w)</display-name>
-    <display-name>🔴 [S1] ZOK Igman Ilidza (w) vs Brcko (w)</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
   <channel id="kltra_e4a02c96-338c-42df-90d4-6140972_s1">
     <display-name lang="id">🔴 [S1] Zamalek SC vs Al Masry Club</display-name>
     <display-name>🔴 [S1] Zamalek SC vs Al Masry Club</display-name>
@@ -195,11 +190,6 @@
     <display-name>🔴 [S1] KK Sencur Kranj vs KK Sentjur</display-name>
     <icon src="https://s.312977.com/data/17de1e2045fa313052344cfca72d158b.png" />
   </channel>
-  <channel id="kltra_liveevents_44576806_s1">
-    <display-name lang="id">🔴 [S1] Carlota Moreno vs Kira Matushkina</display-name>
-    <display-name>🔴 [S1] Carlota Moreno vs Kira Matushkina</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
-  </channel>
   <channel id="kltra_9b85d2d2-91d6-46cb-aaaf-6157961_s1">
     <display-name lang="id">🔴 [S1] Basket Zielona Gora vs Basquet Girona</display-name>
     <display-name>🔴 [S1] Basket Zielona Gora vs Basquet Girona</display-name>
@@ -219,21 +209,6 @@
     <display-name lang="id">🔴 [S1] BC Lietkabelis Panevezys vs BC Roma SPQR</display-name>
     <display-name>🔴 [S1] BC Lietkabelis Panevezys vs BC Roma SPQR</display-name>
     <icon src="https://s.312977.com/data/702b4b1222509016359f9e356257230c.png" />
-  </channel>
-  <channel id="kltra_b57462ef-2657-4001-8204-6157964_s1">
-    <display-name lang="id">🔴 [S1] VEF Riga vs CSM CSU Oradea</display-name>
-    <display-name>🔴 [S1] VEF Riga vs CSM CSU Oradea</display-name>
-    <icon src="https://s.312977.com/data/42dd77bed8e9f2c0c945d700401d76a0.png" />
-  </channel>
-  <channel id="kltra_liveevents_44555343_s1">
-    <display-name lang="id">🔴 [S1] MAV Elore SC (w) vs Szent Benedek-Balatonfured (w)</display-name>
-    <display-name>🔴 [S1] MAV Elore SC (w) vs Szent Benedek-Balatonfured (w)</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="od_espn-401882437_s1">
-    <display-name lang="id">⏳ 02:00 [S1] Sevilla vs Granada</display-name>
-    <display-name>⏳ 02:00 [S1] Sevilla vs Granada</display-name>
-    <icon src="https://damitv.st/img/cards/m/323cae59c0d872c8.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_tsdb-2584475_s1">
     <display-name lang="id">⏳ 02:30 [S1] Landerneau Bretagne Basket vs Bourges Women</display-name>
@@ -415,6 +390,16 @@
     <display-name>⏳ 06:30 [S2] Rutgers vs Michigan</display-name>
     <icon src="https://damitv.st/img/cards/m/4ffe977aef869710.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_espn-401892891_s1">
+    <display-name lang="id">⏳ 07:00 [S1] New Jersey Devils vs Detroit Red Wings</display-name>
+    <display-name>⏳ 07:00 [S1] New Jersey Devils vs Detroit Red Wings</display-name>
+    <icon src="https://damitv.st/img/cards/nhl/401892891.jpg?v=spl2nf" />
+  </channel>
+  <channel id="od_espn-401892891_s2">
+    <display-name lang="id">⏳ 07:00 [S2] New Jersey Devils vs Detroit Red Wings</display-name>
+    <display-name>⏳ 07:00 [S2] New Jersey Devils vs Detroit Red Wings</display-name>
+    <icon src="https://damitv.st/img/cards/nhl/401892891.jpg?v=spl2nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -450,7 +435,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261210000220 +0700" stop="20261211020220 +0700" channel="xr3ed-telegram">
+  <programme start="20261210000740 +0700" stop="20261211020740 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -458,7 +443,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261210000220 +0700" stop="20261211020220 +0700" channel="xr3ed-coffee">
+  <programme start="20261210000740 +0700" stop="20261211020740 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -495,7 +480,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Rayo Vallecano vs Athletic Club
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.1/401882849.jpg?v=3nf" />
   </programme>
@@ -509,17 +494,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Beesport - Premier Sports 1</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.1/401882849.jpg?v=3nf" />
-  </programme>
-  <programme start="20261210013000 +0700" stop="20261210050000 +0700" channel="kltra_liveevents_44600787_s1">
-    <title lang="id">Women Premier League • LIVE</title>
-    <title>Women Premier League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Women Premier League
-⚔️ Pertandingan: ZOK Igman Ilidza (w) vs Brcko (w)
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261210010000 +0700" stop="20261210043000 +0700" channel="kltra_e4a02c96-338c-42df-90d4-6140972_s1">
     <title lang="id">Egyptian Premier League • LIVE</title>
@@ -594,7 +568,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:45 WIB
-📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
@@ -605,7 +579,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Slovan Bratislava vs Shakhtar Donetsk
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:45 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/At_RY6yVgrmSW0hTKQ6X6Q_96x96.png" />
   </programme>
@@ -873,17 +847,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/17de1e2045fa313052344cfca72d158b.png" />
   </programme>
-  <programme start="20261210004500 +0700" stop="20261210041500 +0700" channel="kltra_liveevents_44576806_s1">
-    <title lang="id">Weston USA Clay • LIVE</title>
-    <title>Weston USA Clay • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Weston USA Clay
-⚔️ Pertandingan: Carlota Moreno vs Kira Matushkina
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:45 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
-  </programme>
   <programme start="20261210003000 +0700" stop="20261210040000 +0700" channel="kltra_9b85d2d2-91d6-46cb-aaaf-6157961_s1">
     <title lang="id">European Club Professional Basketball League • LIVE</title>
     <title>European Club Professional Basketball League • LIVE</title>
@@ -927,39 +890,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/702b4b1222509016359f9e356257230c.png" />
-  </programme>
-  <programme start="20261210000000 +0700" stop="20261210033000 +0700" channel="kltra_b57462ef-2657-4001-8204-6157964_s1">
-    <title lang="id">European Club Professional Basketball League • LIVE</title>
-    <title>European Club Professional Basketball League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: European Club Professional Basketball League
-⚔️ Pertandingan: VEF Riga vs CSM CSU Oradea
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/42dd77bed8e9f2c0c945d700401d76a0.png" />
-  </programme>
-  <programme start="20261210000000 +0700" stop="20261210033000 +0700" channel="kltra_liveevents_44555343_s1">
-    <title lang="id">Women Cup • LIVE</title>
-    <title>Women Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Women Cup
-⚔️ Pertandingan: MAV Elore SC (w) vs Szent Benedek-Balatonfured (w)
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261210020000 +0700" stop="20261210053000 +0700" channel="od_espn-401882437_s1">
-    <title lang="id">Spanish Liga F • Kickoff 02:00 WIB</title>
-    <title>Spanish Liga F • Kickoff 02:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Spanish Liga F
-⚔️ Pertandingan: Sevilla vs Granada
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/323cae59c0d872c8.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261210023000 +0700" stop="20261210060000 +0700" channel="od_tsdb-2584475_s1">
     <title lang="id">Ligue Féminine de Basketball • Kickoff 02:30 WIB</title>
@@ -1243,7 +1173,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: PSV Eindhoven vs Atlético Madrid
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Beesport - Liga De Campeones 2</desc>
+📡 Jalur: [S1] - Beesport - UEFA 08</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.champions/401915366.jpg?v=img1nf" />
   </programme>
@@ -1356,6 +1286,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/4ffe977aef869710.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261210070000 +0700" stop="20261210103000 +0700" channel="od_espn-401892891_s1">
+    <title lang="id">NHL • Kickoff 07:00 WIB</title>
+    <title>NHL • Kickoff 07:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: New Jersey Devils vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 07:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nhl/401892891.jpg?v=spl2nf" />
+  </programme>
+  <programme start="20261210070000 +0700" stop="20261210103000 +0700" channel="od_espn-401892891_s2">
+    <title lang="id">NHL • Kickoff 07:00 WIB</title>
+    <title>NHL • Kickoff 07:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: New Jersey Devils vs Detroit Red Wings
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 07:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | TNT EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nhl/401892891.jpg?v=spl2nf" />
   </programme>
   <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
