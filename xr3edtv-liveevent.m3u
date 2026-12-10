@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml" x-tvg-url="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/xr3edtv-liveevent.xml"
-# XR3ED LIVE SPORTS PLAYLIST — Updated: 2026-12-10 16:36 WIB
+# XR3ED LIVE SPORTS PLAYLIST — Updated: 2026-12-10 16:41 WIB
 # Categories: 📢 INFO | 🇮🇩 Indonesia | 🔥 Hot Event | 🔴 Live Event | ⏳ Upcoming Event | ⚽ 24/7 Sports Channels
 
 #EXTINF:-1 tvg-id="xr3ed-telegram" tvg-name="📢 Gabung Telegram: t.me/CloudstreamXR" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" group-title="📢 INFO",📢 Gabung Telegram: t.me/CloudstreamXR
@@ -7,6 +7,18 @@ https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_telegram.m3u8
 
 #EXTINF:-1 tvg-id="xr3ed-coffee" tvg-name="☕ Traktir Kopi: lynk.id/xr3ed" tvg-logo="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" group-title="📢 INFO",☕ Traktir Kopi: lynk.id/xr3ed
 https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/info_qris.m3u8
+
+#EXTINF:-1 tvg-id="kltra_88e9668a-babd-4d4c-976c-a1c6f3eaeca2_s1" tvg-name="⏳ 18:30 [S1] Lion City Sailors vs Persib" tvg-logo="https://tmssl.akamaized.net//images/wappen/head/4131.png?lm=1690721574" group-title="🇮🇩 Indonesia",⏳ 18:30 [S1] Lion City Sailors vs Persib
+#EXTVLCOPT:http-referrer=https://live.kltratv.site/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://live.kltratv.site/"}
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+#EXTVLCOPT:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
 
 #EXTINF:-1 tvg-id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1" tvg-name="🔴 [Court 1] HSBC BWF World Tour Finals 2026" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" group-title="🔥 Hot Event",🔴 [Court 1] HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -27,12 +39,12 @@ https://live.vivo155.com/live/sd-2-3962867.m3u8?txSecret=7a0b5716496ab04d0a71602
 #EXTINF:-1 tvg-id="kltra_c88dc8de-ad0b-4166-b34f-ee80c0f0e662_s1" tvg-name="🔴 [S1] Illawarra Hawks vs Tasmania Jackjumpers" tvg-logo="https://s.312977.com/data/4fbd93f4716be373ca27c54150de4c09.png" group-title="🔴 Live Event",🔴 [S1] Illawarra Hawks vs Tasmania Jackjumpers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/4RC6k6psSst4krR9XRFyAPd2h-lOzM20P2BRbnXl5XGhFvQvlOKLoppS.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/zc0Qqp0ArADhfWPLNl2utuGty-JqsV2qgA82XdSLg6YliBs1AyAeKCFQ.m3u8
 
 #EXTINF:-1 tvg-id="kltra_c88dc8de-ad0b-4166-b34f-ee80c0f0e662_s2" tvg-name="🔴 [S2] Illawarra Hawks vs Tasmania Jackjumpers" tvg-logo="https://s.312977.com/data/4fbd93f4716be373ca27c54150de4c09.png" group-title="🔴 Live Event",🔴 [S2] Illawarra Hawks vs Tasmania Jackjumpers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/rLX3FyQuB4ln-RSToDCKKwR-MvWLatcOXGvUnJcEmoIF8FzAA4S9PNsAjuc9JHGFOBItbWtcaA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/lZIDyyyQv4djHbkV7ubuazE5O9ahEcL_QrDzyhoSSb5svHKceXxGkPM0aRLJag7BpyAoliOVfg.m3u8
 
 #EXTINF:-1 tvg-id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1" tvg-name="🔴 [Court 1] HSBC BWF World Tour Finals 2026" tvg-logo="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" group-title="🔴 Live Event",🔴 [Court 1] HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -44,242 +56,244 @@ https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
 https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com/live/4396488967631061_AiSD.m3u8?txSecret=e82275d18de9b0ce1218ebccc458fb7f&txTime=6B1B7540
 
+#EXTINF:-1 tvg-id="kltra_88e9668a-babd-4d4c-976c-a1c6f3eaeca2_s1" tvg-name="⏳ 18:30 [S1] Lion City Sailors vs Persib" tvg-logo="https://tmssl.akamaized.net//images/wappen/head/4131.png?lm=1690721574" group-title="⏳ Upcoming Event",⏳ 18:30 [S1] Lion City Sailors vs Persib
+#EXTVLCOPT:http-referrer=https://live.kltratv.site/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://live.kltratv.site/"}
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+#EXTVLCOPT:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
+
 #EXTINF:-1 tvg-id="od_tsdb-2491318_s1" tvg-name="⏳ 19:00 [S1] Radnički 1923 vs Partizan Belgrade" tvg-logo="https://damitv.st/img/cards/m/c2cc52a2e0d46846.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 19:00 [S1] Radnički 1923 vs Partizan Belgrade
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/XoV2hfqe1iMh7bYUpUPaC2heyQXuTBxUaFnIib1EBctE9Or0QrfImA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/-497x0M_v_MdV9eGK3zbz504VS_pojo9W5_uMg4k8328ovnysJQvTA.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-3bb6a1a1a3_s1" tvg-name="⏳ 19:30 [S1] Abha vs Al Riyadh" tvg-logo="https://damitv.st/img/cards/ksa.1/401900862.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 19:30 [S1] Abha vs Al Riyadh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/um_keVjNxgLBc4li3pOyvk05vZfyPXP6WKe4APAjMPuPJLenvqjSoRBdrUzo.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/FEL3j-GlIE2CDpsM2eQ3lc7d22xk49A9OIMTu5RIbzLi67e6QrvhO8uDwZIG.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-3bb6a1a1a3_s2" tvg-name="⏳ 19:30 [S2] Abha vs Al Riyadh" tvg-logo="https://damitv.st/img/cards/ksa.1/401900862.jpg?v=3nf" group-title="⏳ Upcoming Event",⏳ 19:30 [S2] Abha vs Al Riyadh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Ol-gh04-vrHgtohryGkYhy4QawArQwO6ob8emuo2Sarm86pFYnE2eehMo_Fv.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/nIuFk1ychhEz6i3H5gtMqkI2VD64c3tHIHY_OmnDGXU_nDxZINwhf7vwM8M7.m3u8
 
 #EXTINF:-1 tvg-id="od_tsdb-2496121_s1" tvg-name="⏳ 20:00 [S1] Jezero vs Mornar" tvg-logo="https://damitv.st/img/cards/m/462ae0f380fb2bb5.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 20:00 [S1] Jezero vs Mornar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/4xqnvbwbakfcnrO1sbP2CQVgsWbfTdE9s6EtasApsdSYj_rO8zMB2w.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/vkKY93xCdkjTjLT1F4lR-xrrbc9ed5Uiwo6OzirPw0jq8C9oFpPXzg.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-1557467_s1" tvg-name="⏳ 21:30 [S1] Dubai Capitals vs Gulf Giants" tvg-logo="https://damitv.st/img/chlogos/cricdl-a2a29ad0c7f9-lg.jpg?v=1796858791" group-title="⏳ Upcoming Event",⏳ 21:30 [S1] Dubai Capitals vs Gulf Giants
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/errYUeXO2xKjJwN1RrMS_LnojQc3-aN6H4tKO-c8LazR3X5UIK6V4Q.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/OdcG8lXHpHu3KdyO47i7XWMIFjQPRgN5vdPIMQEuv4InNZPga-kIFA.m3u8
 
 #EXTINF:-1 tvg-id="od_tsdb-2561167_s1" tvg-name="⏳ 22:00 [S1] Asyut Petroleum vs ZED" tvg-logo="https://damitv.st/img/cards/m/9ab32bdda724840a.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 22:00 [S1] Asyut Petroleum vs ZED
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/wja1mE75CNAgv44uF1wUJUZtdNYoJImlcRlfPb0TNJzQ_fboOAUB2g.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/IkoEv0fzGuXssvlkfd9oMQnUvOKCi-88bngmPQDAgyXifO5yGT4SFQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-8c629a8ea2_s1" tvg-name="⏳ 22:30 [S1] Kairat Almaty vs Universitatea Craiova" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915737.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 22:30 [S1] Kairat Almaty vs Universitatea Craiova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Mo-qSUtLGUm0U231U3Rja38D-yuTVi9iZr1O5SOmB0prZRau8-BTmr8HYa6s.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/iNTao9Zmhev7sqa0dV3JUxOGM-64pfGrXnjOz8hvcKbYTkNkeZ64r6WTFc9x.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-8c629a8ea2_s2" tvg-name="⏳ 22:30 [S2] Kairat Almaty vs Universitatea Craiova" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915737.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 22:30 [S2] Kairat Almaty vs Universitatea Craiova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/lw2Z1VI9c-phI9ON4QWwkHR7bZoJSbgHKTWtlYQqRPZYcG5d9WiJEqJXen__SneWtiV4H1AxetM.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/qLVEzXM85-UHrlMIClwbqa5n0hLqn0sFVtKMy6A54DStM7wL07h-mR35uDeQIEyCS2vIvdDTaEY.m3u8
 
 #EXTINF:-1 tvg-id="od_espn-1525667_s1" tvg-name="⏳ 23:00 [S1] South Africa vs Bangladesh" tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/3.png" group-title="⏳ Upcoming Event",⏳ 23:00 [S1] South Africa vs Bangladesh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/vTcb8WbjjATR6fo83QLWjQL48Z2RBPNZSxxstDAyHuJLtirmKSj8wQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/QB1w8em8Ffxw2fZNpoNwCHmYsQyN4lvW3y1wgCtLIveBhCyWQAig4A.m3u8
 
 #EXTINF:-1 tvg-id="od_tsdb-2593784_s1" tvg-name="⏳ 23:15 [S1] KD Ilirija vs KK Triglav Kranj" tvg-logo="https://damitv.st/img/cards/m/253c25cb59b97b27.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 23:15 [S1] KD Ilirija vs KK Triglav Kranj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/zpETGGAhsccvLHoOCnwoHlj0L3iFKM4XqyzZhyUehA1HttSD3rBHxg.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/ne65B1aEsRbyTANUbBMizRxYodYyxrNdgG-OnWYCO9N0GYP_NfPfYg.m3u8
 
 #EXTINF:-1 tvg-id="od_tsdb-2499970_s1" tvg-name="⏳ 11/12 00:00 [S1] Zawisza Bydgoszcz vs GKS Tychy" tvg-logo="https://damitv.st/img/cards/m/1c79d620a768a8b8.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 11/12 00:00 [S1] Zawisza Bydgoszcz vs GKS Tychy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/9k0tzsgcQsg1i3StX89UsDj4VsH6TQf5uErtUkOvGwJ5_Dc5YLncMQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/UnpaKtw7i5Sx75WU3ALcbZMg68o0pcu8CAbFQsJpqex_KJrzJ4G2Iw.m3u8
 
 #EXTINF:-1 tvg-id="od_tsdb-2594804_s1" tvg-name="⏳ 11/12 00:45 [S1] Iberia 1999 vs Crvena Zvezda" tvg-logo="https://damitv.st/img/cards/m/5a1aa404b2256dd7.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Iberia 1999 vs Crvena Zvezda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/Xm0FFwPanFQhFSaVqwVVA4TgPhDjwiWXYmY-Q-Ihh_okW5rLn2BrCA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/AahPbYVj93DKw4LUfHa0ZMW7jgZZijKRWpgBgb23kxmdKG3CrgBV0Q.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-el-E2026-155_s1" tvg-name="⏳ 11/12 00:45 [S1] Fenerbahce Tarfin Istanbul vs Anadolu Efes Istanbul" tvg-logo="https://damitv.st/img/chlogos/el4-E2026-155.jpg" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Fenerbahce Tarfin Istanbul vs Anadolu Efes Istanbul
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/zyADapNKUVDNwBogVJ3UXBUeAATtdEg6qZ38tPcR4yD7vLZXUMABSqEpSA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Tr1gJQxiFMTeN9LvD65dSWboHmJM9WcfDFZJUhLJ4O_sDUr1Pojz_EUwvw.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-8b59707e56_s1" tvg-name="⏳ 11/12 00:45 [S1] Anderlecht vs TSG Hoffenheim" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915511.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Anderlecht vs TSG Hoffenheim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/GAevahV7xBdSuy40ccCHOU1vmjPsvoPfriEQHrbiOv2VzwV4f87h6bA7aHBU.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/KU-Jx44wLwiXuQ1es79eM9sDVzMe1sa9iowy02-7iG3YZxQBTgnRR-MBdAtL.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-8b59707e56_s2" tvg-name="⏳ 11/12 00:45 [S2] Anderlecht vs TSG Hoffenheim" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915511.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Anderlecht vs TSG Hoffenheim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/-OVKDO67CVvdHNZwvcifJhPjEBt70fJsZ1FlS2ONPUEm23t2a8Sqc-B71mbCWCC_uTIJaJYCpw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/jLW0WhEnB6hKPA7lcGgQ_yzN8viFEEoLkwRL2RgVxnZA4oBW4juoZ8g2o6OPNlqwiKzp9LqV5Q.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c44b63e850_s1" tvg-name="⏳ 11/12 00:45 [S1] Ararat-Armenia vs NEC Nijmegen" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915500.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Ararat-Armenia vs NEC Nijmegen
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/_oBtUqxvtVdtCg6HikPpLxhAQ3MQANr3SxpFXO0KeGZZ3lVMIKyVPLh3t4hz.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/igDrw-2bhUuCcoJriSgyo3eyo5WtrxwIrVaFgXCzTuTNbNu9VZ6nRht2ncYx.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c44b63e850_s2" tvg-name="⏳ 11/12 00:45 [S2] Ararat-Armenia vs NEC Nijmegen" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915500.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Ararat-Armenia vs NEC Nijmegen
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/3VYR-ZUw7D62Ojwx-G18qVUDPlTFr5ZGR18d7AoqhbNL9gI6OisWrq_pICGZ_fO1-FZ8ZCAFUA.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/0Dx-QY52eC9my_6NAxpQTAeb73Qm-4zOc0bXaOpIvBjt-EAQe24cG5_NSWVC_ZSAm_BhibSy5w.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7e236aab94_s1" tvg-name="⏳ 11/12 00:45 [S1] AZ Alkmaar vs SK Sturm Graz" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915494.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] AZ Alkmaar vs SK Sturm Graz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/nlI6T2nD9g41371qPvpoyzq3aVbrCSj1V2cOkNPmf2ByF_Fvaqq1qyaG-D-z.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/UPLeiNBJyuhCCLmK2ztNuW1iGAuBQphpmUeZ3DnzmnxqCr4o5pmsIwGlIQ-A.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7e236aab94_s2" tvg-name="⏳ 11/12 00:45 [S2] AZ Alkmaar vs SK Sturm Graz" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915494.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] AZ Alkmaar vs SK Sturm Graz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/XrFDDGoGmat5VLX3LylwrBP4lZQ9mttOwgArR8TzVo_N6gEpRyWlyo63vq6gYjDR6FWC0t1g.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/xmr0W93-Pto1Np9-hTUAmvPb8SYuUbrq29fzLoJR0if3cC9ikjOR5-9VjPsAp63nV1hQkR84.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-565bb62867_s1" tvg-name="⏳ 11/12 00:45 [S1] Hapoel Be'er vs Juventus" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915499.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Hapoel Be'er vs Juventus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/ko2uEVg3Y0oTkSTBCwrVkoHVqtr1iygjFpugvTSiXFbHmcv_6XPbWpT5pSHv.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/gQN42ICjwnq8kEP2UnM92hBchYZiEDVfs63qGcD5naF3058SiTtMQwoOUIJZ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-565bb62867_s2" tvg-name="⏳ 11/12 00:45 [S2] Hapoel Be'er vs Juventus" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915499.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Hapoel Be'er vs Juventus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/sbpzyufCzU8XrdDGZiWLBnTVPF00gapIxCcVEz3l5KacpD9wWyzRdk5v8tGEmbHRbVWijmaK5A.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/If6h_RF6NvsqmPHukX2mW97vU6TfOQG-YhK82WpqUVJ35Zv0n-gAg4pEbwCO-wAiLTkH3oKw5w.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9ee92c8af4_s1" tvg-name="⏳ 11/12 00:45 [S1] Jagiellonia Bialystok vs Crystal Palace" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915496.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Jagiellonia Bialystok vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/sv6qr6QQ-T9WvWWHek5-RJX6ACmwKURUZ2F80Bco7vMVh7FTRB0ThtFA-Eln.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/yzh3PEG_Q0FFq08qbtyWkQAkh5kog117cWmPv21Xk_HR01-6cSjTiH3G5glz.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9ee92c8af4_s2" tvg-name="⏳ 11/12 00:45 [S2] Jagiellonia Bialystok vs Crystal Palace" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915496.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Jagiellonia Bialystok vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/gs4yEz8vBJAIcC7x1Xoy6aaiWd0abX4rUn55KlmcZFVuytMCLb47rPnTPgQLTUsrYj_-oill3A.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/lhuYoyuP0IQCpS7IJMcWY3G9Ej70H5A4b8akYMtwhVNNIuurdTirS6LLjfaRmYPlC3Q0WuSvhg.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c4eb0371ec_s1" tvg-name="⏳ 11/12 00:45 [S1] Marseille vs Celta Vigo" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915495.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Marseille vs Celta Vigo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/GgPMm3lmxHzT4GFClL7D6Am7b8XA4yOBfkn6eVbZca1MKML-2bl-DE4GM-bL.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/0WdPAwQaYdL4bu1823ZpcPNCBqojY-UHfxFJoF42ImZHPoQr-uALjD10roo5.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c4eb0371ec_s2" tvg-name="⏳ 11/12 00:45 [S2] Marseille vs Celta Vigo" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915495.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Marseille vs Celta Vigo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/maaWqscgV0YeCFoNj0XKc4JJPph42TQZx4hp1HjxO2_hWqwzvUMTUynoUhjh3R_bABCZeu-28w.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/cF9Os2NvQBTzqJ1ToiFF78DuYdewTrYrOy66aplIIOT8_2MVNoznacOeq9XiL26q_9bBiZdpmw.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-267fb8d9d0_s1" tvg-name="⏳ 11/12 00:45 [S1] NK Celje vs Olympiacos" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915487.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] NK Celje vs Olympiacos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/aJrjQNLAWNRa8TDHd8dJFfjLmx-z9JcyyxXiaShCZkcq6TmrJfFF53iAFYE5.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/zQX_K5t5Z15k_Zfy4xR9Ykl_ADkvRn3BPcCmGbTFbiX_V-cxH2MjzPSMI0Jx.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-267fb8d9d0_s2" tvg-name="⏳ 11/12 00:45 [S2] NK Celje vs Olympiacos" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915487.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] NK Celje vs Olympiacos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/OU59iFIyZ7HYD1wUFxNwVfeOZWWi3b7r5_hcbgww2RXLH6u8Bqkzwhtp3ai_rTt_8GGkOQ9FJQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/4vQPT6WrayXzqDCSORAuV53LVf4xMSrncn3IqmrN2CGZUl1Ja_V3Fvw6HWZ45nkKk2J3CThH3Q.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-1eca62d81a_s1" tvg-name="⏳ 11/12 00:45 [S1] Omonia Nicosia vs Celtic" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915498.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Omonia Nicosia vs Celtic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/H6gKR2FGMLQBOn2qvMO70TZcU4XZ06qt7UuYqiLZOboTh7i1UhBj6xnDYPr_.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/mYKr9om8mBiqeqWR3-97sFn2tyYXQ4fwBbb12SA8tGnP0Q26oqOUmpmR2ubx.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-1eca62d81a_s2" tvg-name="⏳ 11/12 00:45 [S2] Omonia Nicosia vs Celtic" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915498.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Omonia Nicosia vs Celtic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/lwpBdK7zkgxv4viM8TGGTRYLgRopB3LIGfaj7RO0QfMWJWWsy6faea19F32HwDE-bPpDezgA3lo.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/xsfNWomc6yq5jwEMbIf0sjNaZGRlAUqVD7CLsa_WAYhifOZqh5uU8kTZo-9g_A_SQkmvn9cmj9g.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-84278bedcf_s1" tvg-name="⏳ 11/12 00:45 [S1] Stade Rennais vs Dinamo Zagreb" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915497.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Stade Rennais vs Dinamo Zagreb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/y499Ga_ue8ZyoYAhvpITO_V6RvjV2TMPtOKYf5QwzxTlJYfBLf_PwwLK7Gej.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/OsXZMcEmsqJilFC2I2DbaQtNTon_lWyzXQzqrjxMLg7NCsHUJ200WuNvabg2.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-84278bedcf_s2" tvg-name="⏳ 11/12 00:45 [S2] Stade Rennais vs Dinamo Zagreb" tvg-logo="https://damitv.st/img/cards/uefa.europa/401915497.jpg?v=8nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Stade Rennais vs Dinamo Zagreb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/HL4RW78VpXevfSoSFWJq_3OWbrZuFSKQfHgOVRBMrRmKqnG4zbkXgn3fWOJxdUuUkNESGqaOIQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/VGPaY_0waASTbRp3CzA-zwFFegyn-f5MfM7nvd9XzXVZsSa2uu8ykFLkroGy7EK6tdviC2YoqQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-16e79febf1_s1" tvg-name="⏳ 11/12 00:45 [S1] F.C. København vs FC Lugano" tvg-logo="https://damitv.st/img/cards/m/7a3bb2182e74d261.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] F.C. København vs FC Lugano
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/MGlXeT1yxpI-kWI2fMlZOSZWpUffu2hco-GWY85VP0vw3ZSddpfEDP-kMI98.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/ELOauV-iqIdgebeaKWHT25fauv-hJKCHnn_S-RszPpZnbEb6DKfhdzl_wz55.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-16e79febf1_s2" tvg-name="⏳ 11/12 00:45 [S2] F.C. København vs FC Lugano" tvg-logo="https://damitv.st/img/cards/m/7a3bb2182e74d261.jpg?v=3nf.t4l" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] F.C. København vs FC Lugano
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/14wL1b_n1cUmo3I9lmvvA6Bl7Te0UlDUar75RMc7ELkz-3xJXQgdsoMAY_vhSa6o4nzcCIQeIR0.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/TI3Zqvob_13qYubnJp8tb0vAHXvsztU0W0yNMVVYgyc-cCFSavUSk-BqyUHHBCPl2nQDkJNJdoM.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9ad6e687de_s1" tvg-name="⏳ 11/12 00:45 [S1] Getafe vs Inter D'Escaldes" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915736.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Getafe vs Inter D'Escaldes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/j2vFH4NDTThZrkhi1Jbvm7aPLhiXs7p1I3oVeOlA4A_A3WFBqfE5rCxydkbd.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/zbt1fPTvo0InFSlX58eIRomYznEfq4gGer18BOXS9jN9mydZNAqEWC2nGHJw.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-9ad6e687de_s2" tvg-name="⏳ 11/12 00:45 [S2] Getafe vs Inter D'Escaldes" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915736.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Getafe vs Inter D'Escaldes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/LnFw4JPB2b7pEc2NeTfOlETgS1RPN7w4wCgnNMFaUk4-TCJZGrW_LUj_WArvwxyysWvX0D4k8oE.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/UxLiLIsULdZbyxfnV1AGLYjtL1cI47zvoGtkN1NwbpYqIB1cY21yx0VFTUiostRuSYSP4uHJcKQ.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c636106f25_s1" tvg-name="⏳ 11/12 00:45 [S1] Iberia 1999 vs Red Star Belgrade" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915799.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Iberia 1999 vs Red Star Belgrade
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/dEKRPYgAI_SBaF4GaEL48FMlK9Sh86fiF5mANjSvvWaLaDMBiviH4feLZ7_4.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/wN7lTFEIPrLAqs0BQVORgLi8Uuyroxt1ojGczO46pI8T0q6TftLoeLn1tElA.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-c636106f25_s2" tvg-name="⏳ 11/12 00:45 [S2] Iberia 1999 vs Red Star Belgrade" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915799.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Iberia 1999 vs Red Star Belgrade
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/h9fgmQkvMhrIQkLxVfdm7FianvE01ixp_uYB2AeHgjKPLrV-1FM_yw6MaT5ytWIcP2P9Ko3eDHo.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/ksP9Izid8pT9dPH-dk16dIB1G1F2XMrE12bgbxI34jugB7ZE1maBno9VJbBClzpKql0f3a8B_9g.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7a15e707cb_s1" tvg-name="⏳ 11/12 00:45 [S1] KuPS Kuopio vs CSKA Sofia" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] KuPS Kuopio vs CSKA Sofia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/VwlZDZ5HDyol8ggYxQsZGfGQye_vINZAT9Y5RhxMaSSfOYssoZVhxIN-AH0a.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/spfn2OjxuCkd1vLXrPZwN3gVSB1Fv5HazLLT8WxdD0MZuVP-PMChz1A2XIBn.m3u8
 
 #EXTINF:-1 tvg-id="od_mm-own-7a15e707cb_s2" tvg-name="⏳ 11/12 00:45 [S2] KuPS Kuopio vs CSKA Sofia" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] KuPS Kuopio vs CSKA Sofia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/gKUJ7hJxblNY0309KYOxs-iWzIn7PT0oOJkF61gmyojE-JjYfgyhdUloC5GBrjETsvl6uwYswLh6eA.m3u8
-
-#EXTINF:-1 tvg-id="od_mm-own-0694514eb8_s1" tvg-name="⏳ 11/12 00:45 [S1] Lincoln Red Imps vs FC Midtjylland" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915798.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S1] Lincoln Red Imps vs FC Midtjylland
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/VnmvdYvwtoX2R9HwSjuwESqL0JervH14RiQ985mPFT-f1dSOSBHwp27PqhJz.m3u8
-
-#EXTINF:-1 tvg-id="od_mm-own-0694514eb8_s2" tvg-name="⏳ 11/12 00:45 [S2] Lincoln Red Imps vs FC Midtjylland" tvg-logo="https://damitv.st/img/cards/uefa.europa.conf/401915798.jpg?v=6nf" group-title="⏳ Upcoming Event",⏳ 11/12 00:45 [S2] Lincoln Red Imps vs FC Midtjylland
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/ltrYV_-yJAaxNaqmvop5RYumX7RUT5TWbhIe_K7_rc78g1cc9xhhUIjw6ZE5tkOQGPsAfTVXxfQ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/m5XcpPxAgDzGhJNUrNJm_sDHSO7C8tCZzHyOTGHWfzmtvzm-AKGiYeXQXd1BERUQulY8JAuiXR4j6w.m3u8
 
 #EXTINF:-1 tvg-id="od_247-nfl-network_s1" tvg-name="[S1] NFL Network" tvg-logo="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] NFL Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/fvpzsASFoz-TrhDOfmzvWt5HaQc5aDvqk08SogivekBGnZ15e8KfJHMIbw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/EPMjWePjcZxuFsncU4wOcmWMRKtPLj11sf309MYPyNKkSgG-668Nzlnz5g.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-footy_s1" tvg-name="[S1] Fox Footy" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox Footy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/bwUa0xMME2OitLGoknDcuZlgiZv6-U647Q9VVAYHvHLPY5l8rVwJZ-ArlGdZ.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/4HkZxWhDSKfRpRhByvMfBagfGBreooK1i017eMLb3Qy6Bni9_2wYcg878Cjm.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-willow_s1" tvg-name="[S1] Willow" tvg-logo="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Willow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/SGLQYNYn8iwfMU8aoSymq5sMWSEyHCSbQXLR8XJyg1HTH8p0zIn8S9WN.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/8mGZIjyWX4TdLD0vyVU4r5i1_RIo8L5xLiZXb3BcplEzYXfkAlm27X0y.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-cricket_s1" tvg-name="[S1] Fox Cricket" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox Cricket
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/xPLbjlwrNKetr2ROA_hTr6XvmfusRiVJkyyrGgonojket8nEGIVL6JPqakP_vSI.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/kDSOpJuDz7JlNth5Rrb1Cq0UOXMvBhiHp3yQDhl3jJw45c_EfJAILpvgQFYrbfE.m3u8
 
 #EXTINF:-1 tvg-id="od_247-nhl-network-29780_s1" tvg-name="[S1] NHL Network" tvg-logo="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] NHL Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/e7kma8sqTEaIsKyEgHln4qx_VT46zqoIyCT2kpRct0jbGA1nSpVB_jR-dK6MuPdrmw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/-Xv2fEY8Hqrpv9iQcX9ax13AncANoVNySApT0NFJPkbiiayJ5PLNkmuey6It8c_jlw.m3u8
 
 #EXTINF:-1 tvg-id="od_247-247-fox-league_s1" tvg-name="[S1] Fox League" tvg-logo="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Fox League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/BRwPfgRKj-mD0rX3R9ttrs1u3ng4ea2uzpEeyHqNpvLqjBR-zGPm8ukvpY-QJw.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/Fvw1XEjEWuntu3MDWRjL8ILcPxx00rmzVNT1GDXQgtGOy6bglQ6kJjJn5XrtBQ.m3u8
 
 #EXTINF:-1 tvg-id="od_247-rally-tv_s1" tvg-name="[S1] Rally TV" tvg-logo="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" group-title="⚽ 24/7 Sports Channels",[S1] Rally TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
-https://stream-cdn-box.xr3ed-edge.workers.dev/live/MRyWDGrUvFXhFz3W_OLAZ2BrbI_adLHQznnfa6fDtfNfNY93rrEEww.m3u8
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/BOIoBxE0fwmwD9JgF3GS2XmsX-lO901n0y8nWP3R72Ta_1ddXnvtXQ.m3u8
