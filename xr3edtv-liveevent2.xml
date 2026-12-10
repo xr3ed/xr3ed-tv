@@ -35,6 +35,11 @@
     <display-name>⏳ 19:00 Persikad Depok vs PSMS Medan</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a36641b5f6ff28215aaf1b56f2d385e1.png!w80" />
   </channel>
+  <channel id="rbtv-4455369">
+    <display-name lang="id">🔴 Al Draih vs Al-Fayha</display-name>
+    <display-name>🔴 Al Draih vs Al-Fayha</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ecb7f0a3b58c3e6c3e6f42b8be226e20.png!w80" />
+  </channel>
   <channel id="rbtv-4444845">
     <display-name lang="id">🔴 Zawisza Bydgoszcz SA vs GKS Tychy</display-name>
     <display-name>🔴 Zawisza Bydgoszcz SA vs GKS Tychy</display-name>
@@ -130,11 +135,6 @@
     <display-name>🔴 South Africa vs Bangladesh</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80" />
   </channel>
-  <channel id="rbtv-2299176">
-    <display-name lang="id">🔴 Soro vs Liddard: Press Conference</display-name>
-    <display-name>🔴 Soro vs Liddard: Press Conference</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
-  </channel>
   <channel id="rbtv-1981170">
     <display-name lang="id">🔴 Day 4</display-name>
     <display-name>🔴 Day 4</display-name>
@@ -194,11 +194,6 @@
     <display-name lang="id">🔴 Group Stage R.2 XD (C.2)</display-name>
     <display-name>🔴 Group Stage R.2 XD (C.2)</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
-  </channel>
-  <channel id="rbtv-4455369">
-    <display-name lang="id">⏳ 00:30 Al Draih vs Al-Fayha</display-name>
-    <display-name>⏳ 00:30 Al Draih vs Al-Fayha</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ecb7f0a3b58c3e6c3e6f42b8be226e20.png!w80" />
   </channel>
   <channel id="rbtv-4488612">
     <display-name lang="id">⏳ 00:45 NK Celje vs Olympiakos Piraeus</display-name>
@@ -280,7 +275,17 @@
     <display-name>⏳ 00:45 SK Brann vs Sporting Clube de Braga</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/448b88beb6cdaf0accf126b280b177d9.png!w80" />
   </channel>
-  <programme start="20261210222801 +0700" stop="20261212002801 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-4520340">
+    <display-name lang="id">⏳ 00:45 Saburtalo Tbilisi vs Crvena Zvezda</display-name>
+    <display-name>⏳ 00:45 Saburtalo Tbilisi vs Crvena Zvezda</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e80d49b16e8a1ea6b6d38643e1d429b0.png!w80" />
+  </channel>
+  <channel id="rbtv-4520341">
+    <display-name lang="id">⏳ 00:45 Trabzonspor vs Jablonec</display-name>
+    <display-name>⏳ 00:45 Trabzonspor vs Jablonec</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png!w80" />
+  </channel>
+  <programme start="20261210223406 +0700" stop="20261212003406 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +293,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261210222801 +0700" stop="20261212002801 +0700" channel="xr3ed-coffee">
+  <programme start="20261210223406 +0700" stop="20261212003406 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -350,6 +355,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a36641b5f6ff28215aaf1b56f2d385e1.png!w80" />
+  </programme>
+  <programme start="20261211003000 +0700" stop="20261211040000 +0700" channel="rbtv-4455369">
+    <title lang="id">Liga Profesional Saudi • LIVE</title>
+    <title>Liga Profesional Saudi • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Profesional Saudi (Sepak Bola)
+⚽ Pertandingan: Al Draih vs Al-Fayha
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 00:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ecb7f0a3b58c3e6c3e6f42b8be226e20.png!w80" />
   </programme>
   <programme start="20261211000000 +0700" stop="20261211033000 +0700" channel="rbtv-4444845">
     <title lang="id">II Liga Polandia • LIVE</title>
@@ -560,17 +576,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80" />
   </programme>
-  <programme start="20261210230000 +0700" stop="20261211023000 +0700" channel="rbtv-2299176">
-    <title lang="id">Matchroom Boxing • LIVE</title>
-    <title>Matchroom Boxing • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Matchroom Boxing (Fighting)
-⚽ Pertandingan: Soro vs Liddard: Press Conference
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 10/12 23:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Fighting</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
-  </programme>
   <programme start="20261210225000 +0700" stop="20261211022000 +0700" channel="rbtv-1981170">
     <title lang="id">IWF Qualifier I • LIVE</title>
     <title>IWF Qualifier I • LIVE</title>
@@ -615,7 +620,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/ef4ec9bcbb6c7b7062598d0c0081c9d0.png!w80" />
   </programme>
-  <programme start="20261210210000 +0700" stop="20261211003000 +0700" channel="rbtv-2300798">
+  <programme start="20261210210000 +0700" stop="20261211040406 +0700" channel="rbtv-2300798">
     <title lang="id">Live and Upcoming • LIVE</title>
     <title>Live and Upcoming • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Live and Upcoming (Voli)
@@ -626,7 +631,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261210203000 +0700" stop="20261211035801 +0700" channel="rbtv-1981167">
+  <programme start="20261210203000 +0700" stop="20261211040406 +0700" channel="rbtv-1981167">
     <title lang="id">Figure Skating • LIVE</title>
     <title>Figure Skating • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Figure Skating (Golf)
@@ -637,7 +642,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261210200000 +0700" stop="20261211035801 +0700" channel="rbtv-2299171">
+  <programme start="20261210200000 +0700" stop="20261211040406 +0700" channel="rbtv-2299171">
     <title lang="id">Volleyball World Beach Pro Tour • LIVE</title>
     <title>Volleyball World Beach Pro Tour • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Volleyball World Beach Pro Tour (Voli)
@@ -648,7 +653,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261210200000 +0700" stop="20261211035801 +0700" channel="rbtv-1981165">
+  <programme start="20261210200000 +0700" stop="20261211040406 +0700" channel="rbtv-1981165">
     <title lang="id">World Snooker • LIVE</title>
     <title>World Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: World Snooker (Golf)
@@ -659,7 +664,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261210200000 +0700" stop="20261211035801 +0700" channel="rbtv-1981175">
+  <programme start="20261210200000 +0700" stop="20261211040406 +0700" channel="rbtv-1981175">
     <title lang="id">CelcomDigi STL 2026 GP NS • LIVE</title>
     <title>CelcomDigi STL 2026 GP NS • LIVE</title>
     <desc lang="id">🏆 Kompetisi: CelcomDigi STL 2026 GP NS (Golf)
@@ -670,7 +675,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261210193000 +0700" stop="20261211035801 +0700" channel="rbtv-2299168">
+  <programme start="20261210193000 +0700" stop="20261211040406 +0700" channel="rbtv-2299168">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026 (Bulutangkis)
@@ -681,7 +686,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Bulutangkis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
   </programme>
-  <programme start="20261210190000 +0700" stop="20261211035801 +0700" channel="rbtv-2300772">
+  <programme start="20261210190000 +0700" stop="20261211040406 +0700" channel="rbtv-2300772">
     <title lang="id">Premier Padel • LIVE</title>
     <title>Premier Padel • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Premier Padel (Tenis)
@@ -692,7 +697,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Tenis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/tennis.png" />
   </programme>
-  <programme start="20261210173000 +0700" stop="20261211035801 +0700" channel="rbtv-2299167">
+  <programme start="20261210173000 +0700" stop="20261211040406 +0700" channel="rbtv-2299167">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026 (Bulutangkis)
@@ -702,17 +707,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Bulutangkis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
-  </programme>
-  <programme start="20261211003000 +0700" stop="20261211040000 +0700" channel="rbtv-4455369">
-    <title lang="id">Liga Profesional Saudi • Kickoff 00:30 WIB</title>
-    <title>Liga Profesional Saudi • Kickoff 00:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Liga Profesional Saudi (Sepak Bola)
-⚽ Pertandingan: Al Draih vs Al-Fayha
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ecb7f0a3b58c3e6c3e6f42b8be226e20.png!w80" />
   </programme>
   <programme start="20261211004500 +0700" stop="20261211041500 +0700" channel="rbtv-4488612">
     <title lang="id">Liga Eropa UEFA • Kickoff 00:45 WIB</title>
@@ -889,5 +883,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/448b88beb6cdaf0accf126b280b177d9.png!w80" />
+  </programme>
+  <programme start="20261211004500 +0700" stop="20261211041500 +0700" channel="rbtv-4520340">
+    <title lang="id">Liga Konferensi Eropa UEFA • Kickoff 00:45 WIB</title>
+    <title>Liga Konferensi Eropa UEFA • Kickoff 00:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Konferensi Eropa UEFA (Sepak Bola)
+⚽ Pertandingan: Saburtalo Tbilisi vs Crvena Zvezda
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e80d49b16e8a1ea6b6d38643e1d429b0.png!w80" />
+  </programme>
+  <programme start="20261211004500 +0700" stop="20261211041500 +0700" channel="rbtv-4520341">
+    <title lang="id">Liga Konferensi Eropa UEFA • Kickoff 00:45 WIB</title>
+    <title>Liga Konferensi Eropa UEFA • Kickoff 00:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Konferensi Eropa UEFA (Sepak Bola)
+⚽ Pertandingan: Trabzonspor vs Jablonec
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png!w80" />
   </programme>
 </tv>
