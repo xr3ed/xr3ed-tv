@@ -80,11 +80,6 @@
     <display-name>🔴 [S2] Maryland Terrapins vs Michigan State Spartans</display-name>
     <icon src="https://s.312977.com/data/e4a25bb96a5cbe3f9cae1dfdbc68b22b.png" />
   </channel>
-  <channel id="kltra_1f8ada80-e6a5-4efd-a5e2-6167387_s1">
-    <display-name lang="id">🔴 [S1] Regatas Corrientes vs Atenas Cordoba</display-name>
-    <display-name>🔴 [S1] Regatas Corrientes vs Atenas Cordoba</display-name>
-    <icon src="https://s.312977.com/data/fc7ac61f1027e5f7ef7f590f473e5fa6.png" />
-  </channel>
   <channel id="od_espn-401892892_s1">
     <display-name lang="id">🔴 [S1] Dallas Stars vs Toronto Maple Leafs</display-name>
     <display-name>🔴 [S1] Dallas Stars vs Toronto Maple Leafs</display-name>
@@ -94,11 +89,6 @@
     <display-name lang="id">🔴 [S2] Dallas Stars vs Toronto Maple Leafs</display-name>
     <display-name>🔴 [S2] Dallas Stars vs Toronto Maple Leafs</display-name>
     <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
-  </channel>
-  <channel id="od_espn-401935413_s1">
-    <display-name lang="id">⏳ 10:00 [S1] San Jose Sea Lions vs Seattle Torrent</display-name>
-    <display-name>⏳ 10:00 [S1] San Jose Sea Lions vs Seattle Torrent</display-name>
-    <icon src="https://damitv.st/img/cards/m/8e5e056ec85f410e.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_espn-401875339_s1">
     <display-name lang="id">⏳ 15:30 [S1] Illawarra Hawks vs Tasmania JackJumpers</display-name>
@@ -295,6 +285,16 @@
     <display-name>⏳ 11/12 00:45 [S2] Iberia 1999 vs Red Star Belgrade</display-name>
     <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915799.jpg?v=6nf" />
   </channel>
+  <channel id="od_mm-own-7a15e707cb_s1">
+    <display-name lang="id">⏳ 11/12 00:45 [S1] KuPS Kuopio vs CSKA Sofia</display-name>
+    <display-name>⏳ 11/12 00:45 [S1] KuPS Kuopio vs CSKA Sofia</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" />
+  </channel>
+  <channel id="od_mm-own-7a15e707cb_s2">
+    <display-name lang="id">⏳ 11/12 00:45 [S2] KuPS Kuopio vs CSKA Sofia</display-name>
+    <display-name>⏳ 11/12 00:45 [S2] KuPS Kuopio vs CSKA Sofia</display-name>
+    <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -330,7 +330,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261210081143 +0700" stop="20261211101143 +0700" channel="xr3ed-telegram">
+  <programme start="20261210081641 +0700" stop="20261211101641 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -338,7 +338,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261210081143 +0700" stop="20261211101143 +0700" channel="xr3ed-coffee">
+  <programme start="20261210081641 +0700" stop="20261211101641 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -419,7 +419,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Los Angeles Kings vs San Jose Sharks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:30 WIB
-📡 Jalur: [S1] - Server 2 (SD | TNT EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892893.jpg?v=spl2nf" />
   </programme>
@@ -430,7 +430,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Los Angeles Kings vs San Jose Sharks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | TNT EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892893.jpg?v=spl2nf" />
   </programme>
@@ -463,7 +463,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Liga Deportiva Alajuelense vs Deportivo Saprissa
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/4e0988c630f46a46c9c072da71316dab.png" />
   </programme>
@@ -474,7 +474,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Liga Deportiva Alajuelense vs Deportivo Saprissa
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/4e0988c630f46a46c9c072da71316dab.png" />
   </programme>
@@ -496,20 +496,9 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Maryland Terrapins vs Michigan State Spartans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:30 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Server 2 (SD | BTN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e4a25bb96a5cbe3f9cae1dfdbc68b22b.png" />
-  </programme>
-  <programme start="20261210080500 +0700" stop="20261210113500 +0700" channel="kltra_1f8ada80-e6a5-4efd-a5e2-6167387_s1">
-    <title lang="id">Argentine National Basketball Champ • LIVE</title>
-    <title>Argentine National Basketball Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Argentine National Basketball Championship
-⚔️ Pertandingan: Regatas Corrientes vs Atenas Cordoba
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 08:05 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/fc7ac61f1027e5f7ef7f590f473e5fa6.png" />
   </programme>
   <programme start="20261210073000 +0700" stop="20261210110000 +0700" channel="od_espn-401892892_s1">
     <title lang="id">NHL • LIVE</title>
@@ -532,17 +521,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | KDFI EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261210100000 +0700" stop="20261210133000 +0700" channel="od_espn-401935413_s1">
-    <title lang="id">PWHL • Kickoff 10:00 WIB</title>
-    <title>PWHL • Kickoff 10:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: PWHL
-⚔️ Pertandingan: San Jose Sea Lions vs Seattle Torrent
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 10:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/8e5e056ec85f410e.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261210153000 +0700" stop="20261210190000 +0700" channel="od_espn-401875339_s1">
     <title lang="id">National Basketball League • Kickoff 15:30 WIB</title>
@@ -972,6 +950,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Conference League EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915799.jpg?v=6nf" />
+  </programme>
+  <programme start="20261211004500 +0700" stop="20261211041500 +0700" channel="od_mm-own-7a15e707cb_s1">
+    <title lang="id">Conference League • Kickoff 00:45 WIB</title>
+    <title>Conference League • Kickoff 00:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Conference League
+⚔️ Pertandingan: KuPS Kuopio vs CSKA Sofia
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" />
+  </programme>
+  <programme start="20261211004500 +0700" stop="20261211041500 +0700" channel="od_mm-own-7a15e707cb_s2">
+    <title lang="id">Conference League • Kickoff 00:45 WIB</title>
+    <title>Conference League • Kickoff 00:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Conference League
+⚔️ Pertandingan: KuPS Kuopio vs CSKA Sofia
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:45 WIB
+📡 Jalur: [S2] - Server 2 (SD | Conference League EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915735.jpg?v=6nf" />
   </programme>
   <programme start="20261210000000 +0700" stop="20261211000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
