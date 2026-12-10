@@ -30,6 +30,11 @@
     <display-name>🔴 [S2] AEW Wednesday Night Dynamite</display-name>
     <icon src="https://damitv.st/img/x/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg" />
   </channel>
+  <channel id="kltra_liveevents_44557541_s1">
+    <display-name lang="id">🔴 [S1] Jiri Ruzicka vs Matous Klimenta</display-name>
+    <display-name>🔴 [S1] Jiri Ruzicka vs Matous Klimenta</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_c7d6e3ad-93cf-4d65-a790-6148251_s1">
     <display-name lang="id">🔴 [S1] Brigham Young Cougars vs Utah State Aggies</display-name>
     <display-name>🔴 [S1] Brigham Young Cougars vs Utah State Aggies</display-name>
@@ -79,16 +84,6 @@
     <display-name lang="id">🔴 [S2] Maryland Terrapins vs Michigan State Spartans</display-name>
     <display-name>🔴 [S2] Maryland Terrapins vs Michigan State Spartans</display-name>
     <icon src="https://s.312977.com/data/e4a25bb96a5cbe3f9cae1dfdbc68b22b.png" />
-  </channel>
-  <channel id="od_espn-401892892_s1">
-    <display-name lang="id">🔴 [S1] Dallas Stars vs Toronto Maple Leafs</display-name>
-    <display-name>🔴 [S1] Dallas Stars vs Toronto Maple Leafs</display-name>
-    <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
-  </channel>
-  <channel id="od_espn-401892892_s2">
-    <display-name lang="id">🔴 [S2] Dallas Stars vs Toronto Maple Leafs</display-name>
-    <display-name>🔴 [S2] Dallas Stars vs Toronto Maple Leafs</display-name>
-    <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
   </channel>
   <channel id="od_espn-401875339_s1">
     <display-name lang="id">⏳ 15:30 [S1] Illawarra Hawks vs Tasmania JackJumpers</display-name>
@@ -330,7 +325,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261210082638 +0700" stop="20261211102638 +0700" channel="xr3ed-telegram">
+  <programme start="20261210083142 +0700" stop="20261211103142 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -338,7 +333,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261210082638 +0700" stop="20261211102638 +0700" channel="xr3ed-coffee">
+  <programme start="20261210083142 +0700" stop="20261211103142 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -389,6 +384,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | TBS EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/x/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg" />
+  </programme>
+  <programme start="20261210103000 +0700" stop="20261210140000 +0700" channel="kltra_liveevents_44557541_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Jiri Ruzicka vs Matous Klimenta
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 10:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261210100000 +0700" stop="20261210133000 +0700" channel="kltra_c7d6e3ad-93cf-4d65-a790-6148251_s1">
     <title lang="id">NCAA • LIVE</title>
@@ -463,7 +469,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Liga Deportiva Alajuelense vs Deportivo Saprissa
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S1] - Kltra - SD K [IOS]</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/4e0988c630f46a46c9c072da71316dab.png" />
   </programme>
@@ -474,7 +480,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Liga Deportiva Alajuelense vs Deportivo Saprissa
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD K [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/4e0988c630f46a46c9c072da71316dab.png" />
   </programme>
@@ -499,28 +505,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | BTN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e4a25bb96a5cbe3f9cae1dfdbc68b22b.png" />
-  </programme>
-  <programme start="20261210073000 +0700" stop="20261210110000 +0700" channel="od_espn-401892892_s1">
-    <title lang="id">NHL • LIVE</title>
-    <title>NHL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: National Hockey League
-⚔️ Pertandingan: Dallas Stars vs Toronto Maple Leafs
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261210073000 +0700" stop="20261210110000 +0700" channel="od_espn-401892892_s2">
-    <title lang="id">NHL • LIVE</title>
-    <title>NHL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: National Hockey League
-⚔️ Pertandingan: Dallas Stars vs Toronto Maple Leafs
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | KDFI EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nhl/401892892.jpg?v=spl2nf" />
   </programme>
   <programme start="20261210153000 +0700" stop="20261210190000 +0700" channel="od_espn-401875339_s1">
     <title lang="id">National Basketball League • Kickoff 15:30 WIB</title>
