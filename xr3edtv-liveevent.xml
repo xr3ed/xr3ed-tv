@@ -125,6 +125,11 @@
     <display-name>🔴 [S1] Mjallby vs Paphos</display-name>
     <icon src="https://s.312977.com/data/ef32cdbcd95678cf655b72212e816117.png" />
   </channel>
+  <channel id="kltra_2454f1e4-2407-4dce-9240-1277d31f634b_s2">
+    <display-name lang="id">🔴 [S2] Mjallby vs Paphos</display-name>
+    <display-name>🔴 [S2] Mjallby vs Paphos</display-name>
+    <icon src="https://s.312977.com/data/ef32cdbcd95678cf655b72212e816117.png" />
+  </channel>
   <channel id="kltra_ab624551-2236-4ac5-86f5-86324a8ae50d_s1">
     <display-name lang="id">🔴 [S1] Hearts vs Borac Banja Luka</display-name>
     <display-name>🔴 [S1] Hearts vs Borac Banja Luka</display-name>
@@ -245,9 +250,19 @@
     <display-name>🔴 [S1] Olimpia Milano vs Bayern Munich</display-name>
     <icon src="https://s.312977.com/data/e379a0579bbacbaa547b565c41044664.png" />
   </channel>
+  <channel id="kltra_57863a6b-0e41-4927-9b07-6162915_s1">
+    <display-name lang="id">⏳ 04:00 [S1] Colo Colo vs O Higgins</display-name>
+    <display-name>⏳ 04:00 [S1] Colo Colo vs O Higgins</display-name>
+    <icon src="https://s.312977.com/data/e156ec7a1d1fdd030c21ca41f1fbeec3.png" />
+  </channel>
   <channel id="kltra_18a84642-5291-4177-9583-6162923_s1">
     <display-name lang="id">⏳ 04:00 [S1] Universidad de Chile vs Coquimbo Unido</display-name>
     <display-name>⏳ 04:00 [S1] Universidad de Chile vs Coquimbo Unido</display-name>
+    <icon src="https://s.312977.com/data/d0e9e8036e719ef3ecedee8eb70db5f1.png" />
+  </channel>
+  <channel id="kltra_18a84642-5291-4177-9583-6162923_s2">
+    <display-name lang="id">⏳ 04:00 [S2] Universidad de Chile vs Coquimbo Unido</display-name>
+    <display-name>⏳ 04:00 [S2] Universidad de Chile vs Coquimbo Unido</display-name>
     <icon src="https://s.312977.com/data/d0e9e8036e719ef3ecedee8eb70db5f1.png" />
   </channel>
   <channel id="od_tsdb-2631693_s1">
@@ -430,16 +445,6 @@
     <display-name>⏳ 07:30 [S2] Brooklyn Nets vs New Orleans Pelicans</display-name>
     <icon src="https://damitv.st/img/cards/nba/401937110.jpg?v=ghst2nf" />
   </channel>
-  <channel id="od_espn-401937111_s1">
-    <display-name lang="id">⏳ 07:30 [S1] Miami Heat vs Cleveland Cavaliers</display-name>
-    <display-name>⏳ 07:30 [S1] Miami Heat vs Cleveland Cavaliers</display-name>
-    <icon src="https://damitv.st/img/cards/nba/401937111.jpg?v=ghst2nf" />
-  </channel>
-  <channel id="od_espn-401937111_s2">
-    <display-name lang="id">⏳ 07:30 [S2] Miami Heat vs Cleveland Cavaliers</display-name>
-    <display-name>⏳ 07:30 [S2] Miami Heat vs Cleveland Cavaliers</display-name>
-    <icon src="https://damitv.st/img/cards/nba/401937111.jpg?v=ghst2nf" />
-  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -475,7 +480,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261211015230 +0700" stop="20261212035230 +0700" channel="xr3ed-telegram">
+  <programme start="20261211015815 +0700" stop="20261212035815 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -483,7 +488,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261211015230 +0700" stop="20261212035230 +0700" channel="xr3ed-coffee">
+  <programme start="20261211015815 +0700" stop="20261212035815 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -509,7 +514,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Sociedad vs Torreense
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/w8tb1aeBfVZIj9tZXf7eZg_96x96.png" />
   </programme>
@@ -520,7 +525,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Sociedad vs Torreense
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Beesport - Stan Sport AU Event 3</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/w8tb1aeBfVZIj9tZXf7eZg_96x96.png" />
   </programme>
@@ -542,7 +547,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Milan vs Sunderland
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 4</desc>
+📡 Jalur: [S2] - Beesport - TNT Sport 4 SD</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_96x96.png" />
   </programme>
@@ -553,7 +558,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Bayer Leverkusen vs Besiktas
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/0zIcXiwD_JGY482DFC28Lw_96x96.png" />
   </programme>
@@ -564,7 +569,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Bayer Leverkusen vs Besiktas
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 1 BU</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/0zIcXiwD_JGY482DFC28Lw_96x96.png" />
   </programme>
@@ -707,7 +712,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sint-Truiden vs Ajax
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Beesport - Stan Sport AU Event 7</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/5YhowmjDs8_JqLghyFF-VQ_96x96.png" />
   </programme>
@@ -740,7 +745,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Mjallby vs Paphos
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Beesport - Stan Sport AU Event 4</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/ef32cdbcd95678cf655b72212e816117.png" />
+  </programme>
+  <programme start="20261211030000 +0700" stop="20261211063000 +0700" channel="kltra_2454f1e4-2407-4dce-9240-1277d31f634b_s2">
+    <title lang="id">UECL • LIVE</title>
+    <title>UECL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: UEFA Conference League
+⚔️ Pertandingan: Mjallby vs Paphos
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S2] - Beesport - Stan Sport AU Event 4</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/ef32cdbcd95678cf655b72212e816117.png" />
   </programme>
@@ -762,7 +778,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Hearts vs Borac Banja Luka
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/sVo6iNQioY4ATlAkwoDbUA_96x96.png" />
   </programme>
@@ -872,7 +888,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Leicester City FC vs Sheffield Wednesday
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Beesport - Sky Sports Football</desc>
+📡 Jalur: [S2] - Beesport - Sky Sports Main Event</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/f964dcfebc5e91f828aef0e195141bfd.png" />
   </programme>
@@ -1008,6 +1024,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e379a0579bbacbaa547b565c41044664.png" />
   </programme>
+  <programme start="20261211040000 +0700" stop="20261211073000 +0700" channel="kltra_57863a6b-0e41-4927-9b07-6162915_s1">
+    <title lang="id">Chilean Cup • Kickoff 04:00 WIB</title>
+    <title>Chilean Cup • Kickoff 04:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Chilean Cup
+⚔️ Pertandingan: Colo Colo vs O Higgins
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 04:00 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/e156ec7a1d1fdd030c21ca41f1fbeec3.png" />
+  </programme>
   <programme start="20261211040000 +0700" stop="20261211073000 +0700" channel="kltra_18a84642-5291-4177-9583-6162923_s1">
     <title lang="id">Chilean Cup • Kickoff 04:00 WIB</title>
     <title>Chilean Cup • Kickoff 04:00 WIB</title>
@@ -1015,7 +1042,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Universidad de Chile vs Coquimbo Unido
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 04:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/d0e9e8036e719ef3ecedee8eb70db5f1.png" />
+  </programme>
+  <programme start="20261211040000 +0700" stop="20261211073000 +0700" channel="kltra_18a84642-5291-4177-9583-6162923_s2">
+    <title lang="id">Chilean Cup • Kickoff 04:00 WIB</title>
+    <title>Chilean Cup • Kickoff 04:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Chilean Cup
+⚔️ Pertandingan: Universidad de Chile vs Coquimbo Unido
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 04:00 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/d0e9e8036e719ef3ecedee8eb70db5f1.png" />
   </programme>
@@ -1414,28 +1452,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nba/401937110.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261211073000 +0700" stop="20261211110000 +0700" channel="od_espn-401937111_s1">
-    <title lang="id">NBA • Kickoff 07:30 WIB</title>
-    <title>NBA • Kickoff 07:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Miami Heat vs Cleveland Cavaliers
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nba/401937111.jpg?v=ghst2nf" />
-  </programme>
-  <programme start="20261211073000 +0700" stop="20261211110000 +0700" channel="od_espn-401937111_s2">
-    <title lang="id">NBA • Kickoff 07:30 WIB</title>
-    <title>NBA • Kickoff 07:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
-⚔️ Pertandingan: Miami Heat vs Cleveland Cavaliers
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nba/401937111.jpg?v=ghst2nf" />
   </programme>
   <programme start="20261211000000 +0700" stop="20261212000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
