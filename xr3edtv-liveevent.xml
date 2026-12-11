@@ -10,6 +10,16 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s1">
+    <display-name lang="id">🔴 [S1] New England Patriots vs Minnesota Vikings</display-name>
+    <display-name>🔴 [S1] New England Patriots vs Minnesota Vikings</display-name>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
+  </channel>
+  <channel id="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s2">
+    <display-name lang="id">🔴 [S2] New England Patriots vs Minnesota Vikings</display-name>
+    <display-name>🔴 [S2] New England Patriots vs Minnesota Vikings</display-name>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
+  </channel>
   <channel id="kltra_6b2c41f2-0be0-41f9-b5d2-b48710ac595e_s1">
     <display-name lang="id">🔴 [S1] Milwaukee Bucks vs Toronto Raptors</display-name>
     <display-name>🔴 [S1] Milwaukee Bucks vs Toronto Raptors</display-name>
@@ -190,16 +200,6 @@
     <display-name>🔴 [S2] Winnipeg Jets vs Chicago Blackhawks</display-name>
     <icon src="https://damitv.st/img/cards/nhl/401892901.jpg?v=spl2nf" />
   </channel>
-  <channel id="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s1">
-    <display-name lang="id">⏳ 08:15 [S1] New England Patriots vs Minnesota Vikings</display-name>
-    <display-name>⏳ 08:15 [S1] New England Patriots vs Minnesota Vikings</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
-  </channel>
-  <channel id="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s2">
-    <display-name lang="id">⏳ 08:15 [S2] New England Patriots vs Minnesota Vikings</display-name>
-    <display-name>⏳ 08:15 [S2] New England Patriots vs Minnesota Vikings</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
-  </channel>
   <channel id="od_espn-401937113_s1">
     <display-name lang="id">⏳ 09:00 [S1] Phoenix Suns vs Oklahoma City Thunder</display-name>
     <display-name>⏳ 09:00 [S1] Phoenix Suns vs Oklahoma City Thunder</display-name>
@@ -343,7 +343,7 @@
   <channel id="od_tsdb-2587118_s1">
     <display-name lang="id">⏳ 17:05 [S1] San-en NeoPhoenix vs Gunma Crane Thunders</display-name>
     <display-name>⏳ 17:05 [S1] San-en NeoPhoenix vs Gunma Crane Thunders</display-name>
-    <icon src="https://r2.thesportsdb.com/images/media/team/badge/bixolg1593415809.png" />
+    <icon src="https://damitv.st/img/cards/m/1dc54e293a60ff47.jpg?v=3nf.t4l" />
   </channel>
   <channel id="bs_perth-glory-vs-melbourne-city-202612111015_s1">
     <display-name lang="id">⏳ 17:15 [S1] Perth Glory vs Melbourne City</display-name>
@@ -400,6 +400,11 @@
     <display-name>⏳ 12/12 02:30 [S2] Hamburg SV vs Schalke 04</display-name>
     <icon src="https://damitv.st/img/cards/ger.1/401884704.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-el-E2026-159_s1">
+    <display-name lang="id">⏳ 12/12 02:45 [S1] Partizan Mozzart Bet Belgrade vs FC Barcelona</display-name>
+    <display-name>⏳ 12/12 02:45 [S1] Partizan Mozzart Bet Belgrade vs FC Barcelona</display-name>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-159.jpg" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -435,7 +440,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261211061135 +0700" stop="20261212081135 +0700" channel="xr3ed-telegram">
+  <programme start="20261211061643 +0700" stop="20261212081643 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -443,13 +448,35 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261211061135 +0700" stop="20261212081135 +0700" channel="xr3ed-coffee">
+  <programme start="20261211061643 +0700" stop="20261212081643 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261211081500 +0700" stop="20261211114500 +0700" channel="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s1">
+    <title lang="id">NFL • LIVE</title>
+    <title>NFL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NFL
+⚔️ Pertandingan: New England Patriots vs Minnesota Vikings
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:15 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
+  </programme>
+  <programme start="20261211081500 +0700" stop="20261211114500 +0700" channel="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s2">
+    <title lang="id">NFL • LIVE</title>
+    <title>NFL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NFL
+⚔️ Pertandingan: New England Patriots vs Minnesota Vikings
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:15 WIB
+📡 Jalur: [S2] - Server 2 (SD | Prime Video EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
   </programme>
   <programme start="20261211080000 +0700" stop="20261211113000 +0700" channel="kltra_6b2c41f2-0be0-41f9-b5d2-b48710ac595e_s1">
     <title lang="id">NBA • LIVE</title>
@@ -469,7 +496,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Milwaukee Bucks vs Toronto Raptors
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - HD AUTO</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Wd6xIEIXpfqg9EZC6PAepQ_96x96.png" />
   </programme>
@@ -502,7 +529,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Miami Heat vs Cleveland Cavaliers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 3 (HD | Away EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/0nQXN6OF7wnLY3hJz8lZJQ_96x96.png" />
   </programme>
@@ -524,7 +551,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Brooklyn Nets vs New Orleans Pelicans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:30 WIB
-📡 Jalur: [S1] - Server 3 (HD | Away EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/booQJbi9Uew90gakPxUiVA_96x96.png" />
   </programme>
@@ -579,7 +606,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Orlando Magic vs Chicago Bulls
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD AUTO</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/p69oiJ4LDsvCJUDQ3wR9PQ_96x96.png" />
   </programme>
@@ -601,7 +628,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Washington Wizards vs Indiana Pacers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/NBkMJapxft4V5kvufec4Jg_96x96.png" />
   </programme>
@@ -623,7 +650,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Philadelphia 76ers vs Detroit Pistons
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/US6KILZue2D5766trEf0Mg_96x96.png" />
   </programme>
@@ -722,7 +749,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Ottawa Senators vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892896.jpg?v=spl2nf" />
   </programme>
@@ -733,7 +760,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Ottawa Senators vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892896.jpg?v=spl2nf" />
   </programme>
@@ -846,28 +873,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892901.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261211081500 +0700" stop="20261211114500 +0700" channel="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s1">
-    <title lang="id">NFL • Kickoff 08:15 WIB</title>
-    <title>NFL • Kickoff 08:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NFL
-⚔️ Pertandingan: New England Patriots vs Minnesota Vikings
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
-  </programme>
-  <programme start="20261211081500 +0700" stop="20261211114500 +0700" channel="kltra_f88f59a7-1de6-4d02-b4f4-aeffffbf1f1b_s2">
-    <title lang="id">NFL • Kickoff 08:15 WIB</title>
-    <title>NFL • Kickoff 08:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NFL
-⚔️ Pertandingan: New England Patriots vs Minnesota Vikings
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:15 WIB
-📡 Jalur: [S2] - Server 2 (SD | Prime Video EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/TBundxbzC_MgPXOaQ-U73g_48x48.png" />
   </programme>
   <programme start="20261211090000 +0700" stop="20261211123000 +0700" channel="od_espn-401937113_s1">
     <title lang="id">NBA • Kickoff 09:00 WIB</title>
@@ -1186,7 +1191,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⏰ Kickoff: 17:05 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://r2.thesportsdb.com/images/media/team/badge/bixolg1593415809.png" />
+    <icon src="https://damitv.st/img/cards/m/1dc54e293a60ff47.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261211171500 +0700" stop="20261211204500 +0700" channel="bs_perth-glory-vs-melbourne-city-202612111015_s1">
     <title lang="id">A League • Kickoff 17:15 WIB</title>
@@ -1308,6 +1313,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Bundesliga EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ger.1/401884704.jpg?v=3nf" />
+  </programme>
+  <programme start="20261212024500 +0700" stop="20261212061500 +0700" channel="od_mm-el-E2026-159_s1">
+    <title lang="id">EuroLeague • Kickoff 02:45 WIB</title>
+    <title>EuroLeague • Kickoff 02:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: EuroLeague
+⚔️ Pertandingan: Partizan Mozzart Bet Belgrade vs FC Barcelona
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-159.jpg" />
   </programme>
   <programme start="20261211000000 +0700" stop="20261212000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
