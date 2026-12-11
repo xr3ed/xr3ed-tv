@@ -15,6 +15,11 @@
     <display-name>🔴 [S1] Boxing Tyson Fury vs Anthony Joshua</display-name>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/qoy0ej1796608607.jpg/preview" />
   </channel>
+  <channel id="od_tsdb-2610091_s2">
+    <display-name lang="id">🔴 [S2] Boxing Tyson Fury vs Anthony Joshua</display-name>
+    <display-name>🔴 [S2] Boxing Tyson Fury vs Anthony Joshua</display-name>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/qoy0ej1796608607.jpg/preview" />
+  </channel>
   <channel id="kltra_0d07677d-8fb8-45be-be41-6205478_s1">
     <display-name lang="id">🔴 [S1] IA Central Cordoba vs Argentino Junin</display-name>
     <display-name>🔴 [S1] IA Central Cordoba vs Argentino Junin</display-name>
@@ -225,6 +230,11 @@
     <display-name>⏳ 18:30 [S1] Hertha BSC vs SV Darmstadt 98</display-name>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/159.png" />
   </channel>
+  <channel id="bs_holstein-kiel-vs-hannover-96-202612121200_s1">
+    <display-name lang="id">⏳ 18:30 [S1] Holstein Kiel vs Hannover 96</display-name>
+    <display-name>⏳ 18:30 [S1] Holstein Kiel vs Hannover 96</display-name>
+    <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/191.png" />
+  </channel>
   <channel id="bs_eintracht-braunschweig-vs-karlsruher-sc-202612121200_s1">
     <display-name lang="id">⏳ 18:30 [S1] Eintracht Braunschweig vs Karlsruher SC</display-name>
     <display-name>⏳ 18:30 [S1] Eintracht Braunschweig vs Karlsruher SC</display-name>
@@ -239,11 +249,6 @@
     <display-name lang="id">⏳ 18:45 [S2] Nottingham Forest W vs Sunderland W</display-name>
     <display-name>⏳ 18:45 [S2] Nottingham Forest W vs Sunderland W</display-name>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/15450.png" />
-  </channel>
-  <channel id="bs_chelsea-w-vs-london-city-lionesses-202612131330_s1">
-    <display-name lang="id">⏳ 19:15 [S1] Chelsea W vs London City Lionesses</display-name>
-    <display-name>⏳ 19:15 [S1] Chelsea W vs London City Lionesses</display-name>
-    <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/1853.png" />
   </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
@@ -280,7 +285,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261212042806 +0700" stop="20261213062806 +0700" channel="xr3ed-telegram">
+  <programme start="20261212043303 +0700" stop="20261213063303 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +293,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212042806 +0700" stop="20261213062806 +0700" channel="xr3ed-coffee">
+  <programme start="20261212043303 +0700" stop="20261213063303 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -296,14 +301,25 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261212030000 +0700" stop="20261212063000 +0700" channel="od_tsdb-2610091_s1">
+  <programme start="20261212030000 +0700" stop="20261212100303 +0700" channel="od_tsdb-2610091_s1">
     <title lang="id">Tinju • LIVE</title>
     <title>Tinju • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Boxing
 ⚔️ Pertandingan: Boxing Tyson Fury vs Anthony Joshua
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | Netflix EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/qoy0ej1796608607.jpg/preview" />
+  </programme>
+  <programme start="20261212030000 +0700" stop="20261212100303 +0700" channel="od_tsdb-2610091_s2">
+    <title lang="id">Tinju • LIVE</title>
+    <title>Tinju • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Boxing
+⚔️ Pertandingan: Boxing Tyson Fury vs Anthony Joshua
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | Netflix EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/qoy0ej1796608607.jpg/preview" />
   </programme>
@@ -633,7 +649,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Central Coast Mariners vs Brisbane Roar
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 12:30 WIB
-📡 Jalur: [S1] - Beesport - TNT Sports 2</desc>
+📡 Jalur: [S1] - Beesport - TNT Sports 2 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/941.png" />
   </programme>
@@ -644,7 +660,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Central Coast Mariners vs Brisbane Roar
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 12:30 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/941.png" />
   </programme>
@@ -699,7 +715,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Melbourne Victory vs Newcastle Jets
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 15:10 WIB
-📡 Jalur: [S1] - Beesport - TNT Sports 2</desc>
+📡 Jalur: [S1] - Beesport - TNT Sports 2 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/944.png" />
   </programme>
@@ -710,7 +726,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Melbourne Victory vs Newcastle Jets
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 15:10 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/944.png" />
   </programme>
@@ -769,6 +785,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/159.png" />
   </programme>
+  <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="bs_holstein-kiel-vs-hannover-96-202612121200_s1">
+    <title lang="id">2. Bundesliga • Kickoff 18:30 WIB</title>
+    <title>2. Bundesliga • Kickoff 18:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: 2. Bundesliga
+⚔️ Pertandingan: Holstein Kiel vs Hannover 96
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 18:30 WIB
+📡 Jalur: [S1] - Beesport - Sky Bundesliga 4</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/191.png" />
+  </programme>
   <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="bs_eintracht-braunschweig-vs-karlsruher-sc-202612121200_s1">
     <title lang="id">2. Bundesliga • Kickoff 18:30 WIB</title>
     <title>2. Bundesliga • Kickoff 18:30 WIB</title>
@@ -787,7 +814,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nottingham Forest W vs Sunderland W
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 18:45 WIB
-📡 Jalur: [S1] - Beesport - TNT Sports 1</desc>
+📡 Jalur: [S1] - Beesport - TNT Sports 1 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/15450.png" />
   </programme>
@@ -798,20 +825,9 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nottingham Forest W vs Sunderland W
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 18:45 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 1 BU</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 1</desc>
     <category lang="id">Sports</category>
     <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/15450.png" />
-  </programme>
-  <programme start="20261212191500 +0700" stop="20261212224500 +0700" channel="bs_chelsea-w-vs-london-city-lionesses-202612131330_s1">
-    <title lang="id">FA WSL • Kickoff 19:15 WIB</title>
-    <title>FA WSL • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: FA WSL
-⚔️ Pertandingan: Chelsea W vs London City Lionesses
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: [S1] - Beesport - BBC 1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://i0.wp.com/static.cdnpro.sbs//football/teams/1853.png" />
   </programme>
   <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
