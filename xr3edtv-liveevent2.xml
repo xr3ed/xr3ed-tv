@@ -35,6 +35,11 @@
     <display-name>⏳ 19:00 Persikad Depok vs PSMS Medan</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a36641b5f6ff28215aaf1b56f2d385e1.png!w80" />
   </channel>
+  <channel id="rbtv-4445444">
+    <display-name lang="id">🔴 Adelaide United vs Macarthur FC</display-name>
+    <display-name>🔴 Adelaide United vs Macarthur FC</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png!w80" />
+  </channel>
   <channel id="rbtv-4515469">
     <display-name lang="id">🔴 WS Wanderers W vs Newcastle W</display-name>
     <display-name>🔴 WS Wanderers W vs Newcastle W</display-name>
@@ -90,11 +95,6 @@
     <display-name>🔴 KEL vs JOH</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <channel id="rbtv-2300794">
-    <display-name lang="id">🔴 Blaze vs Orions</display-name>
-    <display-name>🔴 Blaze vs Orions</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/baseball.png" />
-  </channel>
   <channel id="rbtv-2301594">
     <display-name lang="id">🔴 New Zealand vs Australia</display-name>
     <display-name>🔴 New Zealand vs Australia</display-name>
@@ -119,11 +119,6 @@
     <display-name lang="id">🔴 Grp Stage vs Crt 1</display-name>
     <display-name>🔴 Grp Stage vs Crt 1</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
-  </channel>
-  <channel id="rbtv-4445444">
-    <display-name lang="id">⏳ 15:40 Adelaide United vs Macarthur FC</display-name>
-    <display-name>⏳ 15:40 Adelaide United vs Macarthur FC</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png!w80" />
   </channel>
   <channel id="rbtv-2301603">
     <display-name lang="id">⏳ 15:50 Group Stage R.3 WS (C.2)</display-name>
@@ -240,7 +235,12 @@
     <display-name>⏳ 17:15 Kyoto vs Kobe Stokes</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/706def05df715f6e1a0c2e8e3cfcdc33.png!w80" />
   </channel>
-  <programme start="20261211133640 +0700" stop="20261212153640 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2301604">
+    <display-name lang="id">⏳ 17:30 Group Stage R.3 MS (C.1)</display-name>
+    <display-name>⏳ 17:30 Group Stage R.3 MS (C.1)</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
+  </channel>
+  <programme start="20261211134142 +0700" stop="20261212154142 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -248,7 +248,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261211133640 +0700" stop="20261212153640 +0700" channel="xr3ed-coffee">
+  <programme start="20261211134142 +0700" stop="20261212154142 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -310,6 +310,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a36641b5f6ff28215aaf1b56f2d385e1.png!w80" />
+  </programme>
+  <programme start="20261211154000 +0700" stop="20261211191000 +0700" channel="rbtv-4445444">
+    <title lang="id">A-League Australia • LIVE</title>
+    <title>A-League Australia • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: A-League Australia (Sepak Bola)
+⚽ Pertandingan: Adelaide United vs Macarthur FC
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 15:40 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png!w80" />
   </programme>
   <programme start="20261211150000 +0700" stop="20261211183000 +0700" channel="rbtv-4515469">
     <title lang="id">W-League • LIVE</title>
@@ -432,17 +443,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261211130000 +0700" stop="20261211163000 +0700" channel="rbtv-2300794">
-    <title lang="id">Japan Winter League • LIVE</title>
-    <title>Japan Winter League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Japan Winter League (Bisbol)
-⚽ Pertandingan: Blaze vs Orions
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 13:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Bisbol</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/baseball.png" />
-  </programme>
   <programme start="20261211121309 +0700" stop="20261211154309 +0700" channel="rbtv-2301594">
     <title lang="id">Test Cricket • LIVE</title>
     <title>Test Cricket • LIVE</title>
@@ -454,7 +454,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </programme>
-  <programme start="20261211120000 +0700" stop="20261211190640 +0700" channel="rbtv-2301591">
+  <programme start="20261211120000 +0700" stop="20261211191142 +0700" channel="rbtv-2301591">
     <title lang="id">2026 ACC Women's U19 Asia Cup • LIVE</title>
     <title>2026 ACC Women's U19 Asia Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: 2026 ACC Women's U19 Asia Cup (Kriket)
@@ -465,7 +465,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </programme>
-  <programme start="20261211105000 +0700" stop="20261211190640 +0700" channel="rbtv-1981188">
+  <programme start="20261211105000 +0700" stop="20261211191142 +0700" channel="rbtv-1981188">
     <title lang="id">WTT Finals Hong Kong 2026 • LIVE</title>
     <title>WTT Finals Hong Kong 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: WTT Finals Hong Kong 2026 (Golf)
@@ -476,7 +476,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261211093000 +0700" stop="20261211190640 +0700" channel="rbtv-1981190">
+  <programme start="20261211093000 +0700" stop="20261211191142 +0700" channel="rbtv-1981190">
     <title lang="id">2026 CLPG Tour Guangdong Women's Open Final Round • LIVE</title>
     <title>2026 CLPG Tour Guangdong Women's Open Final Round • LIVE</title>
     <desc lang="id">🏆 Kompetisi: 2026 CLPG Tour Guangdong Women's Open Final Round (Golf)
@@ -487,7 +487,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261211083000 +0700" stop="20261211190640 +0700" channel="rbtv-2300786">
+  <programme start="20261211083000 +0700" stop="20261211191142 +0700" channel="rbtv-2300786">
     <title lang="id">BWF World Tour • LIVE</title>
     <title>BWF World Tour • LIVE</title>
     <desc lang="id">🏆 Kompetisi: BWF World Tour (Bulutangkis)
@@ -497,17 +497,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Bulutangkis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
-  </programme>
-  <programme start="20261211154000 +0700" stop="20261211191000 +0700" channel="rbtv-4445444">
-    <title lang="id">A-League Australia • Kickoff 15:40 WIB</title>
-    <title>A-League Australia • Kickoff 15:40 WIB</title>
-    <desc lang="id">🏆 Kompetisi: A-League Australia (Sepak Bola)
-⚽ Pertandingan: Adelaide United vs Macarthur FC
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:40 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png!w80" />
   </programme>
   <programme start="20261211155000 +0700" stop="20261211192000 +0700" channel="rbtv-2301603">
     <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 15:50 WIB</title>
@@ -761,5 +750,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/706def05df715f6e1a0c2e8e3cfcdc33.png!w80" />
+  </programme>
+  <programme start="20261211173000 +0700" stop="20261211210000 +0700" channel="rbtv-2301604">
+    <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 17:30 WIB</title>
+    <title>HSBC BWF World Tour Finals 2026 • Kickoff 17:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026 (Bulutangkis)
+⚽ Pertandingan: Group Stage R.3 MS (C.1)
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 17:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Bulutangkis</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
   </programme>
 </tv>
