@@ -66,8 +66,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/2c7ad9f76edb44c59e3feb55914aff8c.png!w80" />
   </channel>
   <channel id="rbtv-2297192">
-    <display-name lang="id">🔴 Charlotte Hornets vs New York Knicks</display-name>
-    <display-name>🔴 Charlotte Hornets vs New York Knicks</display-name>
+    <display-name lang="id">🔴 [S1] Charlotte Hornets vs New York Knicks</display-name>
+    <display-name>🔴 [S1] Charlotte Hornets vs New York Knicks</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80" />
   </channel>
   <channel id="rbtv-2297193">
@@ -160,11 +160,6 @@
     <display-name>🔴 Dartmouth Big Green vs Stonehill Skyhawks</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/5abf33ec9be9db461d8df6d40b1be226.png!w80" />
   </channel>
-  <channel id="rbtv-2297451">
-    <display-name lang="id">🔴 Osasco W vs NEC Red Rockets W</display-name>
-    <display-name>🔴 Osasco W vs NEC Red Rockets W</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/33e25757cc6114129a5cb0bcf6c905e9.png!w80" />
-  </channel>
   <channel id="rbtv-2297179">
     <display-name lang="id">🔴 Osasco Basket vs Caxias do Sul</display-name>
     <display-name>🔴 Osasco Basket vs Caxias do Sul</display-name>
@@ -199,11 +194,6 @@
     <display-name lang="id">🔴 America's Day At the Races</display-name>
     <display-name>🔴 America's Day At the Races</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </channel>
-  <channel id="rbtv-2297197">
-    <display-name lang="id">⏳ 07:10 Penarol Uruguay vs Minas</display-name>
-    <display-name>⏳ 07:10 Penarol Uruguay vs Minas</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/9c95d0a10fc3b5d6dda1e26b4945681e.png!w80" />
   </channel>
   <channel id="rbtv-4539025">
     <display-name lang="id">⏳ 07:15 Voorwaarts T vs SV Transvaal</display-name>
@@ -295,7 +285,12 @@
     <display-name>⏳ 08:15 New England Patriots vs Minnesota Vikings</display-name>
     <icon src="https://logos1.tcrbg61levl.cfd/linlogo/res/image/data/jyHwhqjC-Yo1QgCpL.png" />
   </channel>
-  <programme start="20261211050644 +0700" stop="20261212070644 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-4538752">
+    <display-name lang="id">⏳ 08:30 FC Motagua vs CD Marathon</display-name>
+    <display-name>⏳ 08:30 FC Motagua vs CD Marathon</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/8e1e189812b7c939bcbeb55a07ef6a2e.png!w80" />
+  </channel>
+  <programme start="20261211051135 +0700" stop="20261212071135 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -303,7 +298,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261211050644 +0700" stop="20261212070644 +0700" channel="xr3ed-coffee">
+  <programme start="20261211051135 +0700" stop="20261212071135 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -439,7 +434,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Charlotte Hornets vs New York Knicks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 3 Server (Auto-Failover)</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80" />
   </programme>
@@ -641,17 +636,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Hoki Es</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/5abf33ec9be9db461d8df6d40b1be226.png!w80" />
   </programme>
-  <programme start="20261211063000 +0700" stop="20261211100000 +0700" channel="rbtv-2297451">
-    <title lang="id">Club World Championship Women • LIVE</title>
-    <title>Club World Championship Women • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Club World Championship Women (Voli)
-⚽ Pertandingan: Osasco W vs NEC Red Rockets W
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 06:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Voli</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/33e25757cc6114129a5cb0bcf6c905e9.png!w80" />
-  </programme>
   <programme start="20261211060000 +0700" stop="20261211093000 +0700" channel="rbtv-2297179">
     <title lang="id">NBB • LIVE</title>
     <title>NBB • LIVE</title>
@@ -707,7 +691,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/7d619bfe3fb1253d0c110fe070ce5a57.png!w80" />
   </programme>
-  <programme start="20261211013000 +0700" stop="20261211103644 +0700" channel="rbtv-2299175">
+  <programme start="20261211013000 +0700" stop="20261211104135 +0700" channel="rbtv-2299175">
     <title lang="id">Goldstar Promotions • LIVE</title>
     <title>Goldstar Promotions • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Goldstar Promotions (Fighting)
@@ -718,7 +702,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261211000000 +0700" stop="20261211103644 +0700" channel="rbtv-1981171">
+  <programme start="20261211000000 +0700" stop="20261211104135 +0700" channel="rbtv-1981171">
     <title lang="id">Horse Racing • LIVE</title>
     <title>Horse Racing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Horse Racing (Golf)
@@ -728,17 +712,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </programme>
-  <programme start="20261211071000 +0700" stop="20261211104000 +0700" channel="rbtv-2297197">
-    <title lang="id">Champions League Americas • Kickoff 07:10 WIB</title>
-    <title>Champions League Americas • Kickoff 07:10 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Champions League Americas (Basket)
-⚽ Pertandingan: Penarol Uruguay vs Minas
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:10 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/9c95d0a10fc3b5d6dda1e26b4945681e.png!w80" />
   </programme>
   <programme start="20261211071500 +0700" stop="20261211104500 +0700" channel="rbtv-4539025">
     <title lang="id">Suriname Major League • Kickoff 07:15 WIB</title>
@@ -937,5 +910,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Am.Football</category>
     <icon src="https://logos1.tcrbg61levl.cfd/linlogo/res/image/data/jyHwhqjC-Yo1QgCpL.png" />
+  </programme>
+  <programme start="20261211083000 +0700" stop="20261211120000 +0700" channel="rbtv-4538752">
+    <title lang="id">Liga Nacional • Kickoff 08:30 WIB</title>
+    <title>Liga Nacional • Kickoff 08:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Nacional (Sepak Bola)
+⚽ Pertandingan: FC Motagua vs CD Marathon
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 08:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/8e1e189812b7c939bcbeb55a07ef6a2e.png!w80" />
   </programme>
 </tv>
