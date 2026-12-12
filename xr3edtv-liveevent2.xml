@@ -245,6 +245,11 @@
     <display-name>🔴 World Darts Championship vs Day 2 Session 2</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
+  <channel id="rbtv-1981224">
+    <display-name lang="id">🔴 Ski Slopestyle: Breckenridge</display-name>
+    <display-name>🔴 Ski Slopestyle: Breckenridge</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </channel>
   <channel id="rbtv-2298194">
     <display-name lang="id">🔴 Michigan State vs Merrimack Warriors</display-name>
     <display-name>🔴 Michigan State vs Merrimack Warriors</display-name>
@@ -450,11 +455,6 @@
     <display-name>🔴 Georgetown vs UNC-Chapel Hill</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/d2c2f60092cd47ed8d2065971a3eb494.png!w80" />
   </channel>
-  <channel id="rbtv-2299522">
-    <display-name lang="id">🔴 BC Steaua Bucuresti vs CSM Oradea</display-name>
-    <display-name>🔴 BC Steaua Bucuresti vs CSM Oradea</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/f2b2c096592d550793c1910cee63c42f.jpg!w80" />
-  </channel>
   <channel id="rbtv-2301549">
     <display-name lang="id">🔴 C.B. Starlabs Morón vs Jaén Paraíso Interior</display-name>
     <display-name>🔴 C.B. Starlabs Morón vs Jaén Paraíso Interior</display-name>
@@ -463,11 +463,6 @@
   <channel id="rbtv-2301550">
     <display-name lang="id">🔴 TQ-CB Prat vs LOBE Tu Provincia Huesca La Magia</display-name>
     <display-name>🔴 TQ-CB Prat vs LOBE Tu Provincia Huesca La Magia</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
-  </channel>
-  <channel id="rbtv-2301551">
-    <display-name lang="id">🔴 SMARTLOG OINTXE vs DISHELEC 65 VILADECANS</display-name>
-    <display-name>🔴 SMARTLOG OINTXE vs DISHELEC 65 VILADECANS</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </channel>
   <channel id="rbtv-2301564">
@@ -489,6 +484,11 @@
     <display-name lang="id">🔴 Kromah vs Plazibat: Prelims</display-name>
     <display-name>🔴 Kromah vs Plazibat: Prelims</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
+  </channel>
+  <channel id="rbtv-2301551">
+    <display-name lang="id">🔴 SMARTLOG OINTXE vs DISHELEC 65 VILADECANS</display-name>
+    <display-name>🔴 SMARTLOG OINTXE vs DISHELEC 65 VILADECANS</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </channel>
   <channel id="rbtv-2301590">
     <display-name lang="id">🔴 Race 2, Bahrain</display-name>
@@ -530,7 +530,7 @@
     <display-name>🔴 India vs South Africa</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </channel>
-  <programme start="20261213000323 +0700" stop="20261214020323 +0700" channel="xr3ed-telegram">
+  <programme start="20261213000818 +0700" stop="20261214020818 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -538,7 +538,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213000323 +0700" stop="20261214020323 +0700" channel="xr3ed-coffee">
+  <programme start="20261213000818 +0700" stop="20261214020818 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -1063,6 +1063,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
+  <programme start="20261213020000 +0700" stop="20261213053000 +0700" channel="rbtv-1981224">
+    <title lang="id">Alpine Skiing • LIVE</title>
+    <title>Alpine Skiing • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Alpine Skiing (Golf)
+⚽ Pertandingan: Ski Slopestyle: Breckenridge
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 02:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Golf</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </programme>
   <programme start="20261213020000 +0700" stop="20261213053000 +0700" channel="rbtv-2298194">
     <title lang="id">NCAA • LIVE</title>
     <title>NCAA • LIVE</title>
@@ -1514,17 +1525,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/d2c2f60092cd47ed8d2065971a3eb494.png!w80" />
   </programme>
-  <programme start="20261213000000 +0700" stop="20261213033000 +0700" channel="rbtv-2299522">
-    <title lang="id">Liga Nationala de Baschet Masculin • LIVE</title>
-    <title>Liga Nationala de Baschet Masculin • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Nationala de Baschet Masculin (Basket)
-⚽ Pertandingan: BC Steaua Bucuresti vs CSM Oradea
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/f2b2c096592d550793c1910cee63c42f.jpg!w80" />
-  </programme>
   <programme start="20261213000000 +0700" stop="20261213033000 +0700" channel="rbtv-2301549">
     <title lang="id">Segunda FEB 2026/27 • LIVE</title>
     <title>Segunda FEB 2026/27 • LIVE</title>
@@ -1541,17 +1541,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <title>Segunda FEB 2026/27 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Segunda FEB 2026/27 (Basket)
 ⚽ Pertandingan: TQ-CB Prat vs LOBE Tu Provincia Huesca La Magia
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
-  </programme>
-  <programme start="20261213000000 +0700" stop="20261213033000 +0700" channel="rbtv-2301551">
-    <title lang="id">L.F.-2 2026/27 • LIVE</title>
-    <title>L.F.-2 2026/27 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: L.F.-2 2026/27 (Basket)
-⚽ Pertandingan: SMARTLOG OINTXE vs DISHELEC 65 VILADECANS
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
 📡 Jalur: Server 1</desc>
@@ -1602,6 +1591,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
+  <programme start="20261213000000 +0700" stop="20261213033000 +0700" channel="rbtv-2301551">
+    <title lang="id">L.F.-2 2026/27 • LIVE</title>
+    <title>L.F.-2 2026/27 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: L.F.-2 2026/27 (Basket)
+⚽ Pertandingan: SMARTLOG OINTXE vs DISHELEC 65 VILADECANS
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
+  </programme>
   <programme start="20261212233000 +0700" stop="20261213030000 +0700" channel="rbtv-2301590">
     <title lang="id">Ferrari Challenge • LIVE</title>
     <title>Ferrari Challenge • LIVE</title>
@@ -1646,7 +1646,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261212220000 +0700" stop="20261213053323 +0700" channel="rbtv-2301588">
+  <programme start="20261212220000 +0700" stop="20261213053818 +0700" channel="rbtv-2301588">
     <title lang="id">Premier Padel • LIVE</title>
     <title>Premier Padel • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Premier Padel (Tenis)
@@ -1657,7 +1657,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Tenis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/tennis.png" />
   </programme>
-  <programme start="20261212183000 +0700" stop="20261213053323 +0700" channel="rbtv-1981231">
+  <programme start="20261212183000 +0700" stop="20261213053818 +0700" channel="rbtv-1981231">
     <title lang="id">CelcomDigi STL 2026 GP NS • LIVE</title>
     <title>CelcomDigi STL 2026 GP NS • LIVE</title>
     <desc lang="id">🏆 Kompetisi: CelcomDigi STL 2026 GP NS (Golf)
@@ -1668,7 +1668,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261212160000 +0700" stop="20261213053323 +0700" channel="rbtv-2301606">
+  <programme start="20261212160000 +0700" stop="20261213053818 +0700" channel="rbtv-2301606">
     <title lang="id">BWF World Tour • LIVE</title>
     <title>BWF World Tour • LIVE</title>
     <desc lang="id">🏆 Kompetisi: BWF World Tour (Bulutangkis)
@@ -1679,7 +1679,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Bulutangkis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
   </programme>
-  <programme start="20261212150000 +0700" stop="20261213053323 +0700" channel="rbtv-2302017">
+  <programme start="20261212150000 +0700" stop="20261213053818 +0700" channel="rbtv-2302017">
     <title lang="id">Women's Test Cricket • LIVE</title>
     <title>Women's Test Cricket • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Women's Test Cricket (Kriket)
