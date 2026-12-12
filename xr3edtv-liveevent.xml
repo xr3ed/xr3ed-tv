@@ -60,6 +60,11 @@
     <display-name>🔴 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
   </channel>
+  <channel id="kltra_483c1e92-1424-4ec4-9657-6058697_s1">
+    <display-name lang="id">🔴 [S1] Ventforet Kofu vs Blaublitz Akita</display-name>
+    <display-name>🔴 [S1] Ventforet Kofu vs Blaublitz Akita</display-name>
+    <icon src="https://s.312977.com/data/22018075bd0fce82641cead1acefaf29.png" />
+  </channel>
   <channel id="kltra_8ac93821-3962-48de-89cd-6199188_s1">
     <display-name lang="id">🔴 [S1] Nagoya Diamond Dolphins vs Saga Ballooners</display-name>
     <display-name>🔴 [S1] Nagoya Diamond Dolphins vs Saga Ballooners</display-name>
@@ -89,11 +94,6 @@
     <display-name lang="id">🔴 [S1] Bendigo Spirit (W) vs Geelong United (W)</display-name>
     <display-name>🔴 [S1] Bendigo Spirit (W) vs Geelong United (W)</display-name>
     <icon src="https://s.312977.com/data/72e402929c89b3299fe13dafd86f536c.png" />
-  </channel>
-  <channel id="kltra_483c1e92-1424-4ec4-9657-6058697_s1">
-    <display-name lang="id">⏳ 11:30 [S1] Ventforet Kofu vs Blaublitz Akita</display-name>
-    <display-name>⏳ 11:30 [S1] Ventforet Kofu vs Blaublitz Akita</display-name>
-    <icon src="https://s.312977.com/data/22018075bd0fce82641cead1acefaf29.png" />
   </channel>
   <channel id="bs_canberra-united-w-vs-wellington-phoenix-w-202612120530_s1">
     <display-name lang="id">⏳ 12:30 [S1] Canberra United W vs Wellington Phoenix W</display-name>
@@ -270,7 +270,12 @@
     <display-name>⏳ 19:30 [S1] Csíkszereda Miercurea Ciuc vs Farul Constanța</display-name>
     <icon src="https://damitv.st/img/cards/m/58af43b06b542685.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261212092802 +0700" stop="20261213112802 +0700" channel="xr3ed-telegram">
+  <channel id="od_tsdb-2555480_s1">
+    <display-name lang="id">⏳ 19:30 [S1] ASIL Lysi vs Polemidion</display-name>
+    <display-name>⏳ 19:30 [S1] ASIL Lysi vs Polemidion</display-name>
+    <icon src="https://damitv.st/img/cards/m/262f33dc3cee51e5.jpg?v=3nf.t4l" />
+  </channel>
+  <programme start="20261212093303 +0700" stop="20261213113303 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -278,7 +283,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212092802 +0700" stop="20261213112802 +0700" channel="xr3ed-coffee">
+  <programme start="20261212093303 +0700" stop="20261213113303 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -385,7 +390,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/7293a8aa7029224f87f31da78c9a6ab8.png" />
   </programme>
-  <programme start="20261212042500 +0700" stop="20261212145802 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261212042500 +0700" stop="20261212150303 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -395,6 +400,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [Court 1] - Kltra - COURT 1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Badminton.png" />
+  </programme>
+  <programme start="20261212113000 +0700" stop="20261212150000 +0700" channel="kltra_483c1e92-1424-4ec4-9657-6058697_s1">
+    <title lang="id">Japanese Second Division • LIVE</title>
+    <title>Japanese Second Division • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Japanese Second Division
+⚔️ Pertandingan: Ventforet Kofu vs Blaublitz Akita
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 11:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/22018075bd0fce82641cead1acefaf29.png" />
   </programme>
   <programme start="20261212110500 +0700" stop="20261212143500 +0700" channel="kltra_8ac93821-3962-48de-89cd-6199188_s1">
     <title lang="id">Japan B. League Premier • LIVE</title>
@@ -461,17 +477,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/72e402929c89b3299fe13dafd86f536c.png" />
-  </programme>
-  <programme start="20261212113000 +0700" stop="20261212150000 +0700" channel="kltra_483c1e92-1424-4ec4-9657-6058697_s1">
-    <title lang="id">Japanese Second Division • Kickoff 11:30 WIB</title>
-    <title>Japanese Second Division • Kickoff 11:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Japanese Second Division
-⚔️ Pertandingan: Ventforet Kofu vs Blaublitz Akita
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 11:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/22018075bd0fce82641cead1acefaf29.png" />
   </programme>
   <programme start="20261212123000 +0700" stop="20261212160000 +0700" channel="bs_canberra-united-w-vs-wellington-phoenix-w-202612120530_s1">
     <title lang="id">A-League Women • Kickoff 12:30 WIB</title>
@@ -857,5 +862,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/58af43b06b542685.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261212193000 +0700" stop="20261212230000 +0700" channel="od_tsdb-2555480_s1">
+    <title lang="id">Cypriot Second Division • Kickoff 19:30 WIB</title>
+    <title>Cypriot Second Division • Kickoff 19:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Cypriot Second Division
+⚔️ Pertandingan: ASIL Lysi vs Polemidion
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/262f33dc3cee51e5.jpg?v=3nf.t4l" />
   </programme>
 </tv>
