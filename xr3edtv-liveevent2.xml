@@ -90,30 +90,10 @@
     <display-name>🔴 Nantes Women vs Lyon (W)</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/4cbd90d3090411b79d985960c371e55d.png!w80" />
   </channel>
-  <channel id="rbtv-4414102">
-    <display-name lang="id">🔴 Zulte Waregem vs Standard Liege</display-name>
-    <display-name>🔴 Zulte Waregem vs Standard Liege</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1818ea30e1a1e461dd571d54e19962a0.png!w80" />
-  </channel>
   <channel id="rbtv-4430899">
     <display-name lang="id">🔴 Stade Brestois 29 vs Troyes AC</display-name>
     <display-name>🔴 Stade Brestois 29 vs Troyes AC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e40b3120486c4355aac5561e8f9c0a1e.png!w80" />
-  </channel>
-  <channel id="rbtv-4430900">
-    <display-name lang="id">🔴 Le Havre vs Le Mans FC</display-name>
-    <display-name>🔴 Le Havre vs Le Mans FC</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e96f64865926408e834fa7ba11dcaf7d.png!w80" />
-  </channel>
-  <channel id="rbtv-4430903">
-    <display-name lang="id">🔴 Angers SCO vs RC Strasbourg</display-name>
-    <display-name>🔴 Angers SCO vs RC Strasbourg</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/78e28dea2dc74d2c94116589d17a0363.png!w80" />
-  </channel>
-  <channel id="rbtv-4441541">
-    <display-name lang="id">🔴 Como vs Bologna F.C. 1909</display-name>
-    <display-name>🔴 Como vs Bologna F.C. 1909</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1c6cbee0ec814ae9bd3748ecaadf2cd9.png!w80" />
   </channel>
   <channel id="rbtv-4539557">
     <display-name lang="id">🔴 O Parrulo Ferrol vs Jimbee Cartagena</display-name>
@@ -270,7 +250,12 @@
     <display-name>⏳ 05:00 MacEwan vs St. Lawrence Saints</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/5c4364a376cb6207f34d0759b8b3e48e.png!w80" />
   </channel>
-  <programme start="20261213023757 +0700" stop="20261214043757 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2301653">
+    <display-name lang="id">⏳ 05:00 FIGHT PASS PRELIMS</display-name>
+    <display-name>⏳ 05:00 FIGHT PASS PRELIMS</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
+  </channel>
+  <programme start="20261213024258 +0700" stop="20261214044258 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -278,7 +263,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213023757 +0700" stop="20261214043757 +0700" channel="xr3ed-coffee">
+  <programme start="20261213024258 +0700" stop="20261214044258 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -462,17 +447,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/4cbd90d3090411b79d985960c371e55d.png!w80" />
   </programme>
-  <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="rbtv-4414102">
-    <title lang="id">Liga Professional Belgia • LIVE</title>
-    <title>Liga Professional Belgia • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Professional Belgia (Sepak Bola)
-⚽ Pertandingan: Zulte Waregem vs Standard Liege
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1818ea30e1a1e461dd571d54e19962a0.png!w80" />
-  </programme>
   <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="rbtv-4430899">
     <title lang="id">Ligue 1 • LIVE</title>
     <title>Ligue 1 • LIVE</title>
@@ -483,39 +457,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e40b3120486c4355aac5561e8f9c0a1e.png!w80" />
-  </programme>
-  <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="rbtv-4430900">
-    <title lang="id">Ligue 1 • LIVE</title>
-    <title>Ligue 1 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Ligue 1 (Sepak Bola)
-⚽ Pertandingan: Le Havre vs Le Mans FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e96f64865926408e834fa7ba11dcaf7d.png!w80" />
-  </programme>
-  <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="rbtv-4430903">
-    <title lang="id">Ligue 1 • LIVE</title>
-    <title>Ligue 1 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Ligue 1 (Sepak Bola)
-⚽ Pertandingan: Angers SCO vs RC Strasbourg
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/78e28dea2dc74d2c94116589d17a0363.png!w80" />
-  </programme>
-  <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="rbtv-4441541">
-    <title lang="id">Serie A • LIVE</title>
-    <title>Serie A • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Serie A (Sepak Bola)
-⚽ Pertandingan: Como vs Bologna F.C. 1909
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1c6cbee0ec814ae9bd3748ecaadf2cd9.png!w80" />
   </programme>
   <programme start="20261213023000 +0700" stop="20261213060000 +0700" channel="rbtv-4539557">
     <title lang="id">Liga Prime Futsal • LIVE</title>
@@ -759,7 +700,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261213010000 +0700" stop="20261213080757 +0700" channel="rbtv-2302985">
+  <programme start="20261213010000 +0700" stop="20261213081258 +0700" channel="rbtv-2302985">
     <title lang="id">Next Gen ATP Finals Day 4 • LIVE</title>
     <title>Next Gen ATP Finals Day 4 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Next Gen ATP Finals Day 4 (Tenis)
@@ -770,7 +711,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Tenis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/tennis.png" />
   </programme>
-  <programme start="20261213004500 +0700" stop="20261213080757 +0700" channel="rbtv-2301553">
+  <programme start="20261213004500 +0700" stop="20261213081258 +0700" channel="rbtv-2301553">
     <title lang="id">L.F.-2 2026/27 • LIVE</title>
     <title>L.F.-2 2026/27 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: L.F.-2 2026/27 (Basket)
@@ -781,7 +722,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261213000000 +0700" stop="20261213080757 +0700" channel="rbtv-2301647">
+  <programme start="20261213000000 +0700" stop="20261213081258 +0700" channel="rbtv-2301647">
     <title lang="id">GLORY Collision 10 • LIVE</title>
     <title>GLORY Collision 10 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: GLORY Collision 10 (Fighting)
@@ -792,7 +733,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261212233000 +0700" stop="20261213080757 +0700" channel="rbtv-1981235">
+  <programme start="20261212233000 +0700" stop="20261213081258 +0700" channel="rbtv-1981235">
     <title lang="id">Horse Racing • LIVE</title>
     <title>Horse Racing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Horse Racing (Golf)
@@ -803,7 +744,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261212230000 +0700" stop="20261213080757 +0700" channel="rbtv-2301661">
+  <programme start="20261212230000 +0700" stop="20261213081258 +0700" channel="rbtv-2301661">
     <title lang="id">Professional Fighters League • LIVE</title>
     <title>Professional Fighters League • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Professional Fighters League (Fighting)
@@ -857,5 +798,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Hoki Es</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/5c4364a376cb6207f34d0759b8b3e48e.png!w80" />
+  </programme>
+  <programme start="20261213050000 +0700" stop="20261213083000 +0700" channel="rbtv-2301653">
+    <title lang="id">UFC 335 • Kickoff 05:00 WIB</title>
+    <title>UFC 335 • Kickoff 05:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: UFC 335 (Fighting)
+⚽ Pertandingan: FIGHT PASS PRELIMS
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 05:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Fighting</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
 </tv>
