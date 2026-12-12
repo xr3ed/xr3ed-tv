@@ -325,6 +325,11 @@
     <display-name>🔴 Man United vs Sunderland</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
   </channel>
+  <channel id="rbtv-2298267">
+    <display-name lang="id">🔴 Kolossos Rhodes vs Aris</display-name>
+    <display-name>🔴 Kolossos Rhodes vs Aris</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ebfc004251898b2be7a3e86146d8d748.png!w80" />
+  </channel>
   <channel id="rbtv-2298737">
     <display-name lang="id">🔴 Barkom vs Olsztyn</display-name>
     <display-name>🔴 Barkom vs Olsztyn</display-name>
@@ -334,11 +339,6 @@
     <display-name lang="id">🔴 Montenegro W vs Spanyol W</display-name>
     <display-name>🔴 Montenegro W vs Spanyol W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/38ebc303e610f6db24006e5ed5e26187.png!w80" />
-  </channel>
-  <channel id="rbtv-2298267">
-    <display-name lang="id">🔴 Kolossos Rhodes vs Aris</display-name>
-    <display-name>🔴 Kolossos Rhodes vs Aris</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ebfc004251898b2be7a3e86146d8d748.png!w80" />
   </channel>
   <channel id="rbtv-2298731">
     <display-name lang="id">🔴 Spor Toto vs Alanya Bld</display-name>
@@ -435,7 +435,7 @@
     <display-name>🔴 BYON World Grand Prix</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </channel>
-  <programme start="20261212191345 +0700" stop="20261213211345 +0700" channel="xr3ed-telegram">
+  <programme start="20261212191847 +0700" stop="20261213211847 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -443,7 +443,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212191345 +0700" stop="20261213211345 +0700" channel="xr3ed-coffee">
+  <programme start="20261212191847 +0700" stop="20261213211847 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -1144,6 +1144,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
   </programme>
+  <programme start="20261212210000 +0700" stop="20261213003000 +0700" channel="rbtv-2298267">
+    <title lang="id">Liga Bola Basket • LIVE</title>
+    <title>Liga Bola Basket • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Bola Basket (Basket)
+⚽ Pertandingan: Kolossos Rhodes vs Aris
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 21:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ebfc004251898b2be7a3e86146d8d748.png!w80" />
+  </programme>
   <programme start="20261212210000 +0700" stop="20261213003000 +0700" channel="rbtv-2298737">
     <title lang="id">PlusLiga • LIVE</title>
     <title>PlusLiga • LIVE</title>
@@ -1165,17 +1176,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Handball</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/38ebc303e610f6db24006e5ed5e26187.png!w80" />
-  </programme>
-  <programme start="20261212210000 +0700" stop="20261213003000 +0700" channel="rbtv-2298267">
-    <title lang="id">Liga Bola Basket • LIVE</title>
-    <title>Liga Bola Basket • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Bola Basket (Basket)
-⚽ Pertandingan: Kolossos Rhodes vs Aris
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ebfc004251898b2be7a3e86146d8d748.png!w80" />
   </programme>
   <programme start="20261212203000 +0700" stop="20261213000000 +0700" channel="rbtv-2298731">
     <title lang="id">Efeler Ligi • LIVE</title>
@@ -1320,7 +1320,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Bisbol</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/baseball.png" />
   </programme>
-  <programme start="20261212170000 +0700" stop="20261213004345 +0700" channel="rbtv-2301585">
+  <programme start="20261212170000 +0700" stop="20261213004847 +0700" channel="rbtv-2301585">
     <title lang="id">Premier Padel • LIVE</title>
     <title>Premier Padel • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Premier Padel (Tenis)
@@ -1331,7 +1331,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Tenis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/tennis.png" />
   </programme>
-  <programme start="20261212160000 +0700" stop="20261213004345 +0700" channel="rbtv-2301606">
+  <programme start="20261212160000 +0700" stop="20261213004847 +0700" channel="rbtv-2301606">
     <title lang="id">BWF World Tour • LIVE</title>
     <title>BWF World Tour • LIVE</title>
     <desc lang="id">🏆 Kompetisi: BWF World Tour (Bulutangkis)
@@ -1342,7 +1342,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Bulutangkis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/badminton.png" />
   </programme>
-  <programme start="20261212153000 +0700" stop="20261213004345 +0700" channel="rbtv-1981226">
+  <programme start="20261212153000 +0700" stop="20261213004847 +0700" channel="rbtv-1981226">
     <title lang="id">Afrasia Bank Mauritius Open Round 3 • LIVE</title>
     <title>Afrasia Bank Mauritius Open Round 3 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Afrasia Bank Mauritius Open Round 3 (Golf)
@@ -1353,7 +1353,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261212150000 +0700" stop="20261213004345 +0700" channel="rbtv-2302017">
+  <programme start="20261212150000 +0700" stop="20261213004847 +0700" channel="rbtv-2302017">
     <title lang="id">Women's Test Cricket • LIVE</title>
     <title>Women's Test Cricket • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Women's Test Cricket (Kriket)
@@ -1364,7 +1364,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </programme>
-  <programme start="20261212120000 +0700" stop="20261213004345 +0700" channel="rbtv-2302016">
+  <programme start="20261212120000 +0700" stop="20261213004847 +0700" channel="rbtv-2302016">
     <title lang="id">2026 ACC Women's U19 Asia Cup • LIVE</title>
     <title>2026 ACC Women's U19 Asia Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: 2026 ACC Women's U19 Asia Cup (Kriket)
@@ -1375,7 +1375,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </programme>
-  <programme start="20261212114500 +0700" stop="20261213004345 +0700" channel="rbtv-2302304">
+  <programme start="20261212114500 +0700" stop="20261213004847 +0700" channel="rbtv-2302304">
     <title lang="id">BYON World Grand Prix • LIVE</title>
     <title>BYON World Grand Prix • LIVE</title>
     <desc lang="id">🏆 Kompetisi: BYON World Grand Prix (Fighting)
