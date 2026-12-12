@@ -50,6 +50,11 @@
     <display-name>🔴 [S1] Boston Celtics vs San Antonio Spurs</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/GDJBo7eEF8EO5-kDHVpdqw_96x96.png" />
   </channel>
+  <channel id="od_mm-fight-ppv-33573_s1">
+    <display-name lang="id">🔴 [S1] WWE Friday Night Smackdown</display-name>
+    <display-name>🔴 [S1] WWE Friday Night Smackdown</display-name>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </channel>
   <channel id="kltra_99f9d53c-a5d4-41e1-95f6-6093672_s1">
     <display-name lang="id">🔴 [S1] Ferro Carril Oeste vs Minas Tenis Clube MG</display-name>
     <display-name>🔴 [S1] Ferro Carril Oeste vs Minas Tenis Clube MG</display-name>
@@ -110,22 +115,22 @@
     <display-name>⏳ 13:00 [S2] Central Coast Mariners FC vs Brisbane Roar FC</display-name>
     <icon src="https://damitv.st/img/cards/aus.1/401892125.jpg?v=3nf" />
   </channel>
-  <channel id="od_espn-401875322_s1">
+  <channel id="od_mm-au-nbl-401875322_s1">
     <display-name lang="id">⏳ 13:30 [S1] Cairns Taipans vs Brisbane Bullets</display-name>
     <display-name>⏳ 13:30 [S1] Cairns Taipans vs Brisbane Bullets</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875322.jpg?v=3nf" />
   </channel>
-  <channel id="od_espn-401875322_s2">
+  <channel id="od_mm-au-nbl-401875322_s2">
     <display-name lang="id">⏳ 13:30 [S2] Cairns Taipans vs Brisbane Bullets</display-name>
     <display-name>⏳ 13:30 [S2] Cairns Taipans vs Brisbane Bullets</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875322.jpg?v=3nf" />
   </channel>
-  <channel id="od_espn-401875316_s1">
+  <channel id="od_mm-au-nbl-401875316_s1">
     <display-name lang="id">⏳ 15:30 [S1] Melbourne United vs Tasmania JackJumpers</display-name>
     <display-name>⏳ 15:30 [S1] Melbourne United vs Tasmania JackJumpers</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875316.jpg?v=3nf" />
   </channel>
-  <channel id="od_espn-401875316_s2">
+  <channel id="od_mm-au-nbl-401875316_s2">
     <display-name lang="id">⏳ 15:30 [S2] Melbourne United vs Tasmania JackJumpers</display-name>
     <display-name>⏳ 15:30 [S2] Melbourne United vs Tasmania JackJumpers</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875316.jpg?v=3nf" />
@@ -260,7 +265,7 @@
     <display-name>⏳ 19:30 [S1] Csíkszereda Miercurea Ciuc vs Farul Constanța</display-name>
     <icon src="https://r2.thesportsdb.com/images/media/team/badge/cbjteh1730928843.png" />
   </channel>
-  <programme start="20261212064310 +0700" stop="20261213084310 +0700" channel="xr3ed-telegram">
+  <programme start="20261212064812 +0700" stop="20261213084812 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212064310 +0700" stop="20261213084310 +0700" channel="xr3ed-coffee">
+  <programme start="20261212064812 +0700" stop="20261213084812 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -364,6 +369,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/GDJBo7eEF8EO5-kDHVpdqw_96x96.png" />
   </programme>
+  <programme start="20261212080000 +0700" stop="20261212113000 +0700" channel="od_mm-fight-ppv-33573_s1">
+    <title lang="id">WWE • LIVE</title>
+    <title>WWE • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: WWE
+⚔️ Pertandingan: WWE Friday Night Smackdown
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </programme>
   <programme start="20261212071000 +0700" stop="20261212104000 +0700" channel="kltra_99f9d53c-a5d4-41e1-95f6-6093672_s1">
     <title lang="id">Basketball Champions League Americas • LIVE</title>
     <title>Basketball Champions League Americas • LIVE</title>
@@ -375,7 +391,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/9f4d3d237ad5eeac2c55743da1025c84.png" />
   </programme>
-  <programme start="20261212042500 +0700" stop="20261212121310 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261212042500 +0700" stop="20261212121812 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -496,10 +512,10 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/aus.1/401892125.jpg?v=3nf" />
   </programme>
-  <programme start="20261212133000 +0700" stop="20261212170000 +0700" channel="od_espn-401875322_s1">
-    <title lang="id">National Basketball League • Kickoff 13:30 WIB</title>
-    <title>National Basketball League • Kickoff 13:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
+  <programme start="20261212133000 +0700" stop="20261212170000 +0700" channel="od_mm-au-nbl-401875322_s1">
+    <title lang="id">NBL • Kickoff 13:30 WIB</title>
+    <title>NBL • Kickoff 13:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NBL
 ⚔️ Pertandingan: Cairns Taipans vs Brisbane Bullets
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 13:30 WIB
@@ -507,10 +523,10 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nbl/401875322.jpg?v=3nf" />
   </programme>
-  <programme start="20261212133000 +0700" stop="20261212170000 +0700" channel="od_espn-401875322_s2">
-    <title lang="id">National Basketball League • Kickoff 13:30 WIB</title>
-    <title>National Basketball League • Kickoff 13:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
+  <programme start="20261212133000 +0700" stop="20261212170000 +0700" channel="od_mm-au-nbl-401875322_s2">
+    <title lang="id">NBL • Kickoff 13:30 WIB</title>
+    <title>NBL • Kickoff 13:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NBL
 ⚔️ Pertandingan: Cairns Taipans vs Brisbane Bullets
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 13:30 WIB
@@ -518,10 +534,10 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nbl/401875322.jpg?v=3nf" />
   </programme>
-  <programme start="20261212153000 +0700" stop="20261212190000 +0700" channel="od_espn-401875316_s1">
-    <title lang="id">National Basketball League • Kickoff 15:30 WIB</title>
-    <title>National Basketball League • Kickoff 15:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
+  <programme start="20261212153000 +0700" stop="20261212190000 +0700" channel="od_mm-au-nbl-401875316_s1">
+    <title lang="id">NBL • Kickoff 15:30 WIB</title>
+    <title>NBL • Kickoff 15:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NBL
 ⚔️ Pertandingan: Melbourne United vs Tasmania JackJumpers
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 15:30 WIB
@@ -529,10 +545,10 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nbl/401875316.jpg?v=3nf" />
   </programme>
-  <programme start="20261212153000 +0700" stop="20261212190000 +0700" channel="od_espn-401875316_s2">
-    <title lang="id">National Basketball League • Kickoff 15:30 WIB</title>
-    <title>National Basketball League • Kickoff 15:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
+  <programme start="20261212153000 +0700" stop="20261212190000 +0700" channel="od_mm-au-nbl-401875316_s2">
+    <title lang="id">NBL • Kickoff 15:30 WIB</title>
+    <title>NBL • Kickoff 15:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NBL
 ⚔️ Pertandingan: Melbourne United vs Tasmania JackJumpers
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 15:30 WIB
