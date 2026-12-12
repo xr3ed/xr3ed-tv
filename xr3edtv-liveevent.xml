@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_13b8d676-12b6-483d-8184-e81a06dc6480_s1">
+    <display-name lang="id">🔴 [S1] Gil Vicente vs Sporting CP</display-name>
+    <display-name>🔴 [S1] Gil Vicente vs Sporting CP</display-name>
+    <icon src="https://tmssl.akamaized.net/images/wappen/head/2424.png?lm=1624283300" />
+  </channel>
   <channel id="kltra_41719240-ddda-4c57-8416-065bf83fe906_s1">
     <display-name lang="id">🔴 [S1] Real Betis vs Racing Santander</display-name>
     <display-name>🔴 [S1] Real Betis vs Racing Santander</display-name>
@@ -119,6 +124,11 @@
     <display-name lang="id">🔴 [S1] CB Breogan vs Real Madrid</display-name>
     <display-name>🔴 [S1] CB Breogan vs Real Madrid</display-name>
     <icon src="https://s.312977.com/data/50523d2ecf55d35c9558e947bc92586e.png" />
+  </channel>
+  <channel id="od_espn-401862844_s1">
+    <display-name lang="id">🔴 [S1] Army Black Knights vs Navy Midshipmen</display-name>
+    <display-name>🔴 [S1] Army Black Knights vs Navy Midshipmen</display-name>
+    <icon src="https://damitv.st/img/cards/college-football/401862844.jpg?v=nf2nf" />
   </channel>
   <channel id="kltra_a218d800-b301-4133-884d-6142275_s1">
     <display-name lang="id">🔴 [S1] SV Zulte Waregem vs Standard Liege</display-name>
@@ -455,7 +465,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261213012411 +0700" stop="20261214032411 +0700" channel="xr3ed-telegram">
+  <programme start="20261213012818 +0700" stop="20261214032818 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -463,13 +473,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213012411 +0700" stop="20261214032411 +0700" channel="xr3ed-coffee">
+  <programme start="20261213012818 +0700" stop="20261214032818 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261213025818 +0700" stop="20261213070000 +0700" channel="kltra_13b8d676-12b6-483d-8184-e81a06dc6480_s1">
+    <title lang="id">Primeira Liga • LIVE</title>
+    <title>Primeira Liga • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Primeira Liga
+⚔️ Pertandingan: Gil Vicente vs Sporting CP
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 02:58 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://tmssl.akamaized.net/images/wappen/head/2424.png?lm=1624283300" />
   </programme>
   <programme start="20261213030000 +0700" stop="20261213063000 +0700" channel="kltra_41719240-ddda-4c57-8416-065bf83fe906_s1">
     <title lang="id">LaLiga • LIVE</title>
@@ -712,6 +733,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/50523d2ecf55d35c9558e947bc92586e.png" />
+  </programme>
+  <programme start="20261213030000 +0700" stop="20261213063000 +0700" channel="od_espn-401862844_s1">
+    <title lang="id">NCAA-F • LIVE</title>
+    <title>NCAA-F • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NCAA - Football
+⚔️ Pertandingan: Army Black Knights vs Navy Midshipmen
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 03:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/college-football/401862844.jpg?v=nf2nf" />
   </programme>
   <programme start="20261213024500 +0700" stop="20261213061500 +0700" channel="kltra_a218d800-b301-4133-884d-6142275_s1">
     <title lang="id">Belgian Pro League • LIVE</title>
