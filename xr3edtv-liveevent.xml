@@ -145,20 +145,20 @@
     <display-name>🔴 [S2] Melbourne United vs Tasmania Jackjumpers</display-name>
     <icon src="https://s.312977.com/data/2bafdc01b88b479cf695243c58b41723.png" />
   </channel>
+  <channel id="kltra_228aa754-5d8c-4725-a8c4-6179859_s1">
+    <display-name lang="id">⏳ 18:30 [S1] Sukhothai FC vs Chiangrai United</display-name>
+    <display-name>⏳ 18:30 [S1] Sukhothai FC vs Chiangrai United</display-name>
+    <icon src="https://s.312977.com/data/1be6667b010a75a5397754d3bd01f5a9.png" />
+  </channel>
+  <channel id="kltra_228aa754-5d8c-4725-a8c4-6179859_s2">
+    <display-name lang="id">⏳ 18:30 [S2] Sukhothai FC vs Chiangrai United</display-name>
+    <display-name>⏳ 18:30 [S2] Sukhothai FC vs Chiangrai United</display-name>
+    <icon src="https://s.312977.com/data/1be6667b010a75a5397754d3bd01f5a9.png" />
+  </channel>
   <channel id="od_tsdb-2482603_s1">
     <display-name lang="id">⏳ 18:30 [S1] Slaven Belupo Koprivnica vs Rudeš</display-name>
     <display-name>⏳ 18:30 [S1] Slaven Belupo Koprivnica vs Rudeš</display-name>
     <icon src="https://damitv.st/img/cards/m/f9abc6159f4133c8.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2544283_s1">
-    <display-name lang="id">⏳ 18:30 [S1] Sukhothai vs Chiangrai United</display-name>
-    <display-name>⏳ 18:30 [S1] Sukhothai vs Chiangrai United</display-name>
-    <icon src="https://damitv.st/img/cards/m/d7f2b7693b9878a2.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2544283_s2">
-    <display-name lang="id">⏳ 18:30 [S2] Sukhothai vs Chiangrai United</display-name>
-    <display-name>⏳ 18:30 [S2] Sukhothai vs Chiangrai United</display-name>
-    <icon src="https://damitv.st/img/cards/m/d7f2b7693b9878a2.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_tsdb-2625482_s1">
     <display-name lang="id">⏳ 18:30 [S1] Dunav Ruse vs Lokomotiv Sofia</display-name>
@@ -385,7 +385,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261212161436 +0700" stop="20261213181436 +0700" channel="xr3ed-telegram">
+  <programme start="20261212161856 +0700" stop="20261213181856 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -393,7 +393,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212161436 +0700" stop="20261213181436 +0700" channel="xr3ed-coffee">
+  <programme start="20261212161856 +0700" stop="20261213181856 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -489,7 +489,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/ed271c5f778ebc88d0ba7e0e2f86922.png" />
   </programme>
-  <programme start="20261212110000 +0700" stop="20261212214436 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261212110000 +0700" stop="20261212214856 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -698,6 +698,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/2bafdc01b88b479cf695243c58b41723.png" />
   </programme>
+  <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="kltra_228aa754-5d8c-4725-a8c4-6179859_s1">
+    <title lang="id">Thai League 1 • Kickoff 18:30 WIB</title>
+    <title>Thai League 1 • Kickoff 18:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Thai League 1
+⚔️ Pertandingan: Sukhothai FC vs Chiangrai United
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 18:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/1be6667b010a75a5397754d3bd01f5a9.png" />
+  </programme>
+  <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="kltra_228aa754-5d8c-4725-a8c4-6179859_s2">
+    <title lang="id">Thai League 1 • Kickoff 18:30 WIB</title>
+    <title>Thai League 1 • Kickoff 18:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Thai League 1
+⚔️ Pertandingan: Sukhothai FC vs Chiangrai United
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 18:30 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/1be6667b010a75a5397754d3bd01f5a9.png" />
+  </programme>
   <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="od_tsdb-2482603_s1">
     <title lang="id">Croatian First Football League • Kickoff 18:30 WIB</title>
     <title>Croatian First Football League • Kickoff 18:30 WIB</title>
@@ -708,28 +730,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/f9abc6159f4133c8.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="od_tsdb-2544283_s1">
-    <title lang="id">Thai Premier League • Kickoff 18:30 WIB</title>
-    <title>Thai Premier League • Kickoff 18:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Thai Premier League
-⚔️ Pertandingan: Sukhothai vs Chiangrai United
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 18:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/d7f2b7693b9878a2.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="od_tsdb-2544283_s2">
-    <title lang="id">Thai Premier League • Kickoff 18:30 WIB</title>
-    <title>Thai Premier League • Kickoff 18:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Thai Premier League
-⚔️ Pertandingan: Sukhothai vs Chiangrai United
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 18:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/d7f2b7693b9878a2.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261212183000 +0700" stop="20261212220000 +0700" channel="od_tsdb-2625482_s1">
     <title lang="id">Bulgarian Cup • Kickoff 18:30 WIB</title>
