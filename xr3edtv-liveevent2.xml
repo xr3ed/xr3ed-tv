@@ -90,15 +90,15 @@
     <display-name>🔴 Bong đa Hue vs Lam Dong</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/d183acf4e1500de34a9bb72ff77f2ecc.jpg!w80" />
   </channel>
-  <channel id="rbtv-4539794">
-    <display-name lang="id">🔴 Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City</display-name>
-    <display-name>🔴 Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
-  </channel>
   <channel id="rbtv-4514859">
     <display-name lang="id">🔴 Kaohsiung W vs Sunny Bank Athletic Club Taipei Women</display-name>
     <display-name>🔴 Kaohsiung W vs Sunny Bank Athletic Club Taipei Women</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ffbed3f08e379e5d77277e44ab151d45.png!w80" />
+  </channel>
+  <channel id="rbtv-4539794">
+    <display-name lang="id">🔴 Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City</display-name>
+    <display-name>🔴 Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
   </channel>
   <channel id="rbtv-4514857">
     <display-name lang="id">🔴 Taichung Blue W vs Taichung Sakura Women</display-name>
@@ -119,11 +119,6 @@
     <display-name lang="id">🔴 Osaka FC vs SC Sagamihara</display-name>
     <display-name>🔴 Osaka FC vs SC Sagamihara</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/df5c70d45e8e013f82e098da8d134134.png!w80" />
-  </channel>
-  <channel id="rbtv-4535308">
-    <display-name lang="id">🔴 Ziyang Team vs Nanchong Team</display-name>
-    <display-name>🔴 Ziyang Team vs Nanchong Team</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/6378ad630c97b6398b812c53225df352.png!w80" />
   </channel>
   <channel id="rbtv-2298337">
     <display-name lang="id">🔴 Brisbane vs Sydney</display-name>
@@ -245,11 +240,6 @@
     <display-name>🔴 New Zealand vs Australia</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </channel>
-  <channel id="rbtv-2298222">
-    <display-name lang="id">⏳ 15:05 Alvark Tokyo vs Levanga Hokkaido</display-name>
-    <display-name>⏳ 15:05 Alvark Tokyo vs Levanga Hokkaido</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/89b38d35baabff51bf0bee892f9df289.png!w80" />
-  </channel>
   <channel id="rbtv-2298223">
     <display-name lang="id">⏳ 15:30 Melbourne United vs Tasmania JackJumpers</display-name>
     <display-name>⏳ 15:30 Melbourne United vs Tasmania JackJumpers</display-name>
@@ -295,7 +285,17 @@
     <display-name>⏳ 16:00 Cadangan Naga Jiangsu vs Shanxi Brave Dragons Reserves</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/n563b238e9b7b34cb5fd08a456bd05b11.png!w80" />
   </channel>
-  <programme start="20261212130305 +0700" stop="20261213150305 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2300856">
+    <display-name lang="id">⏳ 16:00 Yankey Ark vs Tainan TSG GhostHawks</display-name>
+    <display-name>⏳ 16:00 Yankey Ark vs Tainan TSG GhostHawks</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/05ff79e6f007e38007cb5b9ace79aade.png!w80" />
+  </channel>
+  <channel id="rbtv-2301526">
+    <display-name lang="id">⏳ 16:00 Fubon Braves vs Hao Jun</display-name>
+    <display-name>⏳ 16:00 Fubon Braves vs Hao Jun</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/f320afb71a9a48c49ead69a2160a92e4.png!w80" />
+  </channel>
+  <programme start="20261212130751 +0700" stop="20261213150751 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -303,7 +303,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212130305 +0700" stop="20261213150305 +0700" channel="xr3ed-coffee">
+  <programme start="20261212130751 +0700" stop="20261213150751 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -487,17 +487,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/d183acf4e1500de34a9bb72ff77f2ecc.jpg!w80" />
   </programme>
-  <programme start="20261212150000 +0700" stop="20261212183000 +0700" channel="rbtv-4539794">
-    <title lang="id">National Women's Futsal Championship 2026 • LIVE</title>
-    <title>National Women's Futsal Championship 2026 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: National Women's Futsal Championship 2026 (Sepak Bola)
-⚽ Pertandingan: Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
-  </programme>
   <programme start="20261212150000 +0700" stop="20261212183000 +0700" channel="rbtv-4514859">
     <title lang="id">Liga Sepak Bola Mulan Wanita • LIVE</title>
     <title>Liga Sepak Bola Mulan Wanita • LIVE</title>
@@ -508,6 +497,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ffbed3f08e379e5d77277e44ab151d45.png!w80" />
+  </programme>
+  <programme start="20261212150000 +0700" stop="20261212183000 +0700" channel="rbtv-4539794">
+    <title lang="id">National Women's Futsal Championship 2026 • LIVE</title>
+    <title>National Women's Futsal Championship 2026 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: National Women's Futsal Championship 2026 (Sepak Bola)
+⚽ Pertandingan: Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 15:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
   </programme>
   <programme start="20261212143000 +0700" stop="20261212180000 +0700" channel="rbtv-4514857">
     <title lang="id">Liga Sepak Bola Mulan Wanita • LIVE</title>
@@ -552,17 +552,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/df5c70d45e8e013f82e098da8d134134.png!w80" />
-  </programme>
-  <programme start="20261212133000 +0700" stop="20261212170000 +0700" channel="rbtv-4535308">
-    <title lang="id">Sichuan City Football League • LIVE</title>
-    <title>Sichuan City Football League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Sichuan City Football League (Sepak Bola)
-⚽ Pertandingan: Ziyang Team vs Nanchong Team
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 13:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/6378ad630c97b6398b812c53225df352.png!w80" />
   </programme>
   <programme start="20261212150000 +0700" stop="20261212183000 +0700" channel="rbtv-2298337">
     <title lang="id">Australian Baseball League • LIVE</title>
@@ -806,7 +795,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261212095000 +0700" stop="20261212183305 +0700" channel="rbtv-1981210">
+  <programme start="20261212095000 +0700" stop="20261212183751 +0700" channel="rbtv-1981210">
     <title lang="id">WTT Finals Hong Kong 2026 • LIVE</title>
     <title>WTT Finals Hong Kong 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: WTT Finals Hong Kong 2026 (Golf)
@@ -817,7 +806,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261212092000 +0700" stop="20261212183305 +0700" channel="rbtv-2302015">
+  <programme start="20261212092000 +0700" stop="20261212183751 +0700" channel="rbtv-2302015">
     <title lang="id">Test Cricket • LIVE</title>
     <title>Test Cricket • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Test Cricket (Kriket)
@@ -827,17 +816,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
-  </programme>
-  <programme start="20261212150500 +0700" stop="20261212183500 +0700" channel="rbtv-2298222">
-    <title lang="id">B.League • Kickoff 15:05 WIB</title>
-    <title>B.League • Kickoff 15:05 WIB</title>
-    <desc lang="id">🏆 Kompetisi: B.League (Basket)
-⚽ Pertandingan: Alvark Tokyo vs Levanga Hokkaido
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:05 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/89b38d35baabff51bf0bee892f9df289.png!w80" />
   </programme>
   <programme start="20261212153000 +0700" stop="20261212190000 +0700" channel="rbtv-2298223">
     <title lang="id">NBL Australia • Kickoff 15:30 WIB</title>
@@ -937,5 +915,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/n563b238e9b7b34cb5fd08a456bd05b11.png!w80" />
+  </programme>
+  <programme start="20261212160000 +0700" stop="20261212193000 +0700" channel="rbtv-2300856">
+    <title lang="id">China Taipei P League • Kickoff 16:00 WIB</title>
+    <title>China Taipei P League • Kickoff 16:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: China Taipei P League (Basket)
+⚽ Pertandingan: Yankey Ark vs Tainan TSG GhostHawks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 16:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/05ff79e6f007e38007cb5b9ace79aade.png!w80" />
+  </programme>
+  <programme start="20261212160000 +0700" stop="20261212193000 +0700" channel="rbtv-2301526">
+    <title lang="id">East Asia Super League • Kickoff 16:00 WIB</title>
+    <title>East Asia Super League • Kickoff 16:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: East Asia Super League (Basket)
+⚽ Pertandingan: Fubon Braves vs Hao Jun
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 16:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/f320afb71a9a48c49ead69a2160a92e4.png!w80" />
   </programme>
 </tv>
