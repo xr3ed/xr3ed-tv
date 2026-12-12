@@ -50,6 +50,16 @@
     <display-name>🔴 [S1] Boston Celtics vs San Antonio Spurs</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/GDJBo7eEF8EO5-kDHVpdqw_96x96.png" />
   </channel>
+  <channel id="od_mm-fight-ppv-33573_s1">
+    <display-name lang="id">🔴 [S1] WWE Friday Night Smackdown</display-name>
+    <display-name>🔴 [S1] WWE Friday Night Smackdown</display-name>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </channel>
+  <channel id="od_mm-fight-ppv-33573_s2">
+    <display-name lang="id">🔴 [S2] WWE Friday Night Smackdown</display-name>
+    <display-name>🔴 [S2] WWE Friday Night Smackdown</display-name>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </channel>
   <channel id="kltra_99f9d53c-a5d4-41e1-95f6-6093672_s1">
     <display-name lang="id">🔴 [S1] Ferro Carril Oeste vs Minas Tenis Clube MG</display-name>
     <display-name>🔴 [S1] Ferro Carril Oeste vs Minas Tenis Clube MG</display-name>
@@ -64,6 +74,11 @@
     <display-name lang="id">🔴 [S1] Pumas UNAM (W) vs CF America (W)</display-name>
     <display-name>🔴 [S1] Pumas UNAM (W) vs CF America (W)</display-name>
     <icon src="https://s.312977.com/data/719482be20d200fd1268de582206afd6.png" />
+  </channel>
+  <channel id="od_espn-401906856_s1">
+    <display-name lang="id">🔴 [S1] Purdue Boilermakers vs Tennessee Volunteers</display-name>
+    <display-name>🔴 [S1] Purdue Boilermakers vs Tennessee Volunteers</display-name>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401906856.jpg?v=3nf" />
   </channel>
   <channel id="kltra_6bce4fbc-eb63-43d2-801f-6179683_s1">
     <display-name lang="id">🔴 [S1] Oriente Petrolero vs CDT Real Oruro</display-name>
@@ -260,7 +275,7 @@
     <display-name>⏳ 19:30 [S1] Csíkszereda Miercurea Ciuc vs Farul Constanța</display-name>
     <icon src="https://r2.thesportsdb.com/images/media/team/badge/cbjteh1730928843.png" />
   </channel>
-  <programme start="20261212061812 +0700" stop="20261213081812 +0700" channel="xr3ed-telegram">
+  <programme start="20261212062310 +0700" stop="20261213082310 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +283,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212061812 +0700" stop="20261213081812 +0700" channel="xr3ed-coffee">
+  <programme start="20261212062310 +0700" stop="20261213082310 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -364,6 +379,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/GDJBo7eEF8EO5-kDHVpdqw_96x96.png" />
   </programme>
+  <programme start="20261212080000 +0700" stop="20261212113000 +0700" channel="od_mm-fight-ppv-33573_s1">
+    <title lang="id">WWE • LIVE</title>
+    <title>WWE • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: WWE
+⚔️ Pertandingan: WWE Friday Night Smackdown
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </programme>
+  <programme start="20261212080000 +0700" stop="20261212113000 +0700" channel="od_mm-fight-ppv-33573_s2">
+    <title lang="id">WWE • LIVE</title>
+    <title>WWE • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: WWE
+⚔️ Pertandingan: WWE Friday Night Smackdown
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | USA EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
+  </programme>
   <programme start="20261212071000 +0700" stop="20261212104000 +0700" channel="kltra_99f9d53c-a5d4-41e1-95f6-6093672_s1">
     <title lang="id">Basketball Champions League Americas • LIVE</title>
     <title>Basketball Champions League Americas • LIVE</title>
@@ -375,7 +412,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/9f4d3d237ad5eeac2c55743da1025c84.png" />
   </programme>
-  <programme start="20261212042500 +0700" stop="20261212114812 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261212042500 +0700" stop="20261212115310 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -396,6 +433,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/719482be20d200fd1268de582206afd6.png" />
+  </programme>
+  <programme start="20261212080000 +0700" stop="20261212113000 +0700" channel="od_espn-401906856_s1">
+    <title lang="id">NCAA Men's Basketball • LIVE</title>
+    <title>NCAA Men's Basketball • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Purdue Boilermakers vs Tennessee Volunteers
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 08:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401906856.jpg?v=3nf" />
   </programme>
   <programme start="20261212073000 +0700" stop="20261212110000 +0700" channel="kltra_6bce4fbc-eb63-43d2-801f-6179683_s1">
     <title lang="id">Bolivian Professional Football Champ • LIVE</title>
