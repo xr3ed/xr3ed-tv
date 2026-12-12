@@ -75,21 +75,6 @@
     <display-name>🔴 [S1] Auckland FC vs Sydney FC</display-name>
     <icon src="https://s.312977.com/data/fbb15a60a18a114285b7797c49eb0aa.png" />
   </channel>
-  <channel id="kltra_21a297e6-a9a8-44c9-9fa1-6050701_s2">
-    <display-name lang="id">🔴 [S2] Auckland FC vs Sydney FC</display-name>
-    <display-name>🔴 [S2] Auckland FC vs Sydney FC</display-name>
-    <icon src="https://s.312977.com/data/fbb15a60a18a114285b7797c49eb0aa.png" />
-  </channel>
-  <channel id="od_mm-fight-ppv-33660_s1">
-    <display-name lang="id">🔴 [S1] Tyson Fury vs Anthony Joshua</display-name>
-    <display-name>🔴 [S1] Tyson Fury vs Anthony Joshua</display-name>
-    <icon src="https://damitv.st/img/x/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" />
-  </channel>
-  <channel id="od_mm-fight-ppv-33660_s2">
-    <display-name lang="id">🔴 [S2] Tyson Fury vs Anthony Joshua</display-name>
-    <display-name>🔴 [S2] Tyson Fury vs Anthony Joshua</display-name>
-    <icon src="https://damitv.st/img/x/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" />
-  </channel>
   <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <display-name lang="id">🔴 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
     <display-name>🔴 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
@@ -129,6 +114,11 @@
     <display-name lang="id">🔴 [S1] FC Osaka vs SC Sagamihara</display-name>
     <display-name>🔴 [S1] FC Osaka vs SC Sagamihara</display-name>
     <icon src="https://s.312977.com/data/c991ebf721377c666f2b22641d901b02.png" />
+  </channel>
+  <channel id="kltra_5a3436ac-ccb0-444f-b429-6148982_s1">
+    <display-name lang="id">🔴 [S1] FC Ryukyu vs Nara Club</display-name>
+    <display-name>🔴 [S1] FC Ryukyu vs Nara Club</display-name>
+    <icon src="https://s.312977.com/data/b95cc9128b8bfb97e0b71ec8f349c25e.png" />
   </channel>
   <channel id="kltra_510f5dea-72f6-4854-b508-6199196_s1">
     <display-name lang="id">🔴 [S1] Toyama Grouses vs Yokohama B Corsairs</display-name>
@@ -370,6 +360,16 @@
     <display-name>⏳ 19:00 [S2] Eintracht Braunschweig vs Karlsruhe</display-name>
     <icon src="https://damitv.st/img/cards/m/fa3b501bff4ee419.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_tsdb-2599797_s1">
+    <display-name lang="id">⏳ 19:00 [S1] WWE Wrestlepalooza</display-name>
+    <display-name>⏳ 19:00 [S1] WWE Wrestlepalooza</display-name>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/xkglbd1796825845.jpg/preview" />
+  </channel>
+  <channel id="od_tsdb-2619168_s1">
+    <display-name lang="id">⏳ 19:00 [S1] Boxing Dmitry Bivol vs Callum Smith</display-name>
+    <display-name>⏳ 19:00 [S1] Boxing Dmitry Bivol vs Callum Smith</display-name>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/zcgvj41796726204.jpg/preview" />
+  </channel>
   <channel id="od_mm-own-65ff0205a0_s1">
     <display-name lang="id">⏳ 19:00 [S1] Holstein Kiel vs Hannover 96</display-name>
     <display-name>⏳ 19:00 [S1] Holstein Kiel vs Hannover 96</display-name>
@@ -410,27 +410,42 @@
     <display-name>⏳ 19:30 [S1] Queens Park Rangers vs Watford</display-name>
     <icon src="https://damitv.st/img/cards/eng.2/401880093.jpg?v=3nf" />
   </channel>
-  <channel id="od_mm-own-d25cbbfeb9_s1">
-    <display-name lang="id">⏳ 19:30 [S1] Stoke City vs West Bromwich Albion</display-name>
-    <display-name>⏳ 19:30 [S1] Stoke City vs West Bromwich Albion</display-name>
-    <icon src="https://damitv.st/img/cards/eng.2/401880091.jpg?v=3nf" />
+  <channel id="od_247-nfl-network_s1">
+    <display-name lang="id">[S1] NFL Network</display-name>
+    <display-name>[S1] NFL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
   </channel>
-  <channel id="od_mm-own-d25cbbfeb9_s2">
-    <display-name lang="id">⏳ 19:30 [S2] Stoke City vs West Bromwich Albion</display-name>
-    <display-name>⏳ 19:30 [S2] Stoke City vs West Bromwich Albion</display-name>
-    <icon src="https://damitv.st/img/cards/eng.2/401880091.jpg?v=3nf" />
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
   </channel>
-  <channel id="od_mm-own-98e75b488c_s1">
-    <display-name lang="id">⏳ 19:30 [S1] Burton Albion vs Reading</display-name>
-    <display-name>⏳ 19:30 [S1] Burton Albion vs Reading</display-name>
-    <icon src="https://damitv.st/img/cards/m/b34e392f515efecc.jpg?v=3nf.t4l" />
+  <channel id="od_247-247-willow_s1">
+    <display-name lang="id">[S1] Willow</display-name>
+    <display-name>[S1] Willow</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-cricket_s1">
+    <display-name lang="id">[S1] Fox Cricket</display-name>
+    <display-name>[S1] Fox Cricket</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </channel>
+  <channel id="od_247-nhl-network-29780_s1">
+    <display-name lang="id">[S1] NHL Network</display-name>
+    <display-name>[S1] NHL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </channel>
   <channel id="od_247-247-fox-league_s1">
     <display-name lang="id">[S1] Fox League</display-name>
     <display-name>[S1] Fox League</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </channel>
-  <programme start="20261212110749 +0700" stop="20261213130749 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261212111301 +0700" stop="20261213131301 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -438,7 +453,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261212110749 +0700" stop="20261213130749 +0700" channel="xr3ed-coffee">
+  <programme start="20261212111301 +0700" stop="20261213131301 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -552,7 +567,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Central Coast Mariners FC vs Brisbane Roar FC
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 13:00 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2</desc>
+📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/442eaeb0cd5645f833d7c7962f051208.png" />
   </programme>
@@ -585,44 +600,11 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Auckland FC vs Sydney FC
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 11:00 WIB
-📡 Jalur: [S1] - Beesport - TNT Sports 2</desc>
+📡 Jalur: [S1] - Beesport - TNT Sports 2 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/fbb15a60a18a114285b7797c49eb0aa.png" />
   </programme>
-  <programme start="20261212110000 +0700" stop="20261212143000 +0700" channel="kltra_21a297e6-a9a8-44c9-9fa1-6050701_s2">
-    <title lang="id">Australian Football Champ • LIVE</title>
-    <title>Australian Football Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Australian Football Championship
-⚔️ Pertandingan: Auckland FC vs Sydney FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 11:00 WIB
-📡 Jalur: [S2] - Beesport - TNT Sports 2 BU</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/fbb15a60a18a114285b7797c49eb0aa.png" />
-  </programme>
-  <programme start="20261212060000 +0700" stop="20261212163749 +0700" channel="od_mm-fight-ppv-33660_s1">
-    <title lang="id">Tinju • LIVE</title>
-    <title>Tinju • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Boxing
-⚔️ Pertandingan: Tyson Fury vs Anthony Joshua
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/x/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" />
-  </programme>
-  <programme start="20261212060000 +0700" stop="20261212163749 +0700" channel="od_mm-fight-ppv-33660_s2">
-    <title lang="id">Tinju • LIVE</title>
-    <title>Tinju • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Boxing
-⚔️ Pertandingan: Tyson Fury vs Anthony Joshua
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Netflix EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/x/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" />
-  </programme>
-  <programme start="20261212042500 +0700" stop="20261212163749 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261212042500 +0700" stop="20261212164301 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -709,6 +691,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/c991ebf721377c666f2b22641d901b02.png" />
+  </programme>
+  <programme start="20261212130000 +0700" stop="20261212163000 +0700" channel="kltra_5a3436ac-ccb0-444f-b429-6148982_s1">
+    <title lang="id">Japanese Third Division • LIVE</title>
+    <title>Japanese Third Division • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Japanese Third Division
+⚔️ Pertandingan: FC Ryukyu vs Nara Club
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 13:00 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b95cc9128b8bfb97e0b71ec8f349c25e.png" />
   </programme>
   <programme start="20261212120500 +0700" stop="20261212153500 +0700" channel="kltra_510f5dea-72f6-4854-b508-6199196_s1">
     <title lang="id">Japan B. League Premier • LIVE</title>
@@ -1014,7 +1007,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Melbourne Victory vs Newcastle Jets
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 15:40 WIB
-📡 Jalur: [S1] - Beesport - TNT Sports 2</desc>
+📡 Jalur: [S1] - Beesport - TNT Sports 2 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/aus.1/401892124.jpg?v=3nf" />
   </programme>
@@ -1238,6 +1231,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/fa3b501bff4ee419.jpg?v=3nf.t4l" />
   </programme>
+  <programme start="20261212190000 +0700" stop="20261212223000 +0700" channel="od_tsdb-2599797_s1">
+    <title lang="id">WWE • Kickoff 19:00 WIB</title>
+    <title>WWE • Kickoff 19:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: WWE
+⚔️ Pertandingan: WWE Wrestlepalooza
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/xkglbd1796825845.jpg/preview" />
+  </programme>
+  <programme start="20261212190000 +0700" stop="20261212223000 +0700" channel="od_tsdb-2619168_s1">
+    <title lang="id">Tinju • Kickoff 19:00 WIB</title>
+    <title>Tinju • Kickoff 19:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Boxing
+⚔️ Pertandingan: Boxing Dmitry Bivol vs Callum Smith
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/zcgvj41796726204.jpg/preview" />
+  </programme>
   <programme start="20261212190000 +0700" stop="20261212223000 +0700" channel="od_mm-own-65ff0205a0_s1">
     <title lang="id">2. Bundesliga • Kickoff 19:00 WIB</title>
     <title>2. Bundesliga • Kickoff 19:00 WIB</title>
@@ -1326,38 +1341,60 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/eng.2/401880093.jpg?v=3nf" />
   </programme>
-  <programme start="20261212193000 +0700" stop="20261212230000 +0700" channel="od_mm-own-d25cbbfeb9_s1">
-    <title lang="id">Champ • Kickoff 19:30 WIB</title>
-    <title>Champ • Kickoff 19:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Championship
-⚔️ Pertandingan: Stoke City vs West Bromwich Albion
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:30 WIB
-📡 Jalur: [S1] - Beesport - Sky Sports Main Event</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/eng.2/401880091.jpg?v=3nf" />
-  </programme>
-  <programme start="20261212193000 +0700" stop="20261212230000 +0700" channel="od_mm-own-d25cbbfeb9_s2">
-    <title lang="id">Champ • Kickoff 19:30 WIB</title>
-    <title>Champ • Kickoff 19:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Championship
-⚔️ Pertandingan: Stoke City vs West Bromwich Albion
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/eng.2/401880091.jpg?v=3nf" />
-  </programme>
-  <programme start="20261212193000 +0700" stop="20261212230000 +0700" channel="od_mm-own-98e75b488c_s1">
-    <title lang="id">League One • Kickoff 19:30 WIB</title>
-    <title>League One • Kickoff 19:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: League One
-⚔️ Pertandingan: Burton Albion vs Reading
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:30 WIB
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-nfl-network_s1">
+    <title lang="id">NFL Network • 24/7 Sports</title>
+    <title>NFL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: American Football
+⚔️ Pertandingan: NFL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/b34e392f515efecc.jpg?v=3nf.t4l" />
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
+  </programme>
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-247-willow_s1">
+    <title lang="id">Willow • 24/7 Sports</title>
+    <title>Willow • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Willow
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </programme>
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-247-fox-cricket_s1">
+    <title lang="id">Fox Cricket • 24/7 Sports</title>
+    <title>Fox Cricket • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Fox Cricket
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-nhl-network-29780_s1">
+    <title lang="id">NHL Network • 24/7 Sports</title>
+    <title>NHL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Ice Hockey
+⚔️ Pertandingan: NHL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </programme>
   <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-247-fox-league_s1">
     <title lang="id">Fox League • 24/7 Sports</title>
@@ -1369,5 +1406,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261212000000 +0700" stop="20261213000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
