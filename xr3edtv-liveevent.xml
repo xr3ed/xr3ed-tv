@@ -230,11 +230,6 @@
     <display-name>⏳ 17:30 [S1] Boluspor vs İstanbulspor</display-name>
     <icon src="https://damitv.st/img/cards/m/d66ded81cc1ecf74.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_tsdb-2528987_s1">
-    <display-name lang="id">⏳ 17:30 [S1] Bandırmaspor vs Kayserispor</display-name>
-    <display-name>⏳ 17:30 [S1] Bandırmaspor vs Kayserispor</display-name>
-    <icon src="https://damitv.st/img/cards/m/a148f8b5545df493.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="od_mm-own-2a8cd86212_s1">
     <display-name lang="id">⏳ 17:30 [S1] Kocaelispor vs Genclerbirligi</display-name>
     <display-name>⏳ 17:30 [S1] Kocaelispor vs Genclerbirligi</display-name>
@@ -330,6 +325,16 @@
     <display-name>⏳ 19:00 [S1] BSK Banja Luka vs Borac Banja Luka</display-name>
     <icon src="https://damitv.st/img/cards/m/a9866f048a1eef52.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_mm-own-fc25cd9e8a_s1">
+    <display-name lang="id">⏳ 19:00 [S1] Crystal Palace vs Manchester City</display-name>
+    <display-name>⏳ 19:00 [S1] Crystal Palace vs Manchester City</display-name>
+    <icon src="https://damitv.st/img/cards/eng.1/401879207.jpg?v=grn2nf" />
+  </channel>
+  <channel id="od_mm-own-fc25cd9e8a_s2">
+    <display-name lang="id">⏳ 19:00 [S2] Crystal Palace vs Manchester City</display-name>
+    <display-name>⏳ 19:00 [S2] Crystal Palace vs Manchester City</display-name>
+    <icon src="https://damitv.st/img/cards/eng.1/401879207.jpg?v=grn2nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -355,17 +360,12 @@
     <display-name>[S1] NHL Network</display-name>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </channel>
-  <channel id="od_247-247-fox-league_s1">
-    <display-name lang="id">[S1] Fox League</display-name>
-    <display-name>[S1] Fox League</display-name>
-    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
-  </channel>
   <channel id="od_247-rally-tv_s1">
     <display-name lang="id">[S1] Rally TV</display-name>
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261213092259 +0700" stop="20261214112259 +0700" channel="xr3ed-telegram">
+  <programme start="20261213092802 +0700" stop="20261214112802 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -373,7 +373,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213092259 +0700" stop="20261214112259 +0700" channel="xr3ed-coffee">
+  <programme start="20261213092802 +0700" stop="20261214112802 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -524,7 +524,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/0nQXN6OF7wnLY3hJz8lZJQ_96x96.png" />
   </programme>
-  <programme start="20261213050000 +0700" stop="20261213145259 +0700" channel="kltra_b16db2fc-6ae1-4dbe-ac72-e85b86939520_s1">
+  <programme start="20261213050000 +0700" stop="20261213145802 +0700" channel="kltra_b16db2fc-6ae1-4dbe-ac72-e85b86939520_s1">
     <title lang="id">UFC 355 • LIVE</title>
     <title>UFC 355 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UFC 355
@@ -535,7 +535,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Fighting.png" />
   </programme>
-  <programme start="20261213050000 +0700" stop="20261213145259 +0700" channel="kltra_b16db2fc-6ae1-4dbe-ac72-e85b86939520_s2">
+  <programme start="20261213050000 +0700" stop="20261213145802 +0700" channel="kltra_b16db2fc-6ae1-4dbe-ac72-e85b86939520_s2">
     <title lang="id">UFC 355 • LIVE</title>
     <title>UFC 355 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UFC 355
@@ -546,25 +546,25 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_Fighting.png" />
   </programme>
-  <programme start="20261213050000 +0700" stop="20261213145259 +0700" channel="od_tsdb-2601530_s1">
+  <programme start="20261213050000 +0700" stop="20261213145802 +0700" channel="od_tsdb-2601530_s1">
     <title lang="id">UFC • LIVE</title>
     <title>UFC • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UFC
 ⚔️ Pertandingan: UFC 335 Oliveira vs Lopes
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | Paramount+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/790az41796200280.jpg/preview" />
   </programme>
-  <programme start="20261213050000 +0700" stop="20261213145259 +0700" channel="od_tsdb-2601530_s2">
+  <programme start="20261213050000 +0700" stop="20261213145802 +0700" channel="od_tsdb-2601530_s2">
     <title lang="id">UFC • LIVE</title>
     <title>UFC • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UFC
 ⚔️ Pertandingan: UFC 335 Oliveira vs Lopes
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S2] - Server 6 (SD | Paramount+ PT)</desc>
+📡 Jalur: [S2] - Server 3 (HD | Paramount+ ES)</desc>
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/790az41796200280.jpg/preview" />
   </programme>
@@ -663,7 +663,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Adelaide 36Ers vs Sydney Kings
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 11:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/8b998db0c9dca32e7545bf63951a6ac4.png" />
   </programme>
@@ -740,7 +740,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Colorado Avalanche vs Washington Capitals
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | Altitude 2 Sports EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892919.jpg?v=spl2nf" />
   </programme>
@@ -751,7 +751,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Colorado Avalanche vs Washington Capitals
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | Altitude 2 Sports EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892919.jpg?v=spl2nf" />
   </programme>
@@ -864,17 +864,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/d66ded81cc1ecf74.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261213173000 +0700" stop="20261213210000 +0700" channel="od_tsdb-2528987_s1">
-    <title lang="id">Turkish 1 Lig • Kickoff 17:30 WIB</title>
-    <title>Turkish 1 Lig • Kickoff 17:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Turkish 1 Lig
-⚔️ Pertandingan: Bandırmaspor vs Kayserispor
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 17:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/a148f8b5545df493.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261213173000 +0700" stop="20261213210000 +0700" channel="od_mm-own-2a8cd86212_s1">
     <title lang="id">Süper Lig • Kickoff 17:30 WIB</title>
@@ -1085,6 +1074,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/a9866f048a1eef52.jpg?v=3nf.t4l" />
   </programme>
+  <programme start="20261213190000 +0700" stop="20261213223000 +0700" channel="od_mm-own-fc25cd9e8a_s1">
+    <title lang="id">Women's Super League • Kickoff 19:00 WIB</title>
+    <title>Women's Super League • Kickoff 19:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Women's Super League
+⚔️ Pertandingan: Crystal Palace vs Manchester City
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/eng.1/401879207.jpg?v=grn2nf" />
+  </programme>
+  <programme start="20261213190000 +0700" stop="20261213223000 +0700" channel="od_mm-own-fc25cd9e8a_s2">
+    <title lang="id">Women's Super League • Kickoff 19:00 WIB</title>
+    <title>Women's Super League • Kickoff 19:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Women's Super League
+⚔️ Pertandingan: Crystal Palace vs Manchester City
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:00 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/eng.1/401879207.jpg?v=grn2nf" />
+  </programme>
   <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
     <title>NFL Network • 24/7 Sports</title>
@@ -1139,17 +1150,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
-  </programme>
-  <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-247-fox-league_s1">
-    <title lang="id">Fox League • 24/7 Sports</title>
-    <title>Fox League • 24/7 Sports</title>
-    <desc lang="id">🏆 Kompetisi: Rugby League
-⚔️ Pertandingan: Fox League
-⚡ Status: SIARAN 24/7
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </programme>
   <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-rally-tv_s1">
     <title lang="id">Rally TV • 24/7 Sports</title>
