@@ -40,11 +40,6 @@
     <display-name>🔴 [S1] VFL Bochum vs FC Heidenheim 1846</display-name>
     <icon src="https://s.312977.com/data/67a57d102cef8dbc0a456bce3e2230e4.png" />
   </channel>
-  <channel id="kltra_fcf77453-0648-410f-be7a-6188309_s1">
-    <display-name lang="id">🔴 [S1] Qarabag FK vs Zira FK</display-name>
-    <display-name>🔴 [S1] Qarabag FK vs Zira FK</display-name>
-    <icon src="https://s.312977.com/data/dce9446bf8c7c79c808b1c7464e2ddcd.png" />
-  </channel>
   <channel id="kltra_474faaaa-440b-4f44-9cc3-6057973_s1">
     <display-name lang="id">🔴 [S1] FK BSK Banja Luka vs FK Borac Banja Luka</display-name>
     <display-name>🔴 [S1] FK BSK Banja Luka vs FK Borac Banja Luka</display-name>
@@ -129,6 +124,11 @@
     <display-name lang="id">🔴 [S1] RSC Anderlecht vs Royal Charleroi SC</display-name>
     <display-name>🔴 [S1] RSC Anderlecht vs Royal Charleroi SC</display-name>
     <icon src="https://s.312977.com/data/3e2ae67cfdb28a60166fb2d0a4e9f7d9.png" />
+  </channel>
+  <channel id="kltra_95e8d707-354e-4ebc-ad35-6228439_s1">
+    <display-name lang="id">🔴 [S1] Senegal U17 vs France U17</display-name>
+    <display-name>🔴 [S1] Senegal U17 vs France U17</display-name>
+    <icon src="https://s.312977.com/data/b419eb82593ea1f86e7df6130930db25.png" />
   </channel>
   <channel id="kltra_cfe9b771-161c-42e1-afa4-6066331_s1">
     <display-name lang="id">🔴 [S1] SG Sonnenhof Grossaspach vs Alemannia Aachen</display-name>
@@ -245,6 +245,11 @@
     <display-name>🔴 [S1] Uthai Thani FC vs BG Pathum United FC</display-name>
     <icon src="https://s.312977.com/data/cd428cf3bda3418933eda55adc5fc514.png" />
   </channel>
+  <channel id="kltra_90677cdf-d82d-4586-9f4f-5639715_s1">
+    <display-name lang="id">🔴 [S1] Mumbai City FC vs SC East Bengal</display-name>
+    <display-name>🔴 [S1] Mumbai City FC vs SC East Bengal</display-name>
+    <icon src="https://s.312977.com/data/bda3b4e6400663feaf382385726cee98.png" />
+  </channel>
   <channel id="kltra_c0307bce-002b-4a57-8023-6188279_s1">
     <display-name lang="id">🔴 [S1] AC Carpi vs AC Trento</display-name>
     <display-name>🔴 [S1] AC Carpi vs AC Trento</display-name>
@@ -334,16 +339,6 @@
     <display-name lang="id">⏳ 20:00 [S1] Goztepe vs Konyaspor</display-name>
     <display-name>⏳ 20:00 [S1] Goztepe vs Konyaspor</display-name>
     <icon src="https://damitv.st/img/cards/tur.1/401888224.jpg?v=3nf" />
-  </channel>
-  <channel id="od_tsdb-2555160_s1">
-    <display-name lang="id">⏳ 20:30 [S1] Potenza vs Giugliano</display-name>
-    <display-name>⏳ 20:30 [S1] Potenza vs Giugliano</display-name>
-    <icon src="https://damitv.st/img/cards/m/ba44ee0a67526190.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2555160_s2">
-    <display-name lang="id">⏳ 20:30 [S2] Potenza vs Giugliano</display-name>
-    <display-name>⏳ 20:30 [S2] Potenza vs Giugliano</display-name>
-    <icon src="https://damitv.st/img/cards/m/ba44ee0a67526190.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_tsdb-2599083_s1">
     <display-name lang="id">⏳ 20:30 [S1] Fenerbahçe Basketbol 2 vs Darüşşafaka SK</display-name>
@@ -475,6 +470,11 @@
     <display-name>⏳ 21:00 [S1] Lincoln City vs Norwich City</display-name>
     <icon src="https://damitv.st/img/cards/eng.2/401880096.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-own-d1fc95d398_s1">
+    <display-name lang="id">⏳ 21:00 [S1] West Ham United vs Aston Villa</display-name>
+    <display-name>⏳ 21:00 [S1] West Ham United vs Aston Villa</display-name>
+    <icon src="https://damitv.st/img/cards/m/37af841c45a10ea5.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -510,7 +510,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261213173306 +0700" stop="20261214193306 +0700" channel="xr3ed-telegram">
+  <programme start="20261213173807 +0700" stop="20261214193807 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -518,7 +518,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213173306 +0700" stop="20261214193306 +0700" channel="xr3ed-coffee">
+  <programme start="20261213173807 +0700" stop="20261214193807 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -592,17 +592,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/67a57d102cef8dbc0a456bce3e2230e4.png" />
   </programme>
-  <programme start="20261213190000 +0700" stop="20261213223000 +0700" channel="kltra_fcf77453-0648-410f-be7a-6188309_s1">
-    <title lang="id">Azerbaijan Premier League • LIVE</title>
-    <title>Azerbaijan Premier League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Azerbaijan Premier League
-⚔️ Pertandingan: Qarabag FK vs Zira FK
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 19:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/dce9446bf8c7c79c808b1c7464e2ddcd.png" />
-  </programme>
   <programme start="20261213190000 +0700" stop="20261213223000 +0700" channel="kltra_474faaaa-440b-4f44-9cc3-6057973_s1">
     <title lang="id">Bosnia and Herzegovina Premier League • LIVE</title>
     <title>Bosnia and Herzegovina Premier League • LIVE</title>
@@ -621,7 +610,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Manchester United FC (W) vs Brighton &amp; Hove Albion FC (W)
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 19:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN-AU)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/b7044b9c588fb4bbb37afd9749b7eb50.png" />
   </programme>
@@ -654,7 +643,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Lazio vs Roma
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:25 WIB
-📡 Jalur: [S1] - Kltra - HD AUTO</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/jcKKlUVaNw3br9cIyOKmQA_96x96.png" />
   </programme>
@@ -665,7 +654,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Lazio vs Roma
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:25 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/jcKKlUVaNw3br9cIyOKmQA_96x96.png" />
   </programme>
@@ -676,7 +665,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: PSV vs Telstar
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN NL)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FylTPR72JXIGFzqwQocSAQ_96x96.png" />
   </programme>
@@ -753,7 +742,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Sociedad vs Atlético Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/bc47541f56705307.jpg?v=3nf.t4l" />
   </programme>
@@ -764,11 +753,11 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Sociedad vs Atlético Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 18:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/bc47541f56705307.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261213040000 +0700" stop="20261213230306 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261213040000 +0700" stop="20261213230807 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -789,6 +778,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/3e2ae67cfdb28a60166fb2d0a4e9f7d9.png" />
+  </programme>
+  <programme start="20261213193000 +0700" stop="20261213230000 +0700" channel="kltra_95e8d707-354e-4ebc-ad35-6228439_s1">
+    <title lang="id">FIFA U-17 World Cup • LIVE</title>
+    <title>FIFA U-17 World Cup • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: FIFA U-17 World Cup
+⚔️ Pertandingan: Senegal U17 vs France U17
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 19:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/b419eb82593ea1f86e7df6130930db25.png" />
   </programme>
   <programme start="20261213193000 +0700" stop="20261213230000 +0700" channel="kltra_cfe9b771-161c-42e1-afa4-6066331_s1">
     <title lang="id">Germany 3. Liga • LIVE</title>
@@ -1043,6 +1043,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/cd428cf3bda3418933eda55adc5fc514.png" />
   </programme>
+  <programme start="20261213183000 +0700" stop="20261213220000 +0700" channel="kltra_90677cdf-d82d-4586-9f4f-5639715_s1">
+    <title lang="id">Indian National Champ • LIVE</title>
+    <title>Indian National Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Indian National Championship
+⚔️ Pertandingan: Mumbai City FC vs SC East Bengal
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 18:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/bda3b4e6400663feaf382385726cee98.png" />
+  </programme>
   <programme start="20261213183000 +0700" stop="20261213220000 +0700" channel="kltra_c0307bce-002b-4a57-8023-6188279_s1">
     <title lang="id">Italian Third Division • LIVE</title>
     <title>Italian Third Division • LIVE</title>
@@ -1240,28 +1251,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/tur.1/401888224.jpg?v=3nf" />
-  </programme>
-  <programme start="20261213203000 +0700" stop="20261214000000 +0700" channel="od_tsdb-2555160_s1">
-    <title lang="id">Italian Serie C Girone C • Kickoff 20:30 WIB</title>
-    <title>Italian Serie C Girone C • Kickoff 20:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Potenza vs Giugliano
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/ba44ee0a67526190.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261213203000 +0700" stop="20261214000000 +0700" channel="od_tsdb-2555160_s2">
-    <title lang="id">Italian Serie C Girone C • Kickoff 20:30 WIB</title>
-    <title>Italian Serie C Girone C • Kickoff 20:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Italian Serie C Girone C
-⚔️ Pertandingan: Potenza vs Giugliano
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/ba44ee0a67526190.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261213203000 +0700" stop="20261214000000 +0700" channel="od_tsdb-2599083_s1">
     <title lang="id">Turkish Basketball First League • Kickoff 20:30 WIB</title>
@@ -1548,6 +1537,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/eng.2/401880096.jpg?v=3nf" />
+  </programme>
+  <programme start="20261213210000 +0700" stop="20261214003000 +0700" channel="od_mm-own-d1fc95d398_s1">
+    <title lang="id">Women's Super League • Kickoff 21:00 WIB</title>
+    <title>Women's Super League • Kickoff 21:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Women's Super League
+⚔️ Pertandingan: West Ham United vs Aston Villa
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/37af841c45a10ea5.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
