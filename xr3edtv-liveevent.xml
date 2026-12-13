@@ -125,6 +125,11 @@
     <display-name>🔴 [S1] Cleveland Browns vs Atlanta Falcons</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_48x48.png" />
   </channel>
+  <channel id="kltra_5a398621-5e1d-48a3-8728-9f512fc001cf_s2">
+    <display-name lang="id">🔴 [S2] Cleveland Browns vs Atlanta Falcons</display-name>
+    <display-name>🔴 [S2] Cleveland Browns vs Atlanta Falcons</display-name>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_48x48.png" />
+  </channel>
   <channel id="kltra_ebceee2e-f29a-48f2-813d-f992ae92f00e_s1">
     <display-name lang="id">🔴 [S1] Detroit Lions vs Tennessee Titans</display-name>
     <display-name>🔴 [S1] Detroit Lions vs Tennessee Titans</display-name>
@@ -385,6 +390,11 @@
     <display-name>⏳ 15/12 03:15 [S1] Benfica vs Braga</display-name>
     <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
   </channel>
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </channel>
   <channel id="od_247-247-willow_s1">
     <display-name lang="id">[S1] Willow</display-name>
     <display-name>[S1] Willow</display-name>
@@ -395,12 +405,22 @@
     <display-name>[S1] Fox Cricket</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
   </channel>
+  <channel id="od_247-nhl-network-29780_s1">
+    <display-name lang="id">[S1] NHL Network</display-name>
+    <display-name>[S1] NHL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-league_s1">
+    <display-name lang="id">[S1] Fox League</display-name>
+    <display-name>[S1] Fox League</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </channel>
   <channel id="od_247-rally-tv_s1">
     <display-name lang="id">[S1] Rally TV</display-name>
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261214024712 +0700" stop="20261215044712 +0700" channel="xr3ed-telegram">
+  <programme start="20261214025206 +0700" stop="20261215045206 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -408,7 +428,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214024712 +0700" stop="20261215044712 +0700" channel="xr3ed-coffee">
+  <programme start="20261214025206 +0700" stop="20261215045206 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -533,7 +553,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Madrid vs Osasuna
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:55 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Th4fAVAZeCJWRcKoLW7koA_96x96.png" />
   </programme>
@@ -544,7 +564,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Real Madrid vs Osasuna
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:55 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Th4fAVAZeCJWRcKoLW7koA_96x96.png" />
   </programme>
@@ -592,29 +612,29 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/SrKK55dUkCxe4mJsyshfCg_96x96.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_cf546349-0054-46bc-a56e-be524192f506_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_cf546349-0054-46bc-a56e-be524192f506_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
 ⚔️ Pertandingan: Baltimore Ravens vs Tampa Bay Buccaneers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | Fox EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4o4skCUO63LJdhtbyNbtCQ_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_cf546349-0054-46bc-a56e-be524192f506_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_cf546349-0054-46bc-a56e-be524192f506_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
 ⚔️ Pertandingan: Baltimore Ravens vs Tampa Bay Buccaneers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | Fox EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4o4skCUO63LJdhtbyNbtCQ_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_e24ad76c-848b-45f8-8a60-51e486fc409f_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_e24ad76c-848b-45f8-8a60-51e486fc409f_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -625,7 +645,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CXMe1uLygmmxPU3PNKga7g_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_e24ad76c-848b-45f8-8a60-51e486fc409f_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_e24ad76c-848b-45f8-8a60-51e486fc409f_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -636,7 +656,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CXMe1uLygmmxPU3PNKga7g_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_2989fb19-0c6c-4faf-bdb3-f2625f2a710a_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_2989fb19-0c6c-4faf-bdb3-f2625f2a710a_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -647,18 +667,18 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCVajjIFMyLDIeGymbgJRg_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_2989fb19-0c6c-4faf-bdb3-f2625f2a710a_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_2989fb19-0c6c-4faf-bdb3-f2625f2a710a_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
 ⚔️ Pertandingan: Cincinnati Bengals vs Kansas City Chiefs
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Fox EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCVajjIFMyLDIeGymbgJRg_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_5a398621-5e1d-48a3-8728-9f512fc001cf_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_5a398621-5e1d-48a3-8728-9f512fc001cf_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -669,7 +689,18 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_ebceee2e-f29a-48f2-813d-f992ae92f00e_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_5a398621-5e1d-48a3-8728-9f512fc001cf_s2">
+    <title lang="id">NFL • LIVE</title>
+    <title>NFL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NFL
+⚔️ Pertandingan: Cleveland Browns vs Atlanta Falcons
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | CBS EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_48x48.png" />
+  </programme>
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_ebceee2e-f29a-48f2-813d-f992ae92f00e_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -680,7 +711,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/0vpUGyYGKQ3ILA3rTI-sEA_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_ebceee2e-f29a-48f2-813d-f992ae92f00e_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_ebceee2e-f29a-48f2-813d-f992ae92f00e_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -691,7 +722,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/0vpUGyYGKQ3ILA3rTI-sEA_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_d460ca63-5208-4459-bfbe-931fcfa49c0e_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_d460ca63-5208-4459-bfbe-931fcfa49c0e_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -702,7 +733,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/zHAO1kUGSn_DRsTQBVT0IA_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_d460ca63-5208-4459-bfbe-931fcfa49c0e_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_d460ca63-5208-4459-bfbe-931fcfa49c0e_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -713,51 +744,51 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/zHAO1kUGSn_DRsTQBVT0IA_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_10df26f7-e4c4-4e4c-b3c2-5621437cfa8b_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_10df26f7-e4c4-4e4c-b3c2-5621437cfa8b_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
 ⚔️ Pertandingan: New York Jets vs Denver Broncos
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9j5g8n8KJzW6gbKa8XoPpQ_48x48.png" />
+  </programme>
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_10df26f7-e4c4-4e4c-b3c2-5621437cfa8b_s2">
+    <title lang="id">NFL • LIVE</title>
+    <title>NFL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NFL
+⚔️ Pertandingan: New York Jets vs Denver Broncos
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | Fox EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9j5g8n8KJzW6gbKa8XoPpQ_48x48.png" />
+  </programme>
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_a98049fe-39b1-4aac-9d80-f28222242f74_s1">
+    <title lang="id">NFL • LIVE</title>
+    <title>NFL • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: NFL
+⚔️ Pertandingan: Philadelphia Eagles vs Indianapolis Colts
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
 📡 Jalur: [S1] - Server 2 (SD | Fox EN)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9j5g8n8KJzW6gbKa8XoPpQ_48x48.png" />
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/bY4iY-e4FFsUnDmkn5HDAg_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_10df26f7-e4c4-4e4c-b3c2-5621437cfa8b_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_a98049fe-39b1-4aac-9d80-f28222242f74_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
-⚔️ Pertandingan: New York Jets vs Denver Broncos
+⚔️ Pertandingan: Philadelphia Eagles vs Indianapolis Colts
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
 📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9j5g8n8KJzW6gbKa8XoPpQ_48x48.png" />
-  </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_a98049fe-39b1-4aac-9d80-f28222242f74_s1">
-    <title lang="id">NFL • LIVE</title>
-    <title>NFL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: NFL
-⚔️ Pertandingan: Philadelphia Eagles vs Indianapolis Colts
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/bY4iY-e4FFsUnDmkn5HDAg_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_a98049fe-39b1-4aac-9d80-f28222242f74_s2">
-    <title lang="id">NFL • LIVE</title>
-    <title>NFL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: NFL
-⚔️ Pertandingan: Philadelphia Eagles vs Indianapolis Colts
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Fox EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/bY4iY-e4FFsUnDmkn5HDAg_48x48.png" />
-  </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_12c35382-8873-484a-adec-31e3267725be_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_12c35382-8873-484a-adec-31e3267725be_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -768,7 +799,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/qORI0EhrcHjfv7bkKv7u9A_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_12c35382-8873-484a-adec-31e3267725be_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_12c35382-8873-484a-adec-31e3267725be_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -779,7 +810,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/qORI0EhrcHjfv7bkKv7u9A_48x48.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -797,7 +828,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Texas Tech Red Raiders vs USC Trojans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN2 EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921136.jpg?v=3nf" />
   </programme>
@@ -808,29 +839,29 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Texas Tech Red Raiders vs USC Trojans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN2 EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921136.jpg?v=3nf" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="od_espn-401912974_s1">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="od_espn-401912974_s1">
     <title lang="id">NCAA Women's Basketball • LIVE</title>
     <title>NCAA Women's Basketball • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NCAA Women's Basketball
 ⚔️ Pertandingan: Houston Cougars vs LSU Tigers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921705.jpg?v=3nf" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214081712 +0700" channel="od_espn-401912974_s2">
+  <programme start="20261214010000 +0700" stop="20261214082206 +0700" channel="od_espn-401912974_s2">
     <title lang="id">NCAA Women's Basketball • LIVE</title>
     <title>NCAA Women's Basketball • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NCAA Women's Basketball
 ⚔️ Pertandingan: Houston Cougars vs LSU Tigers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921705.jpg?v=3nf" />
   </programme>
@@ -841,7 +872,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Indiana Pacers vs Detroit Pistons
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" />
   </programme>
@@ -852,7 +883,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Indiana Pacers vs Detroit Pistons
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Home EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" />
   </programme>
@@ -1241,6 +1272,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
   </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-willow_s1">
     <title lang="id">Willow • 24/7 Sports</title>
     <title>Willow • 24/7 Sports</title>
@@ -1262,6 +1304,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-nhl-network-29780_s1">
+    <title lang="id">NHL Network • 24/7 Sports</title>
+    <title>NHL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Ice Hockey
+⚔️ Pertandingan: NHL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-fox-league_s1">
+    <title lang="id">Fox League • 24/7 Sports</title>
+    <title>Fox League • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Rugby League
+⚔️ Pertandingan: Fox League
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-rally-tv_s1">
     <title lang="id">Rally TV • 24/7 Sports</title>
