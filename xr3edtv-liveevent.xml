@@ -324,11 +324,6 @@
     <display-name>⏳ 11:00 [S2] Adelaide 36ers vs Sydney Kings</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875332.jpg?v=3nf" />
   </channel>
-  <channel id="od_tsdb-2621672_s1">
-    <display-name lang="id">⏳ 11:59 [S1] Murray State vs Santa Clara</display-name>
-    <display-name>⏳ 11:59 [S1] Murray State vs Santa Clara</display-name>
-    <icon src="https://damitv.st/img/cards/m/f915c5c05b19e161.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <display-name lang="id">⏳ 13:00 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
     <display-name>⏳ 13:00 [Court 1] HSBC BWF World Tour Finals 2026</display-name>
@@ -358,6 +353,11 @@
     <display-name lang="id">⏳ 16:00 [S1] Știința Poli Timișoara vs Slatina</display-name>
     <display-name>⏳ 16:00 [S1] Știința Poli Timișoara vs Slatina</display-name>
     <icon src="https://damitv.st/img/cards/m/5de12d51773cd395.jpg?v=3nf.t4l" />
+  </channel>
+  <channel id="od_espn-1557470_s1">
+    <display-name lang="id">⏳ 17:00 [S1] Dubai Capitals vs MI Emirates</display-name>
+    <display-name>⏳ 17:00 [S1] Dubai Capitals vs MI Emirates</display-name>
+    <icon src="https://damitv.st/img/chlogos/cricdl-8316f7370b6a-lg.jpg?v=1797117436" />
   </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
@@ -389,7 +389,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261213054743 +0700" stop="20261214074743 +0700" channel="xr3ed-telegram">
+  <programme start="20261213055355 +0700" stop="20261214075355 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -397,7 +397,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213054743 +0700" stop="20261214074743 +0700" channel="xr3ed-coffee">
+  <programme start="20261213055355 +0700" stop="20261214075355 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -500,7 +500,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Washington Wizards vs Charlotte Hornets
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD AUTO</desc>
+📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/NBkMJapxft4V5kvufec4Jg_96x96.png" />
   </programme>
@@ -544,7 +544,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: UFC 335 Oliveira vs Lopes
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S1] - Server 3 (HD | Paramount+ ES)</desc>
+📡 Jalur: [S1] - Server 5 (HD | Paramount+ PT)</desc>
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/790az41796200280.jpg/preview" />
   </programme>
@@ -555,7 +555,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: UFC 335 Oliveira vs Lopes
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 05:00 WIB
-📡 Jalur: [S2] - Server 5 (HD | Paramount+ PT)</desc>
+📡 Jalur: [S2] - Server 2 (SD | Paramount+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://r2.thesportsdb.com/images/media/event/thumb/790az41796200280.jpg/preview" />
   </programme>
@@ -610,7 +610,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Toronto Maple Leafs vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892914.jpg?v=spl2nf" />
   </programme>
@@ -621,7 +621,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Toronto Maple Leafs vs Vegas Golden Knights
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892914.jpg?v=spl2nf" />
   </programme>
@@ -753,7 +753,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Cleveland Cavaliers vs Golden State Warriors
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/NAlGkmv45l1L-3NhwVhDPg_96x96.png" />
   </programme>
@@ -764,7 +764,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Cleveland Cavaliers vs Golden State Warriors
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Home EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/NAlGkmv45l1L-3NhwVhDPg_96x96.png" />
   </programme>
@@ -1097,17 +1097,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nbl/401875332.jpg?v=3nf" />
   </programme>
-  <programme start="20261213115900 +0700" stop="20261213152900 +0700" channel="od_tsdb-2621672_s1">
-    <title lang="id">NCAA Division I Basketball Mens • Kickoff 11:59 WIB</title>
-    <title>NCAA Division I Basketball Mens • Kickoff 11:59 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
-⚔️ Pertandingan: Murray State vs Santa Clara
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 11:59 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/f915c5c05b19e161.jpg?v=3nf.t4l" />
-  </programme>
   <programme start="20261213130000 +0700" stop="20261213163000 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • Kickoff 13:00 WIB</title>
     <title>HSBC BWF World Tour Finals 2026 • Kickoff 13:00 WIB</title>
@@ -1173,6 +1162,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/5de12d51773cd395.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261213170000 +0700" stop="20261213203000 +0700" channel="od_espn-1557470_s1">
+    <title lang="id">International League T20 • Kickoff 17:00 WIB</title>
+    <title>International League T20 • Kickoff 17:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: International League T20
+⚔️ Pertandingan: Dubai Capitals vs MI Emirates
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 17:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/chlogos/cricdl-8316f7370b6a-lg.jpg?v=1797117436" />
   </programme>
   <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
