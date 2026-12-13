@@ -85,26 +85,6 @@
     <display-name>🔴 [S1] WSC Hertha Wels vs SKN ST Polten</display-name>
     <icon src="https://s.312977.com/data/640a591b5cf54a6e9290ce434a1cafa1.png" />
   </channel>
-  <channel id="kltra_dec1c799-3871-4b40-a3e3-6188162_s1">
-    <display-name lang="id">🔴 [S1] Hantharwady United vs Ayeyawady United</display-name>
-    <display-name>🔴 [S1] Hantharwady United vs Ayeyawady United</display-name>
-    <icon src="https://s.312977.com/data/24ec2e3c5bd4395ee3363a20e45fb1e3.png" />
-  </channel>
-  <channel id="kltra_cbbec208-5f72-4dc7-ab26-6188163_s1">
-    <display-name lang="id">🔴 [S1] Yangon City FC vs Dagon FC</display-name>
-    <display-name>🔴 [S1] Yangon City FC vs Dagon FC</display-name>
-    <icon src="https://s.312977.com/data/86eb69d0acefa9e47a066b9b81363156.png" />
-  </channel>
-  <channel id="kltra_4807b949-cebf-49d1-a8b7-6214018_s1">
-    <display-name lang="id">🔴 [S1] Yankey Engineering vs Taoyuan Pilots</display-name>
-    <display-name>🔴 [S1] Yankey Engineering vs Taoyuan Pilots</display-name>
-    <icon src="https://s.312977.com/data/f68304197516bd7a862db42e2f4b9c7f.png" />
-  </channel>
-  <channel id="kltra_d74e8c37-4728-4062-bb1d-6190185_s1">
-    <display-name lang="id">🔴 [S1] Formosa Dreamers vs Taipei Taishin Mars</display-name>
-    <display-name>🔴 [S1] Formosa Dreamers vs Taipei Taishin Mars</display-name>
-    <icon src="https://s.312977.com/data/cdcb31ac43a72cdf193c78792d7ed1d7.png" />
-  </channel>
   <channel id="od_tsdb-2513044_s1">
     <display-name lang="id">⏳ 18:00 [S1] Farense vs Amarante</display-name>
     <display-name>⏳ 18:00 [S1] Farense vs Amarante</display-name>
@@ -149,16 +129,6 @@
     <display-name lang="id">⏳ 18:15 [S1] Korona Kielce vs Jagiellonia Białystok</display-name>
     <display-name>⏳ 18:15 [S1] Korona Kielce vs Jagiellonia Białystok</display-name>
     <icon src="https://damitv.st/img/cards/m/d226310fd9a17d36.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_mm-own-5b1752de91_s1">
-    <display-name lang="id">⏳ 18:15 [S1] PSV Eindhoven vs Telstar</display-name>
-    <display-name>⏳ 18:15 [S1] PSV Eindhoven vs Telstar</display-name>
-    <icon src="https://damitv.st/img/cards/ned.1/401875514.jpg?v=3nf" />
-  </channel>
-  <channel id="od_mm-own-5b1752de91_s2">
-    <display-name lang="id">⏳ 18:15 [S2] PSV Eindhoven vs Telstar</display-name>
-    <display-name>⏳ 18:15 [S2] PSV Eindhoven vs Telstar</display-name>
-    <icon src="https://damitv.st/img/cards/ned.1/401875514.jpg?v=3nf" />
   </channel>
   <channel id="od_tsdb-2556973_s1">
     <display-name lang="id">⏳ 18:30 [S1] Carpi vs Trento</display-name>
@@ -255,7 +225,12 @@
     <display-name>⏳ 20:00 [S1] Eibar vs Sporting Gijón</display-name>
     <icon src="https://damitv.st/img/cards/esp.2/401883091.jpg?v=3nf" />
   </channel>
-  <programme start="20261213154351 +0700" stop="20261214174351 +0700" channel="xr3ed-telegram">
+  <channel id="od_tsdb-2493538_s1">
+    <display-name lang="id">⏳ 20:00 [S1] Neuchâtel Xamax vs Wil</display-name>
+    <display-name>⏳ 20:00 [S1] Neuchâtel Xamax vs Wil</display-name>
+    <icon src="https://damitv.st/img/cards/m/25287d2786eda09d.jpg?v=3nf.t4l" />
+  </channel>
+  <programme start="20261213154757 +0700" stop="20261214174757 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -263,7 +238,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213154351 +0700" stop="20261214174351 +0700" channel="xr3ed-coffee">
+  <programme start="20261213154757 +0700" stop="20261214174757 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -348,7 +323,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/38f87b3e87d1d0ab1a06cb3cdddbd868.png" />
   </programme>
-  <programme start="20261213040000 +0700" stop="20261213211351 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
+  <programme start="20261213040000 +0700" stop="20261213211757 +0700" channel="kltra_299e767f-e2e7-46b3-b4e3-7b7a035e3802_c1">
     <title lang="id">HSBC BWF World Tour Finals 2026 • LIVE</title>
     <title>HSBC BWF World Tour Finals 2026 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: HSBC BWF World Tour Finals 2026
@@ -435,50 +410,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/640a591b5cf54a6e9290ce434a1cafa1.png" />
-  </programme>
-  <programme start="20261213160000 +0700" stop="20261213193000 +0700" channel="kltra_dec1c799-3871-4b40-a3e3-6188162_s1">
-    <title lang="id">Myanmar National Champ • LIVE</title>
-    <title>Myanmar National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Myanmar National Championship
-⚔️ Pertandingan: Hantharwady United vs Ayeyawady United
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/24ec2e3c5bd4395ee3363a20e45fb1e3.png" />
-  </programme>
-  <programme start="20261213160000 +0700" stop="20261213193000 +0700" channel="kltra_cbbec208-5f72-4dc7-ab26-6188163_s1">
-    <title lang="id">Myanmar National Champ • LIVE</title>
-    <title>Myanmar National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Myanmar National Championship
-⚔️ Pertandingan: Yangon City FC vs Dagon FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/86eb69d0acefa9e47a066b9b81363156.png" />
-  </programme>
-  <programme start="20261213160000 +0700" stop="20261213193000 +0700" channel="kltra_4807b949-cebf-49d1-a8b7-6214018_s1">
-    <title lang="id">Taiwan Professional Men's Basketball League • LIVE</title>
-    <title>Taiwan Professional Men's Basketball League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Taiwan Professional Men's Basketball League
-⚔️ Pertandingan: Yankey Engineering vs Taoyuan Pilots
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/f68304197516bd7a862db42e2f4b9c7f.png" />
-  </programme>
-  <programme start="20261213160000 +0700" stop="20261213193000 +0700" channel="kltra_d74e8c37-4728-4062-bb1d-6190185_s1">
-    <title lang="id">Taiwan Professional Basketball League • LIVE</title>
-    <title>Taiwan Professional Basketball League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Taiwan Professional Basketball League
-⚔️ Pertandingan: Formosa Dreamers vs Taipei Taishin Mars
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/cdcb31ac43a72cdf193c78792d7ed1d7.png" />
   </programme>
   <programme start="20261213180000 +0700" stop="20261213213000 +0700" channel="od_tsdb-2513044_s1">
     <title lang="id">Portuguese LigaPro • Kickoff 18:00 WIB</title>
@@ -578,28 +509,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/d226310fd9a17d36.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261213181500 +0700" stop="20261213214500 +0700" channel="od_mm-own-5b1752de91_s1">
-    <title lang="id">Eredivisie • Kickoff 18:15 WIB</title>
-    <title>Eredivisie • Kickoff 18:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Eredivisie
-⚔️ Pertandingan: PSV Eindhoven vs Telstar
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 18:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/ned.1/401875514.jpg?v=3nf" />
-  </programme>
-  <programme start="20261213181500 +0700" stop="20261213214500 +0700" channel="od_mm-own-5b1752de91_s2">
-    <title lang="id">Eredivisie • Kickoff 18:15 WIB</title>
-    <title>Eredivisie • Kickoff 18:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Eredivisie
-⚔️ Pertandingan: PSV Eindhoven vs Telstar
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 18:15 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN NL)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/ned.1/401875514.jpg?v=3nf" />
   </programme>
   <programme start="20261213183000 +0700" stop="20261213220000 +0700" channel="od_tsdb-2556973_s1">
     <title lang="id">Italian Serie C Girone A • Kickoff 18:30 WIB</title>
@@ -809,5 +718,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.2/401883091.jpg?v=3nf" />
+  </programme>
+  <programme start="20261213200000 +0700" stop="20261213233000 +0700" channel="od_tsdb-2493538_s1">
+    <title lang="id">Swiss Challenge League • Kickoff 20:00 WIB</title>
+    <title>Swiss Challenge League • Kickoff 20:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Swiss Challenge League
+⚔️ Pertandingan: Neuchâtel Xamax vs Wil
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 20:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/25287d2786eda09d.jpg?v=3nf.t4l" />
   </programme>
 </tv>
