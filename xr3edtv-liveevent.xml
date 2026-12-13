@@ -50,6 +50,16 @@
     <display-name>🔴 [S1] Granada vs Girona</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Fn_X2IO4-1ACuTemcHkDEw_96x96.png" />
   </channel>
+  <channel id="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s1">
+    <display-name lang="id">🔴 [S1] Club Brugge vs KVC Westerlo</display-name>
+    <display-name>🔴 [S1] Club Brugge vs KVC Westerlo</display-name>
+    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
+  </channel>
+  <channel id="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s2">
+    <display-name lang="id">🔴 [S2] Club Brugge vs KVC Westerlo</display-name>
+    <display-name>🔴 [S2] Club Brugge vs KVC Westerlo</display-name>
+    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
+  </channel>
   <channel id="kltra_3d5f2230-2661-4af6-a22c-5915836_s1">
     <display-name lang="id">🔴 [S1] Hibernian FC vs Glasgow Rangers</display-name>
     <display-name>🔴 [S1] Hibernian FC vs Glasgow Rangers</display-name>
@@ -175,11 +185,6 @@
     <display-name>🔴 [S2] Willem II vs ADO Den Haag</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/dJxW7JzpyiA_hNx-Lf-bww_96x96.png" />
   </channel>
-  <channel id="kltra_8d7611cc-ec12-4296-a1d2-6135734_s1">
-    <display-name lang="id">🔴 [S1] FC Salzburg vs Wolfsberger AC</display-name>
-    <display-name>🔴 [S1] FC Salzburg vs Wolfsberger AC</display-name>
-    <icon src="https://s.312977.com/data/8e2b48db1281161dead6af825f456753.png" />
-  </channel>
   <channel id="kltra_4a855b17-34d1-415b-afc2-834fba29020e_s1">
     <display-name lang="id">🔴 [S1] Eibar vs Sporting Gijon</display-name>
     <display-name>🔴 [S1] Eibar vs Sporting Gijon</display-name>
@@ -219,11 +224,6 @@
     <display-name lang="id">🔴 [S1] VFL Bochum vs FC Heidenheim 1846</display-name>
     <display-name>🔴 [S1] VFL Bochum vs FC Heidenheim 1846</display-name>
     <icon src="https://s.312977.com/data/67a57d102cef8dbc0a456bce3e2230e4.png" />
-  </channel>
-  <channel id="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s1">
-    <display-name lang="id">🔴 [S1] Club Brugge vs KVC Westerlo</display-name>
-    <display-name>🔴 [S1] Club Brugge vs KVC Westerlo</display-name>
-    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
   </channel>
   <channel id="kltra_440c625c-1efa-4767-bc2d-6134856_s1">
     <display-name lang="id">🔴 [S1] Atromitos Athinon vs Olympiacos Piraeus</display-name>
@@ -530,7 +530,22 @@
     <display-name>⏳ 14/12 00:00 [S1] Slavia Prague vs Slovan Liberec</display-name>
     <icon src="https://damitv.st/img/cards/m/4082d9203e457f81.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261213200814 +0700" stop="20261214220814 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-247-willow_s1">
+    <display-name lang="id">[S1] Willow</display-name>
+    <display-name>[S1] Willow</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-cricket_s1">
+    <display-name lang="id">[S1] Fox Cricket</display-name>
+    <display-name>[S1] Fox Cricket</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </channel>
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261213201303 +0700" stop="20261214221303 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -538,7 +553,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261213200814 +0700" stop="20261214220814 +0700" channel="xr3ed-coffee">
+  <programme start="20261213201303 +0700" stop="20261214221303 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -579,60 +594,82 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/7493dfd7ea143749.jpg?v=3nf.t4s" />
   </programme>
-  <programme start="20261213213814 +0700" stop="20261214043000 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
+  <programme start="20261213214303 +0700" stop="20261214043000 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
 ⚔️ Pertandingan: NFL
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:38 WIB
+⏰ Kickoff: 21:43 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_American_Football.png" />
   </programme>
-  <programme start="20261213213814 +0700" stop="20261214020000 +0700" channel="od_mm-own-3b73e2f3b5_s1">
+  <programme start="20261213214303 +0700" stop="20261214020000 +0700" channel="od_mm-own-3b73e2f3b5_s1">
     <title lang="id">Primeira Liga • LIVE</title>
     <title>Primeira Liga • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Primeira Liga
 ⚔️ Pertandingan: Casa Pia vs C.D. Nacional
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:38 WIB
+⏰ Kickoff: 21:43 WIB
 📡 Jalur: [S1] - Beesport - Portugal Sport TV 1 BU</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/por.1/401885374.jpg?v=3nf" />
   </programme>
-  <programme start="20261213213814 +0700" stop="20261214014500 +0700" channel="kltra_d76b0a16-35fb-41ae-ad4f-6ad2cb7e1a94_s1">
+  <programme start="20261213214303 +0700" stop="20261214014500 +0700" channel="kltra_d76b0a16-35fb-41ae-ad4f-6ad2cb7e1a94_s1">
     <title lang="id">LaLiga • LIVE</title>
     <title>LaLiga • LIVE</title>
     <desc lang="id">🏆 Kompetisi: La Liga
 ⚔️ Pertandingan: Deportivo La Coruna vs Athletic Club
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:38 WIB
+⏰ Kickoff: 21:43 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/inCIPy4Y90tsk9qG5u5HBQ_96x96.png" />
   </programme>
-  <programme start="20261213213814 +0700" stop="20261214014500 +0700" channel="kltra_d76b0a16-35fb-41ae-ad4f-6ad2cb7e1a94_s2">
+  <programme start="20261213214303 +0700" stop="20261214014500 +0700" channel="kltra_d76b0a16-35fb-41ae-ad4f-6ad2cb7e1a94_s2">
     <title lang="id">LaLiga • LIVE</title>
     <title>LaLiga • LIVE</title>
     <desc lang="id">🏆 Kompetisi: La Liga
 ⚔️ Pertandingan: Deportivo La Coruna vs Athletic Club
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:38 WIB
+⏰ Kickoff: 21:43 WIB
 📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/inCIPy4Y90tsk9qG5u5HBQ_96x96.png" />
   </programme>
-  <programme start="20261213213814 +0700" stop="20261214014500 +0700" channel="kltra_8ca34776-5b57-4856-894a-5b5f613366d3_s1">
+  <programme start="20261213214303 +0700" stop="20261214014500 +0700" channel="kltra_8ca34776-5b57-4856-894a-5b5f613366d3_s1">
     <title lang="id">LaLiga 2 • LIVE</title>
     <title>LaLiga 2 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Segunda Division
 ⚔️ Pertandingan: Granada vs Girona
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:38 WIB
+⏰ Kickoff: 21:43 WIB
 📡 Jalur: [S1] - Beesport - LaLiga Hypermotion</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Fn_X2IO4-1ACuTemcHkDEw_96x96.png" />
+  </programme>
+  <programme start="20261213220000 +0700" stop="20261214013000 +0700" channel="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s1">
+    <title lang="id">Belgian Pro League • LIVE</title>
+    <title>Belgian Pro League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Belgian Pro League
+⚔️ Pertandingan: Club Brugge vs KVC Westerlo
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 22:00 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
+  </programme>
+  <programme start="20261213220000 +0700" stop="20261214013000 +0700" channel="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s2">
+    <title lang="id">Belgian Pro League • LIVE</title>
+    <title>Belgian Pro League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Belgian Pro League
+⚔️ Pertandingan: Club Brugge vs KVC Westerlo
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 22:00 WIB
+📡 Jalur: [S2] - Beesport - DAZN UK 9</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
   </programme>
   <programme start="20261213220000 +0700" stop="20261214013000 +0700" channel="kltra_3d5f2230-2661-4af6-a22c-5915836_s1">
     <title lang="id">Scottish League Cup • LIVE</title>
@@ -685,7 +722,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sunderland vs Nottingham Forest
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | Stan Sport EN-AU)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/CQFeTfHrtxqgr3VKWtTwfA_96x96.png" />
   </programme>
@@ -696,7 +733,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sunderland vs Nottingham Forest
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/CQFeTfHrtxqgr3VKWtTwfA_96x96.png" />
   </programme>
@@ -740,7 +777,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Brighton &amp; Hove Albion vs Everton
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/EKIe0e-ZIphOcfQAwsuEEQ_96x96.png" />
   </programme>
@@ -872,7 +909,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Groningen vs Feyenoord
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/efkaF1E3Z9UbMSO0VC9WJQ_96x96.png" />
   </programme>
@@ -894,7 +931,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Willem II vs ADO Den Haag
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Server 2 (SD | ESPN NL)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/dJxW7JzpyiA_hNx-Lf-bww_96x96.png" />
   </programme>
@@ -908,17 +945,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Beesport - NL ESPN 1</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/dJxW7JzpyiA_hNx-Lf-bww_96x96.png" />
-  </programme>
-  <programme start="20261213203000 +0700" stop="20261214000000 +0700" channel="kltra_8d7611cc-ec12-4296-a1d2-6135734_s1">
-    <title lang="id">Austrian National Champ • LIVE</title>
-    <title>Austrian National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Austrian National Championship
-⚔️ Pertandingan: FC Salzburg vs Wolfsberger AC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 20:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/8e2b48db1281161dead6af825f456753.png" />
   </programme>
   <programme start="20261213200000 +0700" stop="20261213233000 +0700" channel="kltra_4a855b17-34d1-415b-afc2-834fba29020e_s1">
     <title lang="id">LaLiga 2 • LIVE</title>
@@ -1007,17 +1033,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Beesport - Sky Bundesliga 4</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/67a57d102cef8dbc0a456bce3e2230e4.png" />
-  </programme>
-  <programme start="20261213220000 +0700" stop="20261214013000 +0700" channel="kltra_c7bf2ecd-6852-41b1-bb48-6142284_s1">
-    <title lang="id">Belgian Pro League • LIVE</title>
-    <title>Belgian Pro League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Belgian Pro League
-⚔️ Pertandingan: Club Brugge vs KVC Westerlo
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 22:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/9fb591fe55b9723d6292bc56ffabeeee.png" />
   </programme>
   <programme start="20261213220000 +0700" stop="20261214013000 +0700" channel="kltra_440c625c-1efa-4767-bc2d-6134856_s1">
     <title lang="id">Greek National Champ • LIVE</title>
@@ -1689,5 +1704,38 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/4082d9203e457f81.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-247-willow_s1">
+    <title lang="id">Willow • 24/7 Sports</title>
+    <title>Willow • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Willow
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </programme>
+  <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-247-fox-cricket_s1">
+    <title lang="id">Fox Cricket • 24/7 Sports</title>
+    <title>Fox Cricket • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Fox Cricket
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261213000000 +0700" stop="20261214000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
