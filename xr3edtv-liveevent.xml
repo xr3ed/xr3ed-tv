@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="od_mm-mot-dl-bbd8703769_s1">
+    <display-name lang="id">🔴 [S1] Fia European Proathlete Rally</display-name>
+    <display-name>🔴 [S1] Fia European Proathlete Rally</display-name>
+    <icon src="https://damitv.st/img/chlogos/mot2-002975f37370.jpg" />
+  </channel>
   <channel id="kltra_9c190a43-be47-45c6-b924-6196392_s1">
     <display-name lang="id">🔴 [S1] FC Van Charentsavan vs Alashkert</display-name>
     <display-name>🔴 [S1] FC Van Charentsavan vs Alashkert</display-name>
@@ -44,16 +49,6 @@
     <display-name lang="id">🔴 [S1] Kickstart Karnataka FC (W) vs Nita Football Academy (W)</display-name>
     <display-name>🔴 [S1] Kickstart Karnataka FC (W) vs Nita Football Academy (W)</display-name>
     <icon src="https://s.312977.com/data/a873e6a046c677c349b9000529f7d203.jpg" />
-  </channel>
-  <channel id="kltra_2d0d95cb-51bc-46a9-815e-6196388_s1">
-    <display-name lang="id">🔴 [S1] Yangon United vs Shan United FC</display-name>
-    <display-name>🔴 [S1] Yangon United vs Shan United FC</display-name>
-    <icon src="https://s.312977.com/data/be79648b1d181d6d29984f6ab628d47d.png" />
-  </channel>
-  <channel id="kltra_0d03fd9d-d388-4247-961f-6179812_s1">
-    <display-name lang="id">🔴 [S1] Thitsar Arman FC vs Chinland FC</display-name>
-    <display-name>🔴 [S1] Thitsar Arman FC vs Chinland FC</display-name>
-    <icon src="https://s.312977.com/data/50650b4d923ef942130171477b2f0296.png" />
   </channel>
   <channel id="od_tsdb-2624426_s1">
     <display-name lang="id">⏳ 19:00 [S1] WWE RAW #1751</display-name>
@@ -244,12 +239,7 @@
     <display-name>[S1] Fox League</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </channel>
-  <channel id="od_247-rally-tv_s1">
-    <display-name lang="id">[S1] Rally TV</display-name>
-    <display-name>[S1] Rally TV</display-name>
-    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
-  </channel>
-  <programme start="20261214154213 +0700" stop="20261215174213 +0700" channel="xr3ed-telegram">
+  <programme start="20261214154709 +0700" stop="20261215174709 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -257,13 +247,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214154213 +0700" stop="20261215174213 +0700" channel="xr3ed-coffee">
+  <programme start="20261214154709 +0700" stop="20261215174709 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261214174500 +0700" stop="20261214211500 +0700" channel="od_mm-mot-dl-bbd8703769_s1">
+    <title lang="id">Motorsport • LIVE</title>
+    <title>Motorsport • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Fia European Proathlete Rally
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 17:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/chlogos/mot2-002975f37370.jpg" />
   </programme>
   <programme start="20261214173000 +0700" stop="20261214210000 +0700" channel="kltra_9c190a43-be47-45c6-b924-6196392_s1">
     <title lang="id">Armenian National Champ • LIVE</title>
@@ -341,28 +342,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/a873e6a046c677c349b9000529f7d203.jpg" />
-  </programme>
-  <programme start="20261214160000 +0700" stop="20261214193000 +0700" channel="kltra_2d0d95cb-51bc-46a9-815e-6196388_s1">
-    <title lang="id">Myanmar National Champ • LIVE</title>
-    <title>Myanmar National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Myanmar National Championship
-⚔️ Pertandingan: Yangon United vs Shan United FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/be79648b1d181d6d29984f6ab628d47d.png" />
-  </programme>
-  <programme start="20261214160000 +0700" stop="20261214193000 +0700" channel="kltra_0d03fd9d-d388-4247-961f-6179812_s1">
-    <title lang="id">Myanmar National Champ • LIVE</title>
-    <title>Myanmar National Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Myanmar National Championship
-⚔️ Pertandingan: Thitsar Arman FC vs Chinland FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/50650b4d923ef942130171477b2f0296.png" />
   </programme>
   <programme start="20261214190000 +0700" stop="20261214223000 +0700" channel="od_tsdb-2624426_s1">
     <title lang="id">WWE • Kickoff 19:00 WIB</title>
@@ -780,16 +759,5 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
-  </programme>
-  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-rally-tv_s1">
-    <title lang="id">Rally TV • 24/7 Sports</title>
-    <title>Rally TV • 24/7 Sports</title>
-    <desc lang="id">🏆 Kompetisi: Motorsport
-⚔️ Pertandingan: Rally TV
-⚡ Status: SIARAN 24/7
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
