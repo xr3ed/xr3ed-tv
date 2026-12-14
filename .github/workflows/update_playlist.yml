@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [dtv-live-ingest]
 
 permissions:
   contents: write
@@ -25,6 +27,7 @@ jobs:
           python-version: '3.10'
 
       - name: Setup Node.js
+        if: github.event_name != 'repository_dispatch'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -35,11 +38,13 @@ jobs:
           pip install cryptography python-dotenv pillow
 
       - name: Verify Chrome for Resolver
+        if: github.event_name != 'repository_dispatch'
         run: |
           which google-chrome || which chromium-browser || which chromium || true
           google-chrome --version || chromium --version || true
 
       - name: Sync Master, Nasional & Live Event Playlists
+        if: github.event_name != 'repository_dispatch'
         env:
           XR3EDTV_API_BASE: ${{ secrets.XR3EDTV_API_BASE }}
           XR3EDTV_XOR_KEY: ${{ secrets.XR3EDTV_XOR_KEY }}
@@ -64,6 +69,7 @@ jobs:
           python scripts/sync_liveevent.py
 
       - name: Sync RBTV Live Event 2 Playlist
+        if: github.event_name != 'repository_dispatch'
         continue-on-error: true
         env:
           RBTV_MAIN_URL: ${{ secrets.RBTV_MAIN_URL }}
@@ -92,6 +98,7 @@ jobs:
           python scripts/sync_rbtv.py
 
       - name: Sync Live Event 3 Playlist
+        if: github.event_name != 'repository_dispatch'
         continue-on-error: true
         env:
           EVENT3_BASE_URL: ${{ secrets.EVENT3_BASE_URL }}
@@ -122,6 +129,7 @@ jobs:
           python scripts/sync_dtv.py
 
       - name: Sync BoneTV Playlist (xr3ed-btv.m3u)
+        if: github.event_name != 'repository_dispatch'
         continue-on-error: true
         env:
           BTV_WORKER_URLS: ${{ secrets.BTV_WORKER_URLS }}
