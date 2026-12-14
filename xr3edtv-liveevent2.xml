@@ -21,8 +21,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/d58679a65757c970cb9c85a7dee3c8c7.png!w80" />
   </channel>
   <channel id="rbtv-4433914">
-    <display-name lang="id">🔴 Eldense vs Andorra CF</display-name>
-    <display-name>🔴 Eldense vs Andorra CF</display-name>
+    <display-name lang="id">🔴 [S1] Eldense vs Andorra CF</display-name>
+    <display-name>🔴 [S1] Eldense vs Andorra CF</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1d6e461df015562ab49d5b6af780d256.png!w80" />
   </channel>
   <channel id="rbtv-4462182">
@@ -146,8 +146,8 @@
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </channel>
   <channel id="rbtv-1981263">
-    <display-name lang="id">🔴 World Snooker Tour-Snooker</display-name>
-    <display-name>🔴 World Snooker Tour-Snooker</display-name>
+    <display-name lang="id">🔴 [S1] World Snooker Tour-Snooker</display-name>
+    <display-name>🔴 [S1] World Snooker Tour-Snooker</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
   <channel id="rbtv-4421440">
@@ -270,7 +270,12 @@
     <display-name>⏳ 08:00 Chicago Bulls vs Miami Heat</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/70e335a8c03af5d4f842240e76c9ae40.png!w80" />
   </channel>
-  <programme start="20261215003246 +0700" stop="20261216023246 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2301847">
+    <display-name lang="id">⏳ 08:00 Dallas Mavericks vs Milwaukee Bucks</display-name>
+    <display-name>⏳ 08:00 Dallas Mavericks vs Milwaukee Bucks</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png!w80" />
+  </channel>
+  <programme start="20261215003732 +0700" stop="20261216023732 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -278,7 +283,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261215003246 +0700" stop="20261216023246 +0700" channel="xr3ed-coffee">
+  <programme start="20261215003732 +0700" stop="20261216023732 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -315,7 +320,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Eldense vs Andorra CF
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:30 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 2 Server (Auto-Failover)</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1d6e461df015562ab49d5b6af780d256.png!w80" />
   </programme>
@@ -561,7 +566,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ce2a22b6a9f9ed26a8b24b6fe8793f87.jfif!w80" />
   </programme>
-  <programme start="20261214225000 +0700" stop="20261215060246 +0700" channel="rbtv-1981265">
+  <programme start="20261214225000 +0700" stop="20261215060732 +0700" channel="rbtv-1981265">
     <title lang="id">IWF Qualifier I • LIVE</title>
     <title>IWF Qualifier I • LIVE</title>
     <desc lang="id">🏆 Kompetisi: IWF Qualifier I (Golf)
@@ -572,7 +577,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261214200000 +0700" stop="20261215060246 +0700" channel="rbtv-2304244">
+  <programme start="20261214200000 +0700" stop="20261215060732 +0700" channel="rbtv-2304244">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <title>Livoli Divisi 1 2027 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Livoli Divisi 1 2027 Rayon Jawa, Bali &amp; Nusa Tenggara (Voli)
@@ -583,14 +588,14 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261214200000 +0700" stop="20261215060246 +0700" channel="rbtv-1981263">
+  <programme start="20261214200000 +0700" stop="20261215060732 +0700" channel="rbtv-1981263">
     <title lang="id">World Snooker Tour-Snooker • LIVE</title>
     <title>World Snooker Tour-Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: World Snooker Tour-Snooker (Golf)
 ⚽ Pertandingan: World Snooker Tour-Snooker
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 14/12 20:00 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 2 Server (Auto-Failover)</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
@@ -857,5 +862,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/70e335a8c03af5d4f842240e76c9ae40.png!w80" />
+  </programme>
+  <programme start="20261215080000 +0700" stop="20261215113000 +0700" channel="rbtv-2301847">
+    <title lang="id">NBA • Kickoff 08:00 WIB</title>
+    <title>NBA • Kickoff 08:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NBA (Basket)
+⚽ Pertandingan: Dallas Mavericks vs Milwaukee Bucks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 08:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png!w80" />
   </programme>
 </tv>
