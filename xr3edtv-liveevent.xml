@@ -15,6 +15,11 @@
     <display-name>🔴 [S1] Juventus vs Monza</display-name>
     <icon src="https://damitv.st/img/cards/ita.1/401874783.jpg?v=light1nf" />
   </channel>
+  <channel id="od_mm-own-0917ecea4e_s2">
+    <display-name lang="id">🔴 [S2] Juventus vs Monza</display-name>
+    <display-name>🔴 [S2] Juventus vs Monza</display-name>
+    <icon src="https://damitv.st/img/cards/ita.1/401874783.jpg?v=light1nf" />
+  </channel>
   <channel id="kltra_11626869-330a-4bc9-b2e7-6196462_s1">
     <display-name lang="id">🔴 [S1] Beitar Jerusalem FC vs Hapoel Tel Aviv FC</display-name>
     <display-name>🔴 [S1] Beitar Jerusalem FC vs Hapoel Tel Aviv FC</display-name>
@@ -65,15 +70,15 @@
     <display-name>🔴 [S1] Ferencvarosi TC Budapest vs Puskas Akademia FC</display-name>
     <icon src="https://s.312977.com/data/bbb843879cba9151c2e1627c0b75d062.png" />
   </channel>
+  <channel id="kltra_liveevents_44936319_s1">
+    <display-name lang="id">🔴 [S1] AEL Limassol (w) vs Dikefalos Geriou (w)</display-name>
+    <display-name>🔴 [S1] AEL Limassol (w) vs Dikefalos Geriou (w)</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </channel>
   <channel id="kltra_21b1e2e3-c7b8-4b23-b779-6167295_s1">
     <display-name lang="id">🔴 [S1] Ironi Kiryat Ata vs Hapoel Holon BC</display-name>
     <display-name>🔴 [S1] Ironi Kiryat Ata vs Hapoel Holon BC</display-name>
     <icon src="https://s.312977.com/data/80e7562f297503bc772ae960d073f0eb.png" />
-  </channel>
-  <channel id="kltra_liveevents_44936320_s1">
-    <display-name lang="id">🔴 [S1] AEK Larnaka (w) vs Apollon Limassol (w)</display-name>
-    <display-name>🔴 [S1] AEK Larnaka (w) vs Apollon Limassol (w)</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="kltra_18c5ef9d-d1cf-4db4-a016-6167293_s1">
     <display-name lang="id">🔴 [S1] Maccabi Ashdod vs Hapoel Eilat</display-name>
@@ -108,6 +113,11 @@
   <channel id="kltra_dd6017b7-f6cd-45b0-a867-6196474_s1">
     <display-name lang="id">⏳ 02:30 [S1] Barletta Calcio vs Sorrento Calcio</display-name>
     <display-name>⏳ 02:30 [S1] Barletta Calcio vs Sorrento Calcio</display-name>
+    <icon src="https://s.312977.com/data/7129a7bd1985f1d507bc8642d651173b.png" />
+  </channel>
+  <channel id="kltra_dd6017b7-f6cd-45b0-a867-6196474_s2">
+    <display-name lang="id">⏳ 02:30 [S2] Barletta Calcio vs Sorrento Calcio</display-name>
+    <display-name>⏳ 02:30 [S2] Barletta Calcio vs Sorrento Calcio</display-name>
     <icon src="https://s.312977.com/data/7129a7bd1985f1d507bc8642d651173b.png" />
   </channel>
   <channel id="od_mm-own-165ad2d217_s1">
@@ -355,7 +365,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261215002218 +0700" stop="20261216022218 +0700" channel="xr3ed-telegram">
+  <programme start="20261215002716 +0700" stop="20261216022716 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -363,7 +373,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261215002218 +0700" stop="20261216022218 +0700" channel="xr3ed-coffee">
+  <programme start="20261215002716 +0700" stop="20261216022716 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -371,14 +381,25 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261215015218 +0700" stop="20261215061500 +0700" channel="od_mm-own-0917ecea4e_s1">
+  <programme start="20261215015716 +0700" stop="20261215061500 +0700" channel="od_mm-own-0917ecea4e_s1">
     <title lang="id">Serie A • LIVE</title>
     <title>Serie A • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Serie A
 ⚔️ Pertandingan: Juventus vs Monza
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:52 WIB
+⏰ Kickoff: 01:57 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ita.1/401874783.jpg?v=light1nf" />
+  </programme>
+  <programme start="20261215015716 +0700" stop="20261215061500 +0700" channel="od_mm-own-0917ecea4e_s2">
+    <title lang="id">Serie A • LIVE</title>
+    <title>Serie A • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Serie A
+⚔️ Pertandingan: Juventus vs Monza
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 01:57 WIB
+📡 Jalur: [S2] - Server 2 (SD | Paramount+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ita.1/401874783.jpg?v=light1nf" />
   </programme>
@@ -492,6 +513,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/bbb843879cba9151c2e1627c0b75d062.png" />
   </programme>
+  <programme start="20261215013000 +0700" stop="20261215050000 +0700" channel="kltra_liveevents_44936319_s1">
+    <title lang="id">Women Champ • LIVE</title>
+    <title>Women Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Women Championship
+⚔️ Pertandingan: AEL Limassol (w) vs Dikefalos Geriou (w)
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 01:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </programme>
   <programme start="20261215011500 +0700" stop="20261215044500 +0700" channel="kltra_21b1e2e3-c7b8-4b23-b779-6167295_s1">
     <title lang="id">Israeli Basketball Super League • LIVE</title>
     <title>Israeli Basketball Super League • LIVE</title>
@@ -502,17 +534,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/80e7562f297503bc772ae960d073f0eb.png" />
-  </programme>
-  <programme start="20261215011500 +0700" stop="20261215044500 +0700" channel="kltra_liveevents_44936320_s1">
-    <title lang="id">Women Champ • LIVE</title>
-    <title>Women Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Women Championship
-⚔️ Pertandingan: AEK Larnaka (w) vs Apollon Limassol (w)
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:15 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261215010500 +0700" stop="20261215043500 +0700" channel="kltra_18c5ef9d-d1cf-4db4-a016-6167293_s1">
     <title lang="id">Israeli Basketball Super League • LIVE</title>
@@ -587,7 +608,18 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Barletta Calcio vs Sorrento Calcio
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 02:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/7129a7bd1985f1d507bc8642d651173b.png" />
+  </programme>
+  <programme start="20261215023000 +0700" stop="20261215060000 +0700" channel="kltra_dd6017b7-f6cd-45b0-a867-6196474_s2">
+    <title lang="id">Italian Third Division • Kickoff 02:30 WIB</title>
+    <title>Italian Third Division • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Italian Third Division
+⚔️ Pertandingan: Barletta Calcio vs Sorrento Calcio
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/7129a7bd1985f1d507bc8642d651173b.png" />
   </programme>
