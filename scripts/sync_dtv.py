@@ -7,9 +7,13 @@ lewat Worker batch probe, membersihkan poster header agar netral, dan mendistrib
 URL stream secara merata ke Worker sehat.
 """
 
+import base64
+import hashlib
+import hmac
 import io
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -18,6 +22,11 @@ import xml.sax.saxutils as saxutils
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+try:
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+except ImportError:
+    AESGCM = None
 
 try:
     from PIL import Image
@@ -171,12 +180,154 @@ def build_event_pool(
     return build_weighted_pool(dedicated) or fallback_pool
 
 
+def fetch_raw_catalog_direct() -> dict | None:
+    """Fallback langsung V2 init -> challenge -> decrypt dari runner (non-CF IP) jika Bridge/CF terkena 429/403."""
+    if AESGCM is None:
+        return None
+    base_url = clean_env("DOPAMINE_BASE_URL").rstrip("/")
+    init_path = clean_env("DOPAMINE_INIT_PATH")
+    sync_path = clean_env("DOPAMINE_SYNC_PATH")
+    ua = clean_env("DOPAMINE_USER_AGENT")
+    app_ver = clean_env("DOPAMINE_APP_VERSION", "1.0.9") or "1.0.9"
+    v2_secret = clean_env("DOPAMINE_V2_SECRET")
+    suffix = clean_env("DOPAMINE_CHALLENGE_SUFFIX")
+    if not (base_url and init_path and sync_path and ua and v2_secret and suffix):
+        return None
+
+    device_id = hashlib.sha256(f"xr3ed-dtv-sync:{v2_secret}".encode("utf-8")).hexdigest()[:16]
+
+    def v2_headers(ts_ms: int, extra: dict | None = None) -> dict[str, str]:
+        sig = hashlib.sha256(f"{device_id}:{ts_ms}:{v2_secret}".encode("utf-8")).hexdigest()
+        h = {
+            "User-Agent": ua,
+            "Accept": "application/json",
+            "X-Device-Id": device_id,
+            "X-Device-Model": "Xiaomi MiBox S",
+            "X-Device-Type": "TV Box",
+            "X-Device-Android": "Android 12 (API 31)",
+            "X-App-Version": app_ver,
+            "X-Device-Exposure": "",
+            "X-App-Timestamp": str(ts_ms),
+            "X-App-Signature-V2": sig,
+            "X-App-Capabilities": "",
+        }
+        if extra:
+            h.update(extra)
+        return h
+
+    req_init = urllib.request.Request(f"{base_url}{init_path}", data=b"", headers=v2_headers(int(time.time() * 1000)), method="POST")
+    with urllib.request.urlopen(req_init, timeout=20) as r1:
+        init_json = json.loads(r1.read().decode("utf-8"))
+    if not init_json.get("success") or not init_json.get("sid") or not init_json.get("nonce"):
+        raise RuntimeError(init_json.get("message") or "Direct V2 init failed")
+
+    sid = str(init_json["sid"])
+    nonce = str(init_json["nonce"])
+    proof = hmac.new(
+        v2_secret.encode("utf-8"),
+        f"{sid}:{nonce}:{device_id}:{suffix}".encode("utf-8"),
+        hashlib.sha256,
+    ).hexdigest()
+
+    req_sync = urllib.request.Request(
+        f"{base_url}{sync_path}",
+        data=b"",
+        headers=v2_headers(int(time.time() * 1000), {"X-Session-Id": sid, "X-Challenge-Proof": proof}),
+        method="POST",
+    )
+    with urllib.request.urlopen(req_sync, timeout=20) as r2:
+        sync_json = json.loads(r2.read().decode("utf-8"))
+    if not sync_json.get("success"):
+        raise RuntimeError(sync_json.get("message") or "Direct V2 sync failed")
+
+    aes_key = hashlib.sha256(f"{v2_secret}:{nonce}:{device_id}:{sid}".encode("utf-8")).digest()
+    iv = base64.b64decode(sync_json["iv"])
+    ct = base64.b64decode(sync_json["d"])
+    tag = base64.b64decode(sync_json["tag"])
+    plain = AESGCM(aes_key).decrypt(iv, ct + tag, None)
+    return json.loads(plain.decode("utf-8"))
+
+
+def seed_catalog_to_workers(workers: list[str], raw_catalog: dict) -> None:
+    payload = json.dumps({"catalog": raw_catalog}).encode("utf-8")
+    ordered = sorted(workers, key=lambda u: 0 if "-w6." in u else 1)
+    for base in ordered:
+        req = urllib.request.Request(
+            f"{base}/catalog-seed",
+            data=payload,
+            headers={
+                "X-Worker-Key": WORKER_KEY,
+                "Content-Type": "application/json",
+                "User-Agent": "xr3ed-tv-sync/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                if resp.status == 200:
+                    print(f"Seeded catalog ke worker {base}", flush=True)
+        except Exception:
+            pass
+
+
+def load_existing_linear_fallback() -> dict | None:
+    """Fallback darurat dari xr3ed-dtv.m3u yang sudah ada agar saluran 24/7 tetap hidup & ter-rotasi."""
+    m3u_path = REPO_ROOT / OUTPUT_FILE
+    if not m3u_path.exists():
+        return None
+    text = m3u_path.read_text(encoding="utf-8", errors="ignore")
+    lines = [ln.strip() for ln in text.splitlines()]
+    rev_cats = {v: k for k, v in CATEGORY_LABELS.items()}
+    channels = []
+    seen_ids = set()
+    meta: dict[str, str] = {}
+    for ln in lines:
+        if ln.startswith("#EXTINF:"):
+            meta = {}
+            for attr in ("tvg-id", "tvg-name", "tvg-logo", "group-title"):
+                m = re.search(rf'{attr}="([^"]*)"', ln)
+                if m:
+                    meta[attr] = m.group(1)
+        elif ln.startswith("http") and "/s/" in ln:
+            m_id = re.search(r"/s/([^./?]+)\.(m3u8|mpd|ts)", ln)
+            if not m_id:
+                continue
+            ch_id = urllib.parse.unquote(m_id.group(1))
+            if ch_id in seen_ids or ch_id.startswith("event_"):
+                continue
+            seen_ids.add(ch_id)
+            grp_disp = meta.get("group-title", "NASIONAL")
+            grp_raw = rev_cats.get(grp_disp, grp_disp)
+            channels.append({
+                "id": ch_id,
+                "name": meta.get("tvg-name", ch_id),
+                "group": grp_raw,
+                "logo": meta.get("tvg-logo", ""),
+                "tvgId": meta.get("tvg-id", ""),
+                "order": len(channels) + 1,
+                "isLiveEvent": False,
+                "isUpcomingEvent": False,
+                "mode": "s",
+                "ext": m_id.group(2),
+            })
+    if not channels:
+        return None
+    cats = []
+    for c in channels:
+        if c["group"] not in cats:
+            cats.append(c["group"])
+    print(f"Memakai fallback daftar saluran 24/7 dari {OUTPUT_FILE}: {len(channels)} saluran", flush=True)
+    return {"ok": True, "categories": cats, "channels": channels}
+
+
 def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
     if not workers or not WORKER_KEY:
         raise RuntimeError("DTV_WORKER_URLS atau DTV_WORKER_KEY belum diset.")
 
+    # Prioritaskan Coordinator (w6) lebih dulu agar memanfaatkan KV cache jika ada
+    ordered = sorted(workers, key=lambda u: (0 if "-w6." in u else 1))
     last_err = None
-    for base in workers:
+    for base in ordered:
         req = urllib.request.Request(
             f"{base}/catalog",
             headers={
@@ -192,6 +343,33 @@ def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
                     return data, base
         except Exception as exc:
             last_err = exc
+
+    try:
+        raw_direct = fetch_raw_catalog_direct()
+        if raw_direct and raw_direct.get("channels"):
+            print(f"Direct V2 sync berhasil ({len(raw_direct['channels'])} saluran), menyinkronkan ke Worker...", flush=True)
+            seed_catalog_to_workers(ordered, raw_direct)
+            for base in ordered:
+                req = urllib.request.Request(
+                    f"{base}/catalog",
+                    headers={"X-Worker-Key": WORKER_KEY, "User-Agent": "xr3ed-tv-sync/1.0"},
+                    method="GET",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=25) as resp:
+                        data = json.loads(resp.read().decode("utf-8"))
+                        if data.get("ok") and data.get("channels"):
+                            return data, base
+                except Exception as exc2:
+                    last_err = exc2
+    except Exception as de:
+        print(f"Direct V2 fallback gagal: {de}", flush=True)
+        last_err = de
+
+    fallback_data = load_existing_linear_fallback()
+    if fallback_data:
+        return fallback_data, ordered[0]
+
     raise RuntimeError(f"Semua Worker gagal merespons /catalog: {last_err}")
 
 

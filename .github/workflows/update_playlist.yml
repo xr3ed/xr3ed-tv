@@ -107,10 +107,17 @@ jobs:
         continue-on-error: true
         env:
           DTV_WORKER_URLS: ${{ secrets.DTV_WORKER_URLS }}
-          DTV_WORKER_WEIGHTS: '1,1,3,3,3'
-          DTV_EVENT_WEIGHTS: '0,0,1,1,1'
+          DTV_WORKER_WEIGHTS: '1,1,3,3,3,3,3,3,3,3'
+          DTV_EVENT_WEIGHTS: '0,0,1,1,1,1,1,1,1,1'
           DTV_WORKER_KEY: ${{ secrets.DTV_WORKER_KEY }}
           DTV_OUTPUT: 'xr3ed-dtv.m3u'
+          DOPAMINE_BASE_URL: ${{ secrets.DOPAMINE_BASE_URL }}
+          DOPAMINE_INIT_PATH: ${{ secrets.DOPAMINE_INIT_PATH }}
+          DOPAMINE_SYNC_PATH: ${{ secrets.DOPAMINE_SYNC_PATH }}
+          DOPAMINE_USER_AGENT: ${{ secrets.DOPAMINE_USER_AGENT }}
+          DOPAMINE_APP_VERSION: ${{ secrets.DOPAMINE_APP_VERSION }}
+          DOPAMINE_V2_SECRET: ${{ secrets.DOPAMINE_V2_SECRET }}
+          DOPAMINE_CHALLENGE_SUFFIX: ${{ secrets.DOPAMINE_CHALLENGE_SUFFIX }}
         run: |
           python scripts/sync_dtv.py
 
