@@ -15,6 +15,11 @@
     <display-name>⏳ 15/12 16:00 Pakistan U19 vs Indonesia U19</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </channel>
+  <channel id="rbtv-4456664">
+    <display-name lang="id">🔴 Neftci Baku vs İmişli FK</display-name>
+    <display-name>🔴 Neftci Baku vs İmişli FK</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2d9ea2234c3ada82b3d0355791c45669.png!w80" />
+  </channel>
   <channel id="rbtv-4466648">
     <display-name lang="id">🔴 Uniao Leiria U23 vs Braga U23</display-name>
     <display-name>🔴 Uniao Leiria U23 vs Braga U23</display-name>
@@ -76,8 +81,8 @@
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </channel>
   <channel id="rbtv-1981263">
-    <display-name lang="id">🔴 World Snooker Tour-Snooker</display-name>
-    <display-name>🔴 World Snooker Tour-Snooker</display-name>
+    <display-name lang="id">🔴 [S1] World Snooker Tour-Snooker</display-name>
+    <display-name>🔴 [S1] World Snooker Tour-Snooker</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
   <channel id="rbtv-2304082">
@@ -94,11 +99,6 @@
     <display-name lang="id">🔴 Sri Lanka U19 vs United States U19</display-name>
     <display-name>🔴 Sri Lanka U19 vs United States U19</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
-  </channel>
-  <channel id="rbtv-4456664">
-    <display-name lang="id">⏳ 22:15 Neftci Baku vs İmişli FK</display-name>
-    <display-name>⏳ 22:15 Neftci Baku vs İmişli FK</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2d9ea2234c3ada82b3d0355791c45669.png!w80" />
   </channel>
   <channel id="rbtv-2304173">
     <display-name lang="id">⏳ 22:30 Fenerbahce Gelisim Women vs Konya Basket W</display-name>
@@ -220,7 +220,12 @@
     <display-name>⏳ 15/12 00:30 Atalanta BC vs Genoa</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1fb162414c1d48018423ea8b749ac1b8.png!w80" />
   </channel>
-  <programme start="20261214201219 +0700" stop="20261215221219 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2301832">
+    <display-name lang="id">⏳ 15/12 00:55 Galil Elyon vs Hapoel Beer Sheva</display-name>
+    <display-name>⏳ 15/12 00:55 Galil Elyon vs Hapoel Beer Sheva</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ce2a22b6a9f9ed26a8b24b6fe8793f87.jfif!w80" />
+  </channel>
+  <programme start="20261214201726 +0700" stop="20261215221726 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -228,7 +233,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214201219 +0700" stop="20261215221219 +0700" channel="xr3ed-coffee">
+  <programme start="20261214201726 +0700" stop="20261215221726 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -246,6 +251,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
+  </programme>
+  <programme start="20261214221500 +0700" stop="20261215014500 +0700" channel="rbtv-4456664">
+    <title lang="id">Liga Utama Azerbaijan • LIVE</title>
+    <title>Liga Utama Azerbaijan • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Utama Azerbaijan (Sepak Bola)
+⚽ Pertandingan: Neftci Baku vs İmişli FK
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 22:15 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2d9ea2234c3ada82b3d0355791c45669.png!w80" />
   </programme>
   <programme start="20261214220000 +0700" stop="20261215013000 +0700" channel="rbtv-4466648">
     <title lang="id">Liga Revelacao U23 • LIVE</title>
@@ -386,7 +402,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: World Snooker Tour-Snooker
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 20:00 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 2 Server (Auto-Failover)</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
@@ -401,7 +417,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261214175000 +0700" stop="20261215014219 +0700" channel="rbtv-2303090">
+  <programme start="20261214175000 +0700" stop="20261215014726 +0700" channel="rbtv-2303090">
     <title lang="id">Muay Thai Alliance 2026 Ep.47 • LIVE</title>
     <title>Muay Thai Alliance 2026 Ep.47 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Muay Thai Alliance 2026 Ep.47 (Fighting)
@@ -412,7 +428,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261214120000 +0700" stop="20261215014219 +0700" channel="rbtv-2303083">
+  <programme start="20261214120000 +0700" stop="20261215014726 +0700" channel="rbtv-2303083">
     <title lang="id">2026 ACC Women's U19 Asia Cup • LIVE</title>
     <title>2026 ACC Women's U19 Asia Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: 2026 ACC Women's U19 Asia Cup (Kriket)
@@ -422,17 +438,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
-  </programme>
-  <programme start="20261214221500 +0700" stop="20261215014500 +0700" channel="rbtv-4456664">
-    <title lang="id">Liga Utama Azerbaijan • Kickoff 22:15 WIB</title>
-    <title>Liga Utama Azerbaijan • Kickoff 22:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Liga Utama Azerbaijan (Sepak Bola)
-⚽ Pertandingan: Neftci Baku vs İmişli FK
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 22:15 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2d9ea2234c3ada82b3d0355791c45669.png!w80" />
   </programme>
   <programme start="20261214223000 +0700" stop="20261215020000 +0700" channel="rbtv-2304173">
     <title lang="id">Turkey Women's TKBL • Kickoff 22:30 WIB</title>
@@ -697,5 +702,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1fb162414c1d48018423ea8b749ac1b8.png!w80" />
+  </programme>
+  <programme start="20261215005500 +0700" stop="20261215042500 +0700" channel="rbtv-2301832">
+    <title lang="id">Liga Super • Kickoff 15/12 00:55 WIB</title>
+    <title>Liga Super • Kickoff 15/12 00:55 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Super (Basket)
+⚽ Pertandingan: Galil Elyon vs Hapoel Beer Sheva
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 15/12 00:55 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ce2a22b6a9f9ed26a8b24b6fe8793f87.jfif!w80" />
   </programme>
 </tv>

@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_a3917d54-899d-43d2-9d20-6196420_s1">
+    <display-name lang="id">🔴 [S1] FK Neftchi Baku vs Imisli FK</display-name>
+    <display-name>🔴 [S1] FK Neftchi Baku vs Imisli FK</display-name>
+    <icon src="https://s.312977.com/data/46d18ff5c7db264f5ae1b4275013a9f5.png" />
+  </channel>
   <channel id="kltra_a3b281ca-979b-4ace-8369-6196414_s1">
     <display-name lang="id">🔴 [S1] Smouha SC vs Zamalek SC</display-name>
     <display-name>🔴 [S1] Smouha SC vs Zamalek SC</display-name>
@@ -49,11 +54,6 @@
     <display-name lang="id">🔴 [S1] BC Metallurg Magnitogorsk vs CSKA Moscow II</display-name>
     <display-name>🔴 [S1] BC Metallurg Magnitogorsk vs CSKA Moscow II</display-name>
     <icon src="https://s.312977.com/data/e1760f9372fe7728bb6e6e807c8607b9.png" />
-  </channel>
-  <channel id="kltra_a3917d54-899d-43d2-9d20-6196420_s1">
-    <display-name lang="id">⏳ 22:15 [S1] FK Neftchi Baku vs Imisli FK</display-name>
-    <display-name>⏳ 22:15 [S1] FK Neftchi Baku vs Imisli FK</display-name>
-    <icon src="https://s.312977.com/data/46d18ff5c7db264f5ae1b4275013a9f5.png" />
   </channel>
   <channel id="od_tsdb-2497860_s1">
     <display-name lang="id">⏳ 23:00 [S1] Zlín vs Viktoria Plzeň</display-name>
@@ -210,6 +210,11 @@
     <display-name>⏳ 15/12 03:00 [S2] Espanyol vs Celta Vigo</display-name>
     <icon src="https://damitv.st/img/cards/esp.1/401882772.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-own-eaf052c49f_s1">
+    <display-name lang="id">⏳ 15/12 03:15 [S1] Benfica vs Braga</display-name>
+    <display-name>⏳ 15/12 03:15 [S1] Benfica vs Braga</display-name>
+    <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -245,7 +250,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261214201215 +0700" stop="20261215221215 +0700" channel="xr3ed-telegram">
+  <programme start="20261214201719 +0700" stop="20261215221719 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -253,13 +258,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214201215 +0700" stop="20261215221215 +0700" channel="xr3ed-coffee">
+  <programme start="20261214201719 +0700" stop="20261215221719 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261214221500 +0700" stop="20261215014500 +0700" channel="kltra_a3917d54-899d-43d2-9d20-6196420_s1">
+    <title lang="id">Azerbaijan Premier League • LIVE</title>
+    <title>Azerbaijan Premier League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Azerbaijan Premier League
+⚔️ Pertandingan: FK Neftchi Baku vs Imisli FK
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 22:15 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/46d18ff5c7db264f5ae1b4275013a9f5.png" />
   </programme>
   <programme start="20261214220000 +0700" stop="20261215013000 +0700" channel="kltra_a3b281ca-979b-4ace-8369-6196414_s1">
     <title lang="id">Egyptian Premier League • LIVE</title>
@@ -348,17 +364,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/e1760f9372fe7728bb6e6e807c8607b9.png" />
-  </programme>
-  <programme start="20261214221500 +0700" stop="20261215014500 +0700" channel="kltra_a3917d54-899d-43d2-9d20-6196420_s1">
-    <title lang="id">Azerbaijan Premier League • Kickoff 22:15 WIB</title>
-    <title>Azerbaijan Premier League • Kickoff 22:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Azerbaijan Premier League
-⚔️ Pertandingan: FK Neftchi Baku vs Imisli FK
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 22:15 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/46d18ff5c7db264f5ae1b4275013a9f5.png" />
   </programme>
   <programme start="20261214230000 +0700" stop="20261215023000 +0700" channel="od_tsdb-2497860_s1">
     <title lang="id">Czech First League • Kickoff 23:00 WIB</title>
@@ -700,6 +705,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.1/401882772.jpg?v=3nf" />
+  </programme>
+  <programme start="20261215031500 +0700" stop="20261215064500 +0700" channel="od_mm-own-eaf052c49f_s1">
+    <title lang="id">Primeira Liga • Kickoff 03:15 WIB</title>
+    <title>Primeira Liga • Kickoff 03:15 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Primeira Liga
+⚔️ Pertandingan: Benfica vs Braga
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 03:15 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
   </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
