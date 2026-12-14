@@ -80,11 +80,6 @@
     <display-name>⏳ 07:00 [S2] Toronto Maple Leafs vs Anaheim Ducks</display-name>
     <icon src="https://damitv.st/img/cards/nhl/401892924.jpg?v=spl2nf" />
   </channel>
-  <channel id="od_espn-1545780_s1">
-    <display-name lang="id">⏳ 07:00 [S1] South Australia Women vs Western Australia Women</display-name>
-    <display-name>⏳ 07:00 [S1] South Australia Women vs Western Australia Women</display-name>
-    <icon src="https://damitv.st/img/chlogos/cricdl-7839ef8d6b64-nf.jpg?v=1797136262" />
-  </channel>
   <channel id="od_espn-401921890_s1">
     <display-name lang="id">⏳ 08:00 [S1] Washington Huskies vs UCLA Bruins</display-name>
     <display-name>⏳ 08:00 [S1] Washington Huskies vs UCLA Bruins</display-name>
@@ -229,6 +224,11 @@
     <display-name>⏳ 15/12 01:00 [S1] Hapoel Haifa vs Hapoel Be'er Sheva</display-name>
     <icon src="https://damitv.st/img/cards/m/bafa5614d3cec2af.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_tsdb-2513047_s1">
+    <display-name lang="id">⏳ 15/12 01:45 [S1] Felgueiras vs Torreense</display-name>
+    <display-name>⏳ 15/12 01:45 [S1] Felgueiras vs Torreense</display-name>
+    <icon src="https://damitv.st/img/cards/m/de597429aa8b60af.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -264,7 +264,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261214050201 +0700" stop="20261215070201 +0700" channel="xr3ed-telegram">
+  <programme start="20261214050800 +0700" stop="20261215070800 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -272,7 +272,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214050201 +0700" stop="20261215070201 +0700" channel="xr3ed-coffee">
+  <programme start="20261214050800 +0700" stop="20261215070800 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -320,7 +320,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Chicago Bulls vs Houston Rockets
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" />
   </programme>
@@ -346,7 +346,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/I3MuFlxv71r8Hgws3Qf_oA_96x96.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214103201 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
+  <programme start="20261214010000 +0700" stop="20261214103800 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -357,7 +357,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Main_American_Football.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214103201 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s2">
+  <programme start="20261214010000 +0700" stop="20261214103800 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s2">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -433,17 +433,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892924.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261214070000 +0700" stop="20261214103000 +0700" channel="od_espn-1545780_s1">
-    <title lang="id">Women's National Cricket League • Kickoff 07:00 WIB</title>
-    <title>Women's National Cricket League • Kickoff 07:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Women's National Cricket League
-⚔️ Pertandingan: South Australia Women vs Western Australia Women
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/chlogos/cricdl-7839ef8d6b64-nf.jpg?v=1797136262" />
   </programme>
   <programme start="20261214080000 +0700" stop="20261214113000 +0700" channel="od_espn-401921890_s1">
     <title lang="id">NCAA Men's Basketball • Kickoff 08:00 WIB</title>
@@ -762,6 +751,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/bafa5614d3cec2af.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261215014500 +0700" stop="20261215051500 +0700" channel="od_tsdb-2513047_s1">
+    <title lang="id">Portuguese LigaPro • Kickoff 01:45 WIB</title>
+    <title>Portuguese LigaPro • Kickoff 01:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Portuguese LigaPro
+⚔️ Pertandingan: Felgueiras vs Torreense
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:45 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/de597429aa8b60af.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
