@@ -21,6 +21,42 @@ const https = require('https');
 
 const crypto = globalThis.crypto;
 const DESKTOP_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
+let ACTIVE_LANDING_ORIGIN = (process.env.KLTRA_LANDING_URL || '').trim().replace(/\/+$/, '') || 'https://kltramy.pages.dev';
+
+async function resolveActiveLandingOrigin() {
+    const fromEnv = (process.env.KLTRA_LANDING_URL || '').trim().replace(/\/+$/, '');
+    if (fromEnv && !fromEnv.includes('kltratv.site')) {
+        ACTIVE_LANDING_ORIGIN = fromEnv;
+        return ACTIVE_LANDING_ORIGIN;
+    }
+    const candidates = [];
+    try {
+        const res = await fetch('https://kltraid.pages.dev/', { headers: { 'User-Agent': DESKTOP_UA } });
+        if (res.ok) {
+            const html = await res.text();
+            for (const m of html.matchAll(/href=["'](https:\/\/kltra[a-z0-9-]*\.pages\.dev)\/?["']/gi)) {
+                const u = m[1].replace(/\/+$/, '');
+                if (!u.includes('kltraid.pages.dev') && !candidates.includes(u)) {
+                    candidates.push(u);
+                }
+            }
+        }
+    } catch (e) {}
+    for (const fb of ['https://kltramy.pages.dev', 'https://kltrath.pages.dev']) {
+        if (!candidates.includes(fb)) candidates.push(fb);
+    }
+    for (const cand of candidates) {
+        try {
+            const r = await fetch(`${cand}/`, { headers: { 'User-Agent': DESKTOP_UA } });
+            if (r.ok) {
+                ACTIVE_LANDING_ORIGIN = cand;
+                return cand;
+            }
+        } catch (e) {}
+    }
+    ACTIVE_LANDING_ORIGIN = 'https://kltramy.pages.dev';
+    return ACTIVE_LANDING_ORIGIN;
+}
 
 function base64url(buf) {
     return Buffer.from(buf).toString('base64')
@@ -50,8 +86,8 @@ async function createVisitorSession() {
             headers: {
                 'Content-Type': 'application/json',
                 'User-Agent': DESKTOP_UA,
-                'Origin': 'https://live.kltratv.site',
-                'Referer': 'https://live.kltratv.site/'
+                'Origin': ACTIVE_LANDING_ORIGIN,
+                'Referer': `${ACTIVE_LANDING_ORIGIN}/`
             },
             body: JSON.stringify({
                 publicKey: {
@@ -122,8 +158,8 @@ async function resolvePureHttp(liveItems) {
                         'Content-Type': 'application/json',
                         'User-Agent': DESKTOP_UA,
                         'Authorization': `Bearer ${s.token}`,
-                        'Origin': 'https://live.kltratv.site',
-                        'Referer': 'https://live.kltratv.site/'
+                        'Origin': ACTIVE_LANDING_ORIGIN,
+                        'Referer': `${ACTIVE_LANDING_ORIGIN}/`
                     },
                     body: JSON.stringify({
                         eventId: String(it.id),
@@ -163,8 +199,8 @@ async function resolvePureHttp(liveItems) {
                         'Token': sessionToken,
                         'X-Lang': 'en-001',
                         'X-User-Location': 'ID',
-                        'Origin': 'https://live.kltratv.site',
-                        'Referer': 'https://live.kltratv.site/'
+                        'Origin': ACTIVE_LANDING_ORIGIN,
+                        'Referer': `${ACTIVE_LANDING_ORIGIN}/`
                     },
                     body: JSON.stringify({ id: it.broadcastId })
                 });
@@ -186,7 +222,7 @@ async function resolvePureHttp(liveItems) {
                 const iframeRes = await fetch(iframeUrl, {
                     headers: {
                         'User-Agent': DESKTOP_UA,
-                        'Referer': 'https://live.kltratv.site/'
+                        'Referer': `${ACTIVE_LANDING_ORIGIN}/`
                     }
                 });
                 const html = await iframeRes.text();
@@ -294,7 +330,7 @@ async function resolveCdpFallback(liveItems, missingIds) {
 
     function resolveOne(id) {
         return new Promise((resolve) => {
-            const targetUrl = `https://live.kltratv.site/playersd?key=liveevents-${id}-1`;
+            const targetUrl = `${ACTIVE_LANDING_ORIGIN}/playersd?key=liveevents-${id}-1`;
             const req = http.request({
                 host: '127.0.0.1',
                 port: port,
@@ -396,11 +432,12 @@ async function resolveCdpFallback(liveItems, missingIds) {
 }
 
 async function main() {
+    await resolveActiveLandingOrigin();
     const workerUrl = 'https://kltra-event-api.elutuna.workers.dev/events.json';
     const evData = await fetchJson(workerUrl, {
         'User-Agent': DESKTOP_UA,
-        'Origin': 'https://live.kltratv.site',
-        'Referer': 'https://live.kltratv.site/'
+        'Origin': ACTIVE_LANDING_ORIGIN,
+        'Referer': `${ACTIVE_LANDING_ORIGIN}/`
     });
 
     if (!evData || !evData.items) {

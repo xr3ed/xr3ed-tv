@@ -152,7 +152,7 @@ def get_dynamic_xor_key_bytes() -> bytes:
 
 def resolve_kltra_config() -> dict:
     """Dynamically probes active Kltra landing site and preconnect API origin matching Cloudstream."""
-    landing_url = "https://live.kltratv.site"
+    landing_url = ""
     api_origin = API_BASE
     blogspots = [
         "https://kltratv13.blogspot.com/",
@@ -166,22 +166,41 @@ def resolve_kltra_config() -> dict:
             html = fetch_url(b_url, timeout=4).decode('utf-8', errors='ignore')
             m = re.search(r'id=["\']landingUrl["\']\s+value=["\'](https?://[^"\'\s]+)["\']', html, re.I) or \
                 re.search(r'value=["\'](https?://[^"\'\s]+)["\']\s+id=["\']landingUrl["\']', html, re.I)
-            if m:
+            if m and 'kltratv.site' not in m.group(1).lower():
                 landing_url = m.group(1).rstrip('/')
                 break
         except Exception:
             continue
 
+    candidates = []
     if landing_url:
+        candidates.append(landing_url)
+    try:
+        portal_html = fetch_url("https://kltraid.pages.dev/", timeout=5).decode('utf-8', errors='ignore')
+        for found in re.findall(r'href=["\'](https://kltra[a-z0-9-]*\.pages\.dev/?)["\']', portal_html, re.I):
+            clean = found.rstrip('/')
+            if 'kltraid.pages.dev' not in clean.lower() and clean not in candidates:
+                candidates.append(clean)
+    except Exception:
+        pass
+    for fallback_host in ("https://kltramy.pages.dev", "https://kltrath.pages.dev"):
+        if fallback_host not in candidates:
+            candidates.append(fallback_host)
+
+    landing_url = "https://kltramy.pages.dev"
+    for cand in candidates:
         try:
-            landing_html = fetch_url(f"{landing_url}/", timeout=4).decode('utf-8', errors='ignore')
-            m_pre = re.search(r'<link\s+rel=["\']preconnect["\']\s+href=["\'](https?://[^"\'\s]+)["\']', landing_html, re.I)
-            if m_pre:
-                discovered = m_pre.group(1).rstrip('/')
-                if discovered.startswith('http'):
-                    api_origin = discovered
+            landing_html = fetch_url(f"{cand}/", timeout=4).decode('utf-8', errors='ignore')
+            if 'kltra' in landing_html.lower():
+                landing_url = cand
+                m_pre = re.search(r'<link\s+rel=["\']preconnect["\']\s+href=["\'](https?://[^"\'\s]+)["\']', landing_html, re.I)
+                if m_pre:
+                    discovered = m_pre.group(1).rstrip('/')
+                    if discovered.startswith('http'):
+                        api_origin = discovered
+                break
         except Exception:
-            pass
+            continue
 
     return {
         'landing_url': landing_url,
@@ -987,14 +1006,15 @@ def fetch_kltra_matches() -> list:
             'servers': k_servers
         })
 
-    # Worker multi-sport events (live.kltratv.site)
+    # Worker multi-sport events (kltramy.pages.dev / landing_url aktif)
+    kltra_origin = (landing_url or "https://kltramy.pages.dev").rstrip('/')
     worker_items = []
     try:
         w_url = "https://kltra-event-api.elutuna.workers.dev/events.json"
         w_req = urllib.request.Request(w_url, headers={
             'User-Agent': DESKTOP_UA,
-            'Origin': 'https://live.kltratv.site',
-            'Referer': 'https://live.kltratv.site/'
+            'Origin': kltra_origin,
+            'Referer': f"{kltra_origin}/"
         })
         with urllib.request.urlopen(w_req, timeout=8) as w_resp:
             w_json = json.loads(w_resp.read().decode('utf-8'))
@@ -1025,10 +1045,13 @@ def fetch_kltra_matches() -> list:
     if os.path.exists(js_resolver) and worker_items:
         try:
             log("Menjalankan resolver stream CDP untuk pertandingan Kltra live...")
+            sub_env = os.environ.copy()
+            sub_env['KLTRA_LANDING_URL'] = kltra_origin
             res_p = subprocess.run(
                 ['node', js_resolver],
                 capture_output=True,
                 text=True,
+                env=sub_env,
                 timeout=120
             )
             if res_p.stderr.strip():
