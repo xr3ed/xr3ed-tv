@@ -10,11 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="kltra_2d5c59a8-0753-496d-a568-6234785_s1">
-    <display-name lang="id">🔴 [S1] CD Universidad Catolica vs CD Everton Vina del Mar</display-name>
-    <display-name>🔴 [S1] CD Universidad Catolica vs CD Everton Vina del Mar</display-name>
-    <icon src="https://s.312977.com/data/f9ee5b5e494b2a81e83cf1ef20aff7a6.png" />
-  </channel>
   <channel id="kltra_4ebc6920-9c52-4a90-94be-6092120_s1">
     <display-name lang="id">🔴 [S1] Caxias do Sul vs EC Uniao Corinthians</display-name>
     <display-name>🔴 [S1] Caxias do Sul vs EC Uniao Corinthians</display-name>
@@ -165,6 +160,11 @@
     <display-name>⏳ 09:00 [S2] Utah Jazz vs Minnesota Timberwolves</display-name>
     <icon src="https://damitv.st/img/cards/nba/401910113.jpg?v=ghst2nf" />
   </channel>
+  <channel id="od_espn-401925945_s1">
+    <display-name lang="id">⏳ 09:00 [S1] Utah Tech Trailblazers vs Denver Pioneers</display-name>
+    <display-name>⏳ 09:00 [S1] Utah Tech Trailblazers vs Denver Pioneers</display-name>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401925945.jpg?v=3nf" />
+  </channel>
   <channel id="od_espn-401892929_s1">
     <display-name lang="id">⏳ 09:00 [S1] Colorado Avalanche vs Utah Mammoth</display-name>
     <display-name>⏳ 09:00 [S1] Colorado Avalanche vs Utah Mammoth</display-name>
@@ -200,6 +200,16 @@
     <display-name>⏳ 10:00 [S1] New Zealand Women vs Bangladesh Women</display-name>
     <icon src="https://damitv.st/img/chlogos/cricdl-e4e33a36485a-nf.jpg?v=1797231628" />
   </channel>
+  <channel id="od_espn-1545499_s1">
+    <display-name lang="id">⏳ 15:15 [S1] Brisbane Heat vs Sydney Sixers</display-name>
+    <display-name>⏳ 15:15 [S1] Brisbane Heat vs Sydney Sixers</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/cricket/500/509668.png" />
+  </channel>
+  <channel id="od_mm-own-c8229968db_s1">
+    <display-name lang="id">⏳ 15:30 [S1] Adelaide United FC vs Brisbane Roar FC</display-name>
+    <display-name>⏳ 15:30 [S1] Adelaide United FC vs Brisbane Roar FC</display-name>
+    <icon src="https://damitv.st/img/cards/aus.1/401892157.jpg?v=3nf" />
+  </channel>
   <channel id="od_tsdb-2633086_s1">
     <display-name lang="id">⏳ 17:00 [S1] World Snooker BetVictor Scottish Open, Round 1, Day 2</display-name>
     <display-name>⏳ 17:00 [S1] World Snooker BetVictor Scottish Open, Round 1, Day 2</display-name>
@@ -214,21 +224,6 @@
     <display-name lang="id">⏳ 21:50 [S2] Al Hazem vs Al Qadsiah</display-name>
     <display-name>⏳ 21:50 [S2] Al Hazem vs Al Qadsiah</display-name>
     <icon src="https://damitv.st/img/cards/ksa.1/401900851.jpg?v=3nf" />
-  </channel>
-  <channel id="od_mm-el-E2026-161_s1">
-    <display-name lang="id">⏳ 16/12 00:00 [S1] Maccabi Rapyd Tel Aviv vs Zalgiris Kaunas</display-name>
-    <display-name>⏳ 16/12 00:00 [S1] Maccabi Rapyd Tel Aviv vs Zalgiris Kaunas</display-name>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-161.jpg" />
-  </channel>
-  <channel id="od_mm-el-E2026-169_s1">
-    <display-name lang="id">⏳ 16/12 00:15 [S1] Anadolu Efes Istanbul vs Partizan Mozzart Bet Belgrade</display-name>
-    <display-name>⏳ 16/12 00:15 [S1] Anadolu Efes Istanbul vs Partizan Mozzart Bet Belgrade</display-name>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-169.jpg" />
-  </channel>
-  <channel id="od_mm-el-E2026-164_s1">
-    <display-name lang="id">⏳ 16/12 02:15 [S1] Fenerbahce Tarfin Istanbul vs Hapoel IBI Tel Aviv</display-name>
-    <display-name>⏳ 16/12 02:15 [S1] Fenerbahce Tarfin Istanbul vs Hapoel IBI Tel Aviv</display-name>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-164.jpg" />
   </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
@@ -265,7 +260,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261215044159 +0700" stop="20261216064159 +0700" channel="xr3ed-telegram">
+  <programme start="20261215044703 +0700" stop="20261216064703 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -273,24 +268,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261215044159 +0700" stop="20261216064159 +0700" channel="xr3ed-coffee">
+  <programme start="20261215044703 +0700" stop="20261216064703 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215093000 +0700" channel="kltra_2d5c59a8-0753-496d-a568-6234785_s1">
-    <title lang="id">Giai Vo Dich Bong Da Chile-Playoff • LIVE</title>
-    <title>Giai Vo Dich Bong Da Chile-Playoff • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Giai Vo Dich Bong Da Chile-Playoff
-⚔️ Pertandingan: CD Universidad Catolica vs CD Everton Vina del Mar
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/f9ee5b5e494b2a81e83cf1ef20aff7a6.png" />
   </programme>
   <programme start="20261215053000 +0700" stop="20261215090000 +0700" channel="kltra_4ebc6920-9c52-4a90-94be-6092120_s1">
     <title lang="id">Brazilian NBB League • LIVE</title>
@@ -622,6 +606,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nba/401910113.jpg?v=ghst2nf" />
   </programme>
+  <programme start="20261215090000 +0700" stop="20261215123000 +0700" channel="od_espn-401925945_s1">
+    <title lang="id">NCAA Men's Basketball • Kickoff 09:00 WIB</title>
+    <title>NCAA Men's Basketball • Kickoff 09:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: NCAA Men's Basketball
+⚔️ Pertandingan: Utah Tech Trailblazers vs Denver Pioneers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 09:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/mens-college-basketball/401925945.jpg?v=3nf" />
+  </programme>
   <programme start="20261215090000 +0700" stop="20261215123000 +0700" channel="od_espn-401892929_s1">
     <title lang="id">NHL • Kickoff 09:00 WIB</title>
     <title>NHL • Kickoff 09:00 WIB</title>
@@ -699,6 +694,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/chlogos/cricdl-e4e33a36485a-nf.jpg?v=1797231628" />
   </programme>
+  <programme start="20261215151500 +0700" stop="20261215184500 +0700" channel="od_espn-1545499_s1">
+    <title lang="id">Big Bash League • Kickoff 15:15 WIB</title>
+    <title>Big Bash League • Kickoff 15:15 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Big Bash League
+⚔️ Pertandingan: Brisbane Heat vs Sydney Sixers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 15:15 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://a.espncdn.com/i/teamlogos/cricket/500/509668.png" />
+  </programme>
+  <programme start="20261215153000 +0700" stop="20261215190000 +0700" channel="od_mm-own-c8229968db_s1">
+    <title lang="id">A League • Kickoff 15:30 WIB</title>
+    <title>A League • Kickoff 15:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: A-League
+⚔️ Pertandingan: Adelaide United FC vs Brisbane Roar FC
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 15:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/aus.1/401892157.jpg?v=3nf" />
+  </programme>
   <programme start="20261215170000 +0700" stop="20261215203000 +0700" channel="od_tsdb-2633086_s1">
     <title lang="id">World Snooker • Kickoff 17:00 WIB</title>
     <title>World Snooker • Kickoff 17:00 WIB</title>
@@ -731,39 +748,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ksa.1/401900851.jpg?v=3nf" />
-  </programme>
-  <programme start="20261216000000 +0700" stop="20261216033000 +0700" channel="od_mm-el-E2026-161_s1">
-    <title lang="id">EuroLeague • Kickoff 00:00 WIB</title>
-    <title>EuroLeague • Kickoff 00:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: EuroLeague
-⚔️ Pertandingan: Maccabi Rapyd Tel Aviv vs Zalgiris Kaunas
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-161.jpg" />
-  </programme>
-  <programme start="20261216001500 +0700" stop="20261216034500 +0700" channel="od_mm-el-E2026-169_s1">
-    <title lang="id">EuroLeague • Kickoff 00:15 WIB</title>
-    <title>EuroLeague • Kickoff 00:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: EuroLeague
-⚔️ Pertandingan: Anadolu Efes Istanbul vs Partizan Mozzart Bet Belgrade
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-169.jpg" />
-  </programme>
-  <programme start="20261216021500 +0700" stop="20261216054500 +0700" channel="od_mm-el-E2026-164_s1">
-    <title lang="id">EuroLeague • Kickoff 02:15 WIB</title>
-    <title>EuroLeague • Kickoff 02:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: EuroLeague
-⚔️ Pertandingan: Fenerbahce Tarfin Istanbul vs Hapoel IBI Tel Aviv
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 02:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/chlogos/el4-E2026-164.jpg" />
   </programme>
   <programme start="20261215000000 +0700" stop="20261216000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
