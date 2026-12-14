@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_b268d41c-35f7-4203-a89e-6221819_s1">
+    <display-name lang="id">🔴 [S1] Al Kuwait SC vs Al Fahaheel FC</display-name>
+    <display-name>🔴 [S1] Al Kuwait SC vs Al Fahaheel FC</display-name>
+    <icon src="https://s.312977.com/7b75a948835829844c6db867c594e51f.png" />
+  </channel>
   <channel id="kltra_503a057e-0390-4c30-b8c6-5639709_s1">
     <display-name lang="id">🔴 [S1] Kerala Blasters FC vs RoundGlass Punjab FC</display-name>
     <display-name>🔴 [S1] Kerala Blasters FC vs RoundGlass Punjab FC</display-name>
@@ -49,6 +54,11 @@
     <display-name lang="id">⏳ 23:00 [S1] Slavia Sofia vs CSKA Sofia</display-name>
     <display-name>⏳ 23:00 [S1] Slavia Sofia vs CSKA Sofia</display-name>
     <icon src="https://damitv.st/img/cards/m/5d3a248db5f42128.jpg?v=3nf.t4l" />
+  </channel>
+  <channel id="od_tsdb-2588330_s1">
+    <display-name lang="id">⏳ 23:35 [S1] Al-Sahel vs Al-Jahra</display-name>
+    <display-name>⏳ 23:35 [S1] Al-Sahel vs Al-Jahra</display-name>
+    <icon src="https://damitv.st/img/cards/m/0c5e31fb41296257.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_tsdb-2482602_s1">
     <display-name lang="id">⏳ 15/12 00:00 [S1] Lokomotiva Zagreb vs Dinamo Zagreb</display-name>
@@ -185,11 +195,6 @@
     <display-name>⏳ 15/12 03:00 [S2] Espanyol vs Celta Vigo</display-name>
     <icon src="https://damitv.st/img/cards/esp.1/401882772.jpg?v=3nf" />
   </channel>
-  <channel id="od_mm-own-eaf052c49f_s1">
-    <display-name lang="id">⏳ 15/12 03:15 [S1] Benfica vs Braga</display-name>
-    <display-name>⏳ 15/12 03:15 [S1] Benfica vs Braga</display-name>
-    <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
-  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -225,7 +230,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261214194714 +0700" stop="20261215214714 +0700" channel="xr3ed-telegram">
+  <programme start="20261214195212 +0700" stop="20261215215212 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -233,13 +238,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214194714 +0700" stop="20261215214714 +0700" channel="xr3ed-coffee">
+  <programme start="20261214195212 +0700" stop="20261215215212 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261214212000 +0700" stop="20261215005000 +0700" channel="kltra_b268d41c-35f7-4203-a89e-6221819_s1">
+    <title lang="id">Kuwait National Champ • LIVE</title>
+    <title>Kuwait National Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Kuwait National Championship
+⚔️ Pertandingan: Al Kuwait SC vs Al Fahaheel FC
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 21:20 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/7b75a948835829844c6db867c594e51f.png" />
   </programme>
   <programme start="20261214210000 +0700" stop="20261215003000 +0700" channel="kltra_503a057e-0390-4c30-b8c6-5639709_s1">
     <title lang="id">Indian National Champ • LIVE</title>
@@ -328,6 +344,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/5d3a248db5f42128.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261214233500 +0700" stop="20261215030500 +0700" channel="od_tsdb-2588330_s1">
+    <title lang="id">Kuwait Premier League • Kickoff 23:35 WIB</title>
+    <title>Kuwait Premier League • Kickoff 23:35 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Kuwait Premier League
+⚔️ Pertandingan: Al-Sahel vs Al-Jahra
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 23:35 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/0c5e31fb41296257.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="od_tsdb-2482602_s1">
     <title lang="id">Croatian First Football League • Kickoff 00:00 WIB</title>
@@ -625,17 +652,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.1/401882772.jpg?v=3nf" />
-  </programme>
-  <programme start="20261215031500 +0700" stop="20261215064500 +0700" channel="od_mm-own-eaf052c49f_s1">
-    <title lang="id">Primeira Liga • Kickoff 03:15 WIB</title>
-    <title>Primeira Liga • Kickoff 03:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Primeira Liga
-⚔️ Pertandingan: Benfica vs Braga
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 03:15 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/por.1/401885368.jpg?v=3nf" />
   </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
