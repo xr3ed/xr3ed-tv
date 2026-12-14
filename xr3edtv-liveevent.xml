@@ -25,11 +25,6 @@
     <display-name>🔴 [S1] San Antonio Spurs vs Los Angeles Clippers</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FKwMB_85FlZ_7PTt1f7hjQ_96x96.png" />
   </channel>
-  <channel id="kltra_6d80d532-bcc2-49ca-93e3-d26e30acbe90_s2">
-    <display-name lang="id">🔴 [S2] San Antonio Spurs vs Los Angeles Clippers</display-name>
-    <display-name>🔴 [S2] San Antonio Spurs vs Los Angeles Clippers</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FKwMB_85FlZ_7PTt1f7hjQ_96x96.png" />
-  </channel>
   <channel id="kltra_999e705b-3a4c-40d0-95e2-96c14a351d9e_s1">
     <display-name lang="id">🔴 [S1] Chicago Bulls vs Houston Rockets</display-name>
     <display-name>🔴 [S1] Chicago Bulls vs Houston Rockets</display-name>
@@ -95,15 +90,15 @@
     <display-name>🔴 [S2] New York Rangers vs Columbus Blue Jackets</display-name>
     <icon src="https://damitv.st/img/cards/nhl/401892923.jpg?v=spl2nf" />
   </channel>
-  <channel id="od_espn-401910103_s1">
+  <channel id="kltra_c8bce4cb-ebcb-4c05-9b7f-0e8d11e096ad_s1">
     <display-name lang="id">⏳ 09:00 [S1] Sacramento Kings vs New Orleans Pelicans</display-name>
     <display-name>⏳ 09:00 [S1] Sacramento Kings vs New Orleans Pelicans</display-name>
-    <icon src="https://damitv.st/img/cards/nba/401910103.jpg?v=ghst2nf" />
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/wkCDHakxEThLGoZ4Ven48Q_96x96.png" />
   </channel>
-  <channel id="od_espn-401910103_s2">
+  <channel id="kltra_c8bce4cb-ebcb-4c05-9b7f-0e8d11e096ad_s2">
     <display-name lang="id">⏳ 09:00 [S2] Sacramento Kings vs New Orleans Pelicans</display-name>
     <display-name>⏳ 09:00 [S2] Sacramento Kings vs New Orleans Pelicans</display-name>
-    <icon src="https://damitv.st/img/cards/nba/401910103.jpg?v=ghst2nf" />
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/wkCDHakxEThLGoZ4Ven48Q_96x96.png" />
   </channel>
   <channel id="od_tsdb-2624294_s1">
     <display-name lang="id">⏳ 09:00 [S1] Santa Cruz Warriors vs Coachella Valley Lakers</display-name>
@@ -244,17 +239,37 @@
     <display-name>⏳ 15/12 02:30 [S1] Eldense vs FC Andorra</display-name>
     <icon src="https://damitv.st/img/cards/esp.2/401882289.jpg?v=3nf" />
   </channel>
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </channel>
   <channel id="od_247-247-willow_s1">
     <display-name lang="id">[S1] Willow</display-name>
     <display-name>[S1] Willow</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-cricket_s1">
+    <display-name lang="id">[S1] Fox Cricket</display-name>
+    <display-name>[S1] Fox Cricket</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
   </channel>
   <channel id="od_247-nhl-network-29780_s1">
     <display-name lang="id">[S1] NHL Network</display-name>
     <display-name>[S1] NHL Network</display-name>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </channel>
-  <programme start="20261214064209 +0700" stop="20261215084209 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-247-fox-league_s1">
+    <display-name lang="id">[S1] Fox League</display-name>
+    <display-name>[S1] Fox League</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </channel>
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261214064658 +0700" stop="20261215084658 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -262,7 +277,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214064209 +0700" stop="20261215084209 +0700" channel="xr3ed-coffee">
+  <programme start="20261214064658 +0700" stop="20261215084658 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -299,18 +314,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: San Antonio Spurs vs Los Angeles Clippers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FKwMB_85FlZ_7PTt1f7hjQ_96x96.png" />
-  </programme>
-  <programme start="20261214070000 +0700" stop="20261214103000 +0700" channel="kltra_6d80d532-bcc2-49ca-93e3-d26e30acbe90_s2">
-    <title lang="id">NBA • LIVE</title>
-    <title>NBA • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: NBA
-⚔️ Pertandingan: San Antonio Spurs vs Los Angeles Clippers
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FKwMB_85FlZ_7PTt1f7hjQ_96x96.png" />
   </programme>
@@ -336,7 +340,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/ofjScRGiytT__Flak2j4dg_96x96.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214121209 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
+  <programme start="20261214010000 +0700" stop="20261214121658 +0700" channel="kltra_ac81cbdd-16ef-4d39-b53a-5370a73251a8_s1">
     <title lang="id">NFL • LIVE</title>
     <title>NFL • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL
@@ -420,7 +424,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Toronto Maple Leafs vs Anaheim Ducks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892924.jpg?v=spl2nf" />
   </programme>
@@ -431,7 +435,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Toronto Maple Leafs vs Anaheim Ducks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892924.jpg?v=spl2nf" />
   </programme>
@@ -457,27 +461,27 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892923.jpg?v=spl2nf" />
   </programme>
-  <programme start="20261214090000 +0700" stop="20261214123000 +0700" channel="od_espn-401910103_s1">
+  <programme start="20261214090000 +0700" stop="20261214123000 +0700" channel="kltra_c8bce4cb-ebcb-4c05-9b7f-0e8d11e096ad_s1">
     <title lang="id">NBA • Kickoff 09:00 WIB</title>
     <title>NBA • Kickoff 09:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
+    <desc lang="id">🏆 Kompetisi: NBA
 ⚔️ Pertandingan: Sacramento Kings vs New Orleans Pelicans
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 09:00 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nba/401910103.jpg?v=ghst2nf" />
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/wkCDHakxEThLGoZ4Ven48Q_96x96.png" />
   </programme>
-  <programme start="20261214090000 +0700" stop="20261214123000 +0700" channel="od_espn-401910103_s2">
+  <programme start="20261214090000 +0700" stop="20261214123000 +0700" channel="kltra_c8bce4cb-ebcb-4c05-9b7f-0e8d11e096ad_s2">
     <title lang="id">NBA • Kickoff 09:00 WIB</title>
     <title>NBA • Kickoff 09:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball Association
+    <desc lang="id">🏆 Kompetisi: NBA
 ⚔️ Pertandingan: Sacramento Kings vs New Orleans Pelicans
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 09:00 WIB
 📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nba/401910103.jpg?v=ghst2nf" />
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/wkCDHakxEThLGoZ4Ven48Q_96x96.png" />
   </programme>
   <programme start="20261214090000 +0700" stop="20261214123000 +0700" channel="od_tsdb-2624294_s1">
     <title lang="id">NBA G League • Kickoff 09:00 WIB</title>
@@ -786,6 +790,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/esp.2/401882289.jpg?v=3nf" />
   </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-willow_s1">
     <title lang="id">Willow • 24/7 Sports</title>
     <title>Willow • 24/7 Sports</title>
@@ -797,6 +812,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
   </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-fox-cricket_s1">
+    <title lang="id">Fox Cricket • 24/7 Sports</title>
+    <title>Fox Cricket • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Fox Cricket
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
   <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-nhl-network-29780_s1">
     <title lang="id">NHL Network • 24/7 Sports</title>
     <title>NHL Network • 24/7 Sports</title>
@@ -807,5 +833,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-247-fox-league_s1">
+    <title lang="id">Fox League • 24/7 Sports</title>
+    <title>Fox League • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Rugby League
+⚔️ Pertandingan: Fox League
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261214000000 +0700" stop="20261215000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
