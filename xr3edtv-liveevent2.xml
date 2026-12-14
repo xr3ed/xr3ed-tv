@@ -145,11 +145,6 @@
     <display-name>🔴 America's Day At the Races</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <channel id="rbtv-2301131">
-    <display-name lang="id">⏳ 07:10 EC Pinheiros vs Gimnasia Comodoro</display-name>
-    <display-name>⏳ 07:10 EC Pinheiros vs Gimnasia Comodoro</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/c4633f31b19b0c41c2ade5ca8d6e2d3d.gif!w80" />
-  </channel>
   <channel id="rbtv-2301273">
     <display-name lang="id">⏳ 08:00 St. Louis Blues vs Tampa Bay Lightning</display-name>
     <display-name>⏳ 08:00 St. Louis Blues vs Tampa Bay Lightning</display-name>
@@ -260,7 +255,12 @@
     <display-name>⏳ 17:00 Veres Rivne U21 vs FC Kharkiv U21</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/096a24150e021839bf9319755cfbca23.png!w80" />
   </channel>
-  <programme start="20261214050803 +0700" stop="20261215070803 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2301137">
+    <display-name lang="id">⏳ 17:00 LG Sakers vs Seoul Samsung Thunders</display-name>
+    <display-name>⏳ 17:00 LG Sakers vs Seoul Samsung Thunders</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/0cf520e89a4e49ed18e9c4aeabcc4b66.png!w80" />
+  </channel>
+  <programme start="20261214051205 +0700" stop="20261215071205 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +268,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214050803 +0700" stop="20261215070803 +0700" channel="xr3ed-coffee">
+  <programme start="20261214051205 +0700" stop="20261215071205 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -551,7 +551,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Am.Football</category>
     <icon src="https://logos1.tcrbg61levl.cfd/linlogo/res/image/data/h0D5bwkC-4QFOfPSs.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214103803 +0700" channel="rbtv-2302235">
+  <programme start="20261214010000 +0700" stop="20261214104205 +0700" channel="rbtv-2302235">
     <title lang="id">NFL:RedZone - Week 14 • LIVE</title>
     <title>NFL:RedZone - Week 14 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: NFL:RedZone - Week 14 (Am.Football)
@@ -562,7 +562,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Am.Football</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/american_football.png" />
   </programme>
-  <programme start="20261214010000 +0700" stop="20261214103803 +0700" channel="rbtv-1981261">
+  <programme start="20261214010000 +0700" stop="20261214104205 +0700" channel="rbtv-1981261">
     <title lang="id">Horse Racing • LIVE</title>
     <title>Horse Racing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Horse Racing (Golf)
@@ -572,17 +572,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </programme>
-  <programme start="20261214071000 +0700" stop="20261214104000 +0700" channel="rbtv-2301131">
-    <title lang="id">Champions League Americas • Kickoff 07:10 WIB</title>
-    <title>Champions League Americas • Kickoff 07:10 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Champions League Americas (Basket)
-⚽ Pertandingan: EC Pinheiros vs Gimnasia Comodoro
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 07:10 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/c4633f31b19b0c41c2ade5ca8d6e2d3d.gif!w80" />
   </programme>
   <programme start="20261214080000 +0700" stop="20261214113000 +0700" channel="rbtv-2301273">
     <title lang="id">National Hockey League • Kickoff 08:00 WIB</title>
@@ -825,5 +814,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/096a24150e021839bf9319755cfbca23.png!w80" />
+  </programme>
+  <programme start="20261214170000 +0700" stop="20261214203000 +0700" channel="rbtv-2301137">
+    <title lang="id">KBL • Kickoff 17:00 WIB</title>
+    <title>KBL • Kickoff 17:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: KBL (Basket)
+⚽ Pertandingan: LG Sakers vs Seoul Samsung Thunders
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 17:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/0cf520e89a4e49ed18e9c4aeabcc4b66.png!w80" />
   </programme>
 </tv>
