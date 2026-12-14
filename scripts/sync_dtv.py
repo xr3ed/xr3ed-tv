@@ -317,7 +317,7 @@ def load_existing_linear_fallback() -> dict | None:
         if c["group"] not in cats:
             cats.append(c["group"])
     print(f"Memakai fallback daftar saluran 24/7 dari {OUTPUT_FILE}: {len(channels)} saluran", flush=True)
-    return {"ok": True, "categories": cats, "channels": channels}
+    return {"ok": True, "isFallback": True, "categories": cats, "channels": channels}
 
 
 def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
@@ -373,7 +373,7 @@ def fetch_catalog(workers: list[str]) -> tuple[dict, str]:
     raise RuntimeError(f"Semua Worker gagal merespons /catalog: {last_err}")
 
 
-def probe_and_filter_channels(channels: list[dict], workers: list[str]) -> list[dict]:
+def probe_and_filter_channels(channels: list[dict], workers: list[str], drop_dead: bool = True) -> list[dict]:
     probe_targets = [c for c in channels if not c.get("isUpcomingEvent")]
     if not probe_targets or not workers:
         return channels
@@ -426,7 +426,10 @@ def probe_and_filter_channels(channels: list[dict], workers: list[str]) -> list[
             filtered.append(ch)
             continue
         if not res.get("alive"):
-            removed += 1
+            if drop_dead:
+                removed += 1
+                continue
+            filtered.append(ch)
             continue
 
         updated = dict(ch)
@@ -589,7 +592,12 @@ def render_playlist_and_epg(
     weighted_pool: list[str],
     event_pool: list[str] | None = None,
 ) -> tuple[str, str]:
-    raw_channels = probe_and_filter_channels(list(data.get("channels", [])), active_workers)
+    is_fallback = bool(data.get("isFallback"))
+    raw_channels = probe_and_filter_channels(
+        list(data.get("channels", [])),
+        active_workers,
+        drop_dead=not is_fallback,
+    )
     categories = list(data.get("categories", []))
     cat_rank = {c: i for i, c in enumerate(categories)}
 
