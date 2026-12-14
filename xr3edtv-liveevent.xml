@@ -55,10 +55,20 @@
     <display-name>🔴 [S1] Azerrail Baku vs Neftchi</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
-  <channel id="od_tsdb-2482602_s1">
-    <display-name lang="id">⏳ 15/12 00:00 [S1] Lokomotiva Zagreb vs Dinamo Zagreb</display-name>
-    <display-name>⏳ 15/12 00:00 [S1] Lokomotiva Zagreb vs Dinamo Zagreb</display-name>
-    <icon src="https://damitv.st/img/cards/m/4c81fe68cb2ed9a2.jpg?v=3nf.t4l" />
+  <channel id="kltra_67656f1a-9d00-4f42-babf-6135427_s1">
+    <display-name lang="id">⏳ 15/12 00:00 [S1] AE Kifisia FC vs OFI Crete</display-name>
+    <display-name>⏳ 15/12 00:00 [S1] AE Kifisia FC vs OFI Crete</display-name>
+    <icon src="https://s.312977.com/data/af86d94dc901e6c000cbe0f8179041e1.png" />
+  </channel>
+  <channel id="kltra_a581e80b-6f75-49fc-9bc7-6196301_s1">
+    <display-name lang="id">⏳ 15/12 00:00 [S1] Chrobry Glogow vs ZKS Stal Rzeszow</display-name>
+    <display-name>⏳ 15/12 00:00 [S1] Chrobry Glogow vs ZKS Stal Rzeszow</display-name>
+    <icon src="https://s.312977.com/data/3e2fa69a6cca59ec96e6e52ec147065c.png" />
+  </channel>
+  <channel id="kltra_d26d6afe-cc8e-4e7c-adb9-6196431_s1">
+    <display-name lang="id">⏳ 15/12 00:00 [S1] NK Lokomotiva Zagreb vs GNK Dinamo Zagreb</display-name>
+    <display-name>⏳ 15/12 00:00 [S1] NK Lokomotiva Zagreb vs GNK Dinamo Zagreb</display-name>
+    <icon src="https://s.312977.com/data/4f52db748213a47ac1dad01b6c826489.png" />
   </channel>
   <channel id="od_tsdb-2493852_s1">
     <display-name lang="id">⏳ 15/12 00:00 [S1] Maccabi Akhi Nazareth vs Hapoel Ra'anana</display-name>
@@ -74,16 +84,6 @@
     <display-name lang="id">⏳ 15/12 00:00 [S1] Bnei Yehuda vs Maccabi Bnei Reineh</display-name>
     <display-name>⏳ 15/12 00:00 [S1] Bnei Yehuda vs Maccabi Bnei Reineh</display-name>
     <icon src="https://damitv.st/img/cards/m/3e21865d479544b4.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2495564_s1">
-    <display-name lang="id">⏳ 15/12 00:00 [S1] Chrobry Głogów vs Stal Rzeszów</display-name>
-    <display-name>⏳ 15/12 00:00 [S1] Chrobry Głogów vs Stal Rzeszów</display-name>
-    <icon src="https://damitv.st/img/cards/m/19af5716af9401ec.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_mm-own-09f982302f_s1">
-    <display-name lang="id">⏳ 15/12 00:00 [S1] Kifisia vs OFI Crete</display-name>
-    <display-name>⏳ 15/12 00:00 [S1] Kifisia vs OFI Crete</display-name>
-    <icon src="https://damitv.st/img/cards/m/c44db5a0ebf0260c.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_tsdb-2503090_s1">
     <display-name lang="id">⏳ 15/12 00:30 [S1] Oțelul Galați vs Petrolul Ploiești</display-name>
@@ -255,7 +255,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261214214825 +0700" stop="20261215234825 +0700" channel="xr3ed-telegram">
+  <programme start="20261214215227 +0700" stop="20261215235227 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -263,7 +263,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261214214825 +0700" stop="20261215234825 +0700" channel="xr3ed-coffee">
+  <programme start="20261214215227 +0700" stop="20261215235227 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -370,16 +370,38 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="od_tsdb-2482602_s1">
-    <title lang="id">Croatian First Football League • Kickoff 00:00 WIB</title>
-    <title>Croatian First Football League • Kickoff 00:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Croatian First Football League
-⚔️ Pertandingan: Lokomotiva Zagreb vs Dinamo Zagreb
+  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="kltra_67656f1a-9d00-4f42-babf-6135427_s1">
+    <title lang="id">Greek National Champ • Kickoff 00:00 WIB</title>
+    <title>Greek National Champ • Kickoff 00:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Greek National Championship
+⚔️ Pertandingan: AE Kifisia FC vs OFI Crete
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 00:00 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/4c81fe68cb2ed9a2.jpg?v=3nf.t4l" />
+    <icon src="https://s.312977.com/data/af86d94dc901e6c000cbe0f8179041e1.png" />
+  </programme>
+  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="kltra_a581e80b-6f75-49fc-9bc7-6196301_s1">
+    <title lang="id">Polish First Division • Kickoff 00:00 WIB</title>
+    <title>Polish First Division • Kickoff 00:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Polish First Division
+⚔️ Pertandingan: Chrobry Glogow vs ZKS Stal Rzeszow
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/3e2fa69a6cca59ec96e6e52ec147065c.png" />
+  </programme>
+  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="kltra_d26d6afe-cc8e-4e7c-adb9-6196431_s1">
+    <title lang="id">Croatian National First Division • Kickoff 00:00 WIB</title>
+    <title>Croatian National First Division • Kickoff 00:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Croatian National First Division
+⚔️ Pertandingan: NK Lokomotiva Zagreb vs GNK Dinamo Zagreb
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/4f52db748213a47ac1dad01b6c826489.png" />
   </programme>
   <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="od_tsdb-2493852_s1">
     <title lang="id">Israeli Liga Leumit • Kickoff 00:00 WIB</title>
@@ -413,28 +435,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/3e21865d479544b4.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="od_tsdb-2495564_s1">
-    <title lang="id">Polish I liga • Kickoff 00:00 WIB</title>
-    <title>Polish I liga • Kickoff 00:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Polish I liga
-⚔️ Pertandingan: Chrobry Głogów vs Stal Rzeszów
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/19af5716af9401ec.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261215000000 +0700" stop="20261215033000 +0700" channel="od_mm-own-09f982302f_s1">
-    <title lang="id">Greek Super League • Kickoff 00:00 WIB</title>
-    <title>Greek Super League • Kickoff 00:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Greek Super League
-⚔️ Pertandingan: Kifisia vs OFI Crete
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/c44db5a0ebf0260c.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261215003000 +0700" stop="20261215040000 +0700" channel="od_tsdb-2503090_s1">
     <title lang="id">Romanian Liga I • Kickoff 00:30 WIB</title>
