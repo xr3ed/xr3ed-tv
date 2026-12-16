@@ -36,8 +36,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/eb0ba740eb5a54ac4ab2b611acf6cba2.png!w80" />
   </channel>
   <channel id="rbtv-4455379">
-    <display-name lang="id">🔴 Al-Fayha vs Al-Nasr</display-name>
-    <display-name>🔴 Al-Fayha vs Al-Nasr</display-name>
+    <display-name lang="id">🔴 [S1] Al-Fayha vs Al-Nasr</display-name>
+    <display-name>🔴 [S1] Al-Fayha vs Al-Nasr</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2b0b85fcec97994a4758002512957d7a.png!w80" />
   </channel>
   <channel id="rbtv-4532560">
@@ -59,11 +59,6 @@
     <display-name lang="id">🔴 Arba Minch vs Bishoftu Ketema</display-name>
     <display-name>🔴 Arba Minch vs Bishoftu Ketema</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a4d258acc703851ed1b08271c908dcb2.png!w80" />
-  </channel>
-  <channel id="rbtv-4537420">
-    <display-name lang="id">🔴 SC Vianense vs CD Mafra</display-name>
-    <display-name>🔴 SC Vianense vs CD Mafra</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/f590b65ab51aecbc06da3cd173db5e45.png!w80" />
   </channel>
   <channel id="rbtv-2303514">
     <display-name lang="id">🔴 MBA Moscow vs Uralmash Ekaterinburg</display-name>
@@ -143,11 +138,6 @@
   <channel id="rbtv-1981280">
     <display-name lang="id">🔴 Día 3 vs 2ª ronda</display-name>
     <display-name>🔴 Día 3 vs 2ª ronda</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </channel>
-  <channel id="rbtv-1981287">
-    <display-name lang="id">🔴 World Darts Championship vs Day 6 Session 1</display-name>
-    <display-name>🔴 World Darts Championship vs Day 6 Session 1</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
   <channel id="rbtv-2304996">
@@ -275,7 +265,12 @@
     <display-name>⏳ 17/12 00:00 Rzeszow W vs Conegliano W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/0d7b1756307a9a4541006818002ff8f4.png!w80" />
   </channel>
-  <programme start="20261216214328 +0700" stop="20261217234328 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2303976">
+    <display-name lang="id">⏳ 17/12 00:00 Netherlands Women vs Germany Women</display-name>
+    <display-name>⏳ 17/12 00:00 Netherlands Women vs Germany Women</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/dacd39ad5f612310d441bd0be3919a75.png!w80" />
+  </channel>
+  <programme start="20261216214836 +0700" stop="20261217234836 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -283,7 +278,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261216214328 +0700" stop="20261217234328 +0700" channel="xr3ed-coffee">
+  <programme start="20261216214836 +0700" stop="20261217234836 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -353,7 +348,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Al-Fayha vs Al-Nasr
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 23:00 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 10 Server (Auto-Failover)</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2b0b85fcec97994a4758002512957d7a.png!w80" />
   </programme>
@@ -400,17 +395,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a4d258acc703851ed1b08271c908dcb2.png!w80" />
-  </programme>
-  <programme start="20261216210000 +0700" stop="20261217003000 +0700" channel="rbtv-4537420">
-    <title lang="id">Taça de Portugal • LIVE</title>
-    <title>Taça de Portugal • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Taça de Portugal (Sepak Bola)
-⚽ Pertandingan: SC Vianense vs CD Mafra
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/f590b65ab51aecbc06da3cd173db5e45.png!w80" />
   </programme>
   <programme start="20261216233000 +0700" stop="20261217030000 +0700" channel="rbtv-2303514">
     <title lang="id">Liga Persatuan VTB • LIVE</title>
@@ -577,7 +561,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261216200000 +0700" stop="20261217031328 +0700" channel="rbtv-1981280">
+  <programme start="20261216200000 +0700" stop="20261217031836 +0700" channel="rbtv-1981280">
     <title lang="id">Snooker Billar: Snooker • LIVE</title>
     <title>Snooker Billar: Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Snooker Billar: Snooker (Golf)
@@ -588,18 +572,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261216193000 +0700" stop="20261217031328 +0700" channel="rbtv-1981287">
-    <title lang="id">Paddy Power World Darts Championship • LIVE</title>
-    <title>Paddy Power World Darts Championship • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Paddy Power World Darts Championship (Golf)
-⚽ Pertandingan: World Darts Championship vs Day 6 Session 1
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 19:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Golf</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </programme>
-  <programme start="20261216183000 +0700" stop="20261217031328 +0700" channel="rbtv-2304996">
+  <programme start="20261216183000 +0700" stop="20261217031836 +0700" channel="rbtv-2304996">
     <title lang="id">Vietnam Pro-Am Basketball Championship 2026 Group Stage • LIVE</title>
     <title>Vietnam Pro-Am Basketball Championship 2026 Group Stage • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Vietnam Pro-Am Basketball Championship 2026 Group Stage (Basket)
@@ -610,7 +583,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261216180000 +0700" stop="20261217031328 +0700" channel="rbtv-2306205">
+  <programme start="20261216180000 +0700" stop="20261217031836 +0700" channel="rbtv-2306205">
     <title lang="id">New Power Muay Thai Fight (16 December 2026) • LIVE</title>
     <title>New Power Muay Thai Fight (16 December 2026) • LIVE</title>
     <desc lang="id">🏆 Kompetisi: New Power Muay Thai Fight (16 December 2026) (Fighting)
@@ -621,7 +594,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261216120000 +0700" stop="20261217031328 +0700" channel="rbtv-2304999">
+  <programme start="20261216120000 +0700" stop="20261217031836 +0700" channel="rbtv-2304999">
     <title lang="id">2026 ACC Women's U19 Asia Cup • LIVE</title>
     <title>2026 ACC Women's U19 Asia Cup • LIVE</title>
     <desc lang="id">🏆 Kompetisi: 2026 ACC Women's U19 Asia Cup (Kriket)
@@ -873,5 +846,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Voli</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/0d7b1756307a9a4541006818002ff8f4.png!w80" />
+  </programme>
+  <programme start="20261217000000 +0700" stop="20261217033000 +0700" channel="rbtv-2303976">
+    <title lang="id">European Championship Women • Kickoff 17/12 00:00 WIB</title>
+    <title>European Championship Women • Kickoff 17/12 00:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: European Championship Women (Handball)
+⚽ Pertandingan: Netherlands Women vs Germany Women
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 17/12 00:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Handball</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/dacd39ad5f612310d441bd0be3919a75.png!w80" />
   </programme>
 </tv>
