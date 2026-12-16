@@ -55,11 +55,6 @@
     <display-name>🔴 [S1] Mika Buchnik vs Ashley Lahey</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_44945040_s1">
-    <display-name lang="id">🔴 [S1] Jiri Grohsgott vs Jan Potensky</display-name>
-    <display-name>🔴 [S1] Jiri Grohsgott vs Jan Potensky</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_liveevents_44935561_s1">
     <display-name lang="id">🔴 [S1] Mio Mushika vs Naomi Mckenzie</display-name>
     <display-name>🔴 [S1] Mio Mushika vs Naomi Mckenzie</display-name>
@@ -210,11 +205,6 @@
     <display-name>🔴 [S2] Pittsburgh vs Drexel</display-name>
     <icon src="https://damitv.st/img/cards/m/ba3d6d2dd6972e8a.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_espn-401874404_s1">
-    <display-name lang="id">⏳ 09:00 [S1] North Texas Mean Green vs Buffalo Bulls</display-name>
-    <display-name>⏳ 09:00 [S1] North Texas Mean Green vs Buffalo Bulls</display-name>
-    <icon src="https://damitv.st/img/cards/college-football/401874404.jpg?v=nf2nf" />
-  </channel>
   <channel id="od_espn-401892941_s1">
     <display-name lang="id">⏳ 09:30 [S1] Dallas Stars vs Washington Capitals</display-name>
     <display-name>⏳ 09:30 [S1] Dallas Stars vs Washington Capitals</display-name>
@@ -364,6 +354,11 @@
     <display-name>⏳ 17/12 01:30 [S1] Bourg-en-Bresse vs BC Neptūnas</display-name>
     <icon src="https://damitv.st/img/cards/m/4bd738a35b48c959.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="od_tsdb-2608078_s1">
+    <display-name lang="id">⏳ 17/12 01:30 [S1] KK Bosna Royal vs Ulm</display-name>
+    <display-name>⏳ 17/12 01:30 [S1] KK Bosna Royal vs Ulm</display-name>
+    <icon src="https://damitv.st/img/cards/m/149a8aa7e7267cde.jpg?v=3nf.t4l" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -399,7 +394,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261216070812 +0700" stop="20261217090812 +0700" channel="xr3ed-telegram">
+  <programme start="20261216071154 +0700" stop="20261217091154 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -407,7 +402,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261216070812 +0700" stop="20261217090812 +0700" channel="xr3ed-coffee">
+  <programme start="20261216071154 +0700" stop="20261217091154 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -488,7 +483,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: BYU Cougars vs Weber State Wildcats
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921744.jpg?v=3nf" />
   </programme>
@@ -499,7 +494,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: BYU Cougars vs Weber State Wildcats
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/mens-college-basketball/401921744.jpg?v=3nf" />
   </programme>
@@ -513,17 +508,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
-  </programme>
-  <programme start="20261216083000 +0700" stop="20261216120000 +0700" channel="kltra_liveevents_44945040_s1">
-    <title lang="id">Liga Pro • LIVE</title>
-    <title>Liga Pro • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Jiri Grohsgott vs Jan Potensky
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 08:30 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261216081900 +0700" stop="20261216114900 +0700" channel="kltra_liveevents_44935561_s1">
     <title lang="id">Tauranga New Zealand Hard • LIVE</title>
@@ -565,7 +549,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nashville Predators vs Seattle Kraken
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 2 (SD | Scripps Sports EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892938.jpg?v=spl2nf" />
   </programme>
@@ -576,7 +560,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Nashville Predators vs Seattle Kraken
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | Scripps Sports EN)</desc>
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892938.jpg?v=spl2nf" />
   </programme>
@@ -796,7 +780,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Pittsburgh Penguins vs Tampa Bay Lightning
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN+ EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892935.jpg?v=spl2nf" />
   </programme>
@@ -807,7 +791,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Pittsburgh Penguins vs Tampa Bay Lightning
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892935.jpg?v=spl2nf" />
   </programme>
@@ -854,17 +838,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ACCNX EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/ba3d6d2dd6972e8a.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261216090000 +0700" stop="20261216123000 +0700" channel="od_espn-401874404_s1">
-    <title lang="id">NCAA-F • Kickoff 09:00 WIB</title>
-    <title>NCAA-F • Kickoff 09:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA - Football
-⚔️ Pertandingan: North Texas Mean Green vs Buffalo Bulls
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 09:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/college-football/401874404.jpg?v=nf2nf" />
   </programme>
   <programme start="20261216093000 +0700" stop="20261216130000 +0700" channel="od_espn-401892941_s1">
     <title lang="id">NHL • Kickoff 09:30 WIB</title>
@@ -1194,6 +1167,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/4bd738a35b48c959.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261217013000 +0700" stop="20261217050000 +0700" channel="od_tsdb-2608078_s1">
+    <title lang="id">EuroCup Basketball • Kickoff 01:30 WIB</title>
+    <title>EuroCup Basketball • Kickoff 01:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: EuroCup Basketball
+⚔️ Pertandingan: KK Bosna Royal vs Ulm
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/149a8aa7e7267cde.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
