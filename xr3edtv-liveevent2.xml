@@ -36,13 +36,13 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80" />
   </channel>
   <channel id="rbtv-4537100">
-    <display-name lang="id">🔴 Maritimo vs Lusitania</display-name>
-    <display-name>🔴 Maritimo vs Lusitania</display-name>
+    <display-name lang="id">🔴 [S1] Maritimo vs Lusitania</display-name>
+    <display-name>🔴 [S1] Maritimo vs Lusitania</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80" />
   </channel>
   <channel id="rbtv-4537803">
-    <display-name lang="id">🔴 [S1] Girona FC vs Alaves</display-name>
-    <display-name>🔴 [S1] Girona FC vs Alaves</display-name>
+    <display-name lang="id">🔴 Girona FC vs Alaves</display-name>
+    <display-name>🔴 Girona FC vs Alaves</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/006ce259b33ef72dd5570cfa8dc39f38.png!w80" />
   </channel>
   <channel id="rbtv-4538027">
@@ -146,8 +146,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/57695aa0211a3ddd32c2737c6d493161.png!w80" />
   </channel>
   <channel id="rbtv-2303517">
-    <display-name lang="id">🔴 [S1] Besiktas Basketball vs Olimpia Milano</display-name>
-    <display-name>🔴 [S1] Besiktas Basketball vs Olimpia Milano</display-name>
+    <display-name lang="id">🔴 Besiktas Basketball vs Olimpia Milano</display-name>
+    <display-name>🔴 Besiktas Basketball vs Olimpia Milano</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/10f41025f1ab8195938c0df8d67afbde.png!w80" />
   </channel>
   <channel id="rbtv-2303520">
@@ -210,16 +210,6 @@
     <display-name>🔴 Kibirkstis Vilnius W vs Galatasaray W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ed282b6f790c48d7a8eb963e43164d37.png!w80" />
   </channel>
-  <channel id="rbtv-2303539">
-    <display-name lang="id">🔴 Fenerbahce W vs Bourges W</display-name>
-    <display-name>🔴 Fenerbahce W vs Bourges W</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/d52d5d8baf12e7692ac39705b104efe3.png!w80" />
-  </channel>
-  <channel id="rbtv-2303976">
-    <display-name lang="id">🔴 Netherlands Women vs Germany Women</display-name>
-    <display-name>🔴 Netherlands Women vs Germany Women</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/dacd39ad5f612310d441bd0be3919a75.png!w80" />
-  </channel>
   <channel id="rbtv-2303516">
     <display-name lang="id">🔴 Turk Telekom vs Reyer Venezia Mestre</display-name>
     <display-name>🔴 Turk Telekom vs Reyer Venezia Mestre</display-name>
@@ -265,7 +255,17 @@
     <display-name>⏳ 02:00 Sunderland W vs Everton (W)</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/de8313b4c30f442c818f85da3ec45fe1.png!w80" />
   </channel>
-  <programme start="20261216233335 +0700" stop="20261218013335 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-4480133">
+    <display-name lang="id">⏳ 02:00 Newcastle (w) vs Manchester United (W)</display-name>
+    <display-name>⏳ 02:00 Newcastle (w) vs Manchester United (W)</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/f1a70ee4d5af40f2bc327bab36931d98.png!w80" />
+  </channel>
+  <channel id="rbtv-4536910">
+    <display-name lang="id">⏳ 02:00 Hoek vs AZ Alkmaar</display-name>
+    <display-name>⏳ 02:00 Hoek vs AZ Alkmaar</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/4bfe273a36f260e9b6cd3394c103b3a1.png!w80" />
+  </channel>
+  <programme start="20261216233738 +0700" stop="20261218013738 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -273,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261216233335 +0700" stop="20261218013335 +0700" channel="xr3ed-coffee">
+  <programme start="20261216233738 +0700" stop="20261218013738 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -343,7 +343,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Maritimo vs Lusitania
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 4 Server (Auto-Failover)</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80" />
   </programme>
@@ -354,7 +354,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Girona FC vs Alaves
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
-📡 Jalur: 5 Server (Auto-Failover)</desc>
+📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/006ce259b33ef72dd5570cfa8dc39f38.png!w80" />
   </programme>
@@ -585,7 +585,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Besiktas Basketball vs Olimpia Milano
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:00 WIB
-📡 Jalur: 2 Server (Auto-Failover)</desc>
+📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/10f41025f1ab8195938c0df8d67afbde.png!w80" />
   </programme>
@@ -721,28 +721,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/ed282b6f790c48d7a8eb963e43164d37.png!w80" />
   </programme>
-  <programme start="20261217000000 +0700" stop="20261217033000 +0700" channel="rbtv-2303539">
-    <title lang="id">EuroLeague Women • LIVE</title>
-    <title>EuroLeague Women • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: EuroLeague Women (Basket)
-⚽ Pertandingan: Fenerbahce W vs Bourges W
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/d52d5d8baf12e7692ac39705b104efe3.png!w80" />
-  </programme>
-  <programme start="20261217000000 +0700" stop="20261217033000 +0700" channel="rbtv-2303976">
-    <title lang="id">European Championship Women • LIVE</title>
-    <title>European Championship Women • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: European Championship Women (Handball)
-⚽ Pertandingan: Netherlands Women vs Germany Women
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Handball</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/dacd39ad5f612310d441bd0be3919a75.png!w80" />
-  </programme>
   <programme start="20261216233000 +0700" stop="20261217030000 +0700" channel="rbtv-2303516">
     <title lang="id">EuroCup Basketball • LIVE</title>
     <title>EuroCup Basketball • LIVE</title>
@@ -787,7 +765,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261216200000 +0700" stop="20261217050335 +0700" channel="rbtv-1981280">
+  <programme start="20261216200000 +0700" stop="20261217050738 +0700" channel="rbtv-1981280">
     <title lang="id">Snooker Billar: Snooker • LIVE</title>
     <title>Snooker Billar: Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Snooker Billar: Snooker (Golf)
@@ -841,5 +819,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/de8313b4c30f442c818f85da3ec45fe1.png!w80" />
+  </programme>
+  <programme start="20261217020000 +0700" stop="20261217053000 +0700" channel="rbtv-4480133">
+    <title lang="id">Continental Cup • Kickoff 02:00 WIB</title>
+    <title>Continental Cup • Kickoff 02:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Continental Cup (Sepak Bola)
+⚽ Pertandingan: Newcastle (w) vs Manchester United (W)
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/f1a70ee4d5af40f2bc327bab36931d98.png!w80" />
+  </programme>
+  <programme start="20261217020000 +0700" stop="20261217053000 +0700" channel="rbtv-4536910">
+    <title lang="id">KNVB Beker • Kickoff 02:00 WIB</title>
+    <title>KNVB Beker • Kickoff 02:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: KNVB Beker (Sepak Bola)
+⚽ Pertandingan: Hoek vs AZ Alkmaar
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/4bfe273a36f260e9b6cd3394c103b3a1.png!w80" />
   </programme>
 </tv>
