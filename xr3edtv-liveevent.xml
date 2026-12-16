@@ -25,21 +25,6 @@
     <display-name>🔴 [S1] Alianza Lima (w) vs Grupo Soan (w)</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
-  <channel id="kltra_liveevents_45056126_s1">
-    <display-name lang="id">🔴 [S1] Daniel Jovanovski vs Reece Falck</display-name>
-    <display-name>🔴 [S1] Daniel Jovanovski vs Reece Falck</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
-  </channel>
-  <channel id="od_tsdb-2596048_s1">
-    <display-name lang="id">⏳ 06:00 [S1] Georgia vs West Georgia</display-name>
-    <display-name>⏳ 06:00 [S1] Georgia vs West Georgia</display-name>
-    <icon src="https://damitv.st/img/cards/m/98cd8987c376fac4.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2596048_s2">
-    <display-name lang="id">⏳ 06:00 [S2] Georgia vs West Georgia</display-name>
-    <display-name>⏳ 06:00 [S2] Georgia vs West Georgia</display-name>
-    <icon src="https://damitv.st/img/cards/m/98cd8987c376fac4.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="od_espn-401927085_s1">
     <display-name lang="id">⏳ 06:30 [S1] Ohio State Buckeyes vs Miami (OH) RedHawks</display-name>
     <display-name>⏳ 06:30 [S1] Ohio State Buckeyes vs Miami (OH) RedHawks</display-name>
@@ -245,6 +230,16 @@
     <display-name>⏳ 08:00 [S2] AEW Wednesday Night Dynamite</display-name>
     <icon src="https://damitv.st/img/x/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg" />
   </channel>
+  <channel id="od_espn-401910128_s1">
+    <display-name lang="id">⏳ 08:30 [S1] Houston Rockets vs Milwaukee Bucks</display-name>
+    <display-name>⏳ 08:30 [S1] Houston Rockets vs Milwaukee Bucks</display-name>
+    <icon src="https://damitv.st/img/cards/nba/401910128.jpg?v=ghst2nf" />
+  </channel>
+  <channel id="od_espn-401910128_s2">
+    <display-name lang="id">⏳ 08:30 [S2] Houston Rockets vs Milwaukee Bucks</display-name>
+    <display-name>⏳ 08:30 [S2] Houston Rockets vs Milwaukee Bucks</display-name>
+    <icon src="https://damitv.st/img/cards/nba/401910128.jpg?v=ghst2nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -280,7 +275,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261217035801 +0700" stop="20261218055801 +0700" channel="xr3ed-telegram">
+  <programme start="20261217040207 +0700" stop="20261218060207 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +283,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217035801 +0700" stop="20261218055801 +0700" channel="xr3ed-coffee">
+  <programme start="20261217040207 +0700" stop="20261218060207 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -328,39 +323,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261217040000 +0700" stop="20261217073000 +0700" channel="kltra_liveevents_45056126_s1">
-    <title lang="id">Tauranga New Zealand Hard • LIVE</title>
-    <title>Tauranga New Zealand Hard • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Tauranga New Zealand Hard
-⚔️ Pertandingan: Daniel Jovanovski vs Reece Falck
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 04:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
-  </programme>
-  <programme start="20261217060000 +0700" stop="20261217093000 +0700" channel="od_tsdb-2596048_s1">
-    <title lang="id">NCAA Division I Basketball Mens • Kickoff 06:00 WIB</title>
-    <title>NCAA Division I Basketball Mens • Kickoff 06:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
-⚔️ Pertandingan: Georgia vs West Georgia
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/98cd8987c376fac4.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261217060000 +0700" stop="20261217093000 +0700" channel="od_tsdb-2596048_s2">
-    <title lang="id">NCAA Division I Basketball Mens • Kickoff 06:00 WIB</title>
-    <title>NCAA Division I Basketball Mens • Kickoff 06:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: NCAA Division I Basketball Mens
-⚔️ Pertandingan: Georgia vs West Georgia
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 06:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/98cd8987c376fac4.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261217063000 +0700" stop="20261217100000 +0700" channel="od_espn-401927085_s1">
     <title lang="id">NCAA Women's Basketball • Kickoff 06:30 WIB</title>
@@ -812,6 +774,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | TBS EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/x/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg" />
+  </programme>
+  <programme start="20261217083000 +0700" stop="20261217120000 +0700" channel="od_espn-401910128_s1">
+    <title lang="id">NBA • Kickoff 08:30 WIB</title>
+    <title>NBA • Kickoff 08:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Basketball Association
+⚔️ Pertandingan: Houston Rockets vs Milwaukee Bucks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 08:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nba/401910128.jpg?v=ghst2nf" />
+  </programme>
+  <programme start="20261217083000 +0700" stop="20261217120000 +0700" channel="od_espn-401910128_s2">
+    <title lang="id">NBA • Kickoff 08:30 WIB</title>
+    <title>NBA • Kickoff 08:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Basketball Association
+⚔️ Pertandingan: Houston Rockets vs Milwaukee Bucks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 08:30 WIB
+📡 Jalur: [S2] - Server 3 (HD | Away EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nba/401910128.jpg?v=ghst2nf" />
   </programme>
   <programme start="20261217000000 +0700" stop="20261218000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
