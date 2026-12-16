@@ -10,11 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="kltra_liveevents_45016560_s1">
-    <display-name lang="id">🔴 [S1] Al Rayyan vs Al Wakrah</display-name>
-    <display-name>🔴 [S1] Al Rayyan vs Al Wakrah</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
   <channel id="kltra_8140720d-3160-42f1-8502-6212791_s1">
     <display-name lang="id">🔴 [S1] SC Vianense vs CD Mafra</display-name>
     <display-name>🔴 [S1] SC Vianense vs CD Mafra</display-name>
@@ -30,30 +25,25 @@
     <display-name>🔴 [S1] SFC Shturmi vs FC Gagra</display-name>
     <icon src="https://s.312977.com/data/916c46efaf6d262db49875a0c44d9e48.png" />
   </channel>
-  <channel id="kltra_liveevents_45020397_s1">
-    <display-name lang="id">🔴 [S1] Vitaly Demchenko vs Vladimir Slesarev</display-name>
-    <display-name>🔴 [S1] Vitaly Demchenko vs Vladimir Slesarev</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </channel>
   <channel id="kltra_liveevents_45075771_s1">
     <display-name lang="id">🔴 [S1] OFI CRETE (w) vs Aonnne Amazones (w)</display-name>
     <display-name>🔴 [S1] OFI CRETE (w) vs Aonnne Amazones (w)</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
+  <channel id="kltra_06b8aaff-78c9-4b6c-8f03-6212799_s1">
+    <display-name lang="id">⏳ 21:30 [S1] AL Fateh SC vs Al Kholood Club</display-name>
+    <display-name>⏳ 21:30 [S1] AL Fateh SC vs Al Kholood Club</display-name>
+    <icon src="https://s.312977.com/data/17b02415bc33638846fa21d58dbc60c8.png" />
+  </channel>
+  <channel id="kltra_06b8aaff-78c9-4b6c-8f03-6212799_s2">
+    <display-name lang="id">⏳ 21:30 [S2] AL Fateh SC vs Al Kholood Club</display-name>
+    <display-name>⏳ 21:30 [S2] AL Fateh SC vs Al Kholood Club</display-name>
+    <icon src="https://s.312977.com/data/17b02415bc33638846fa21d58dbc60c8.png" />
+  </channel>
   <channel id="od_espn-1557473_s1">
     <display-name lang="id">⏳ 21:30 [S1] Abu Dhabi Knight Riders vs Gulf Giants</display-name>
     <display-name>⏳ 21:30 [S1] Abu Dhabi Knight Riders vs Gulf Giants</display-name>
     <icon src="https://damitv.st/img/chlogos/cricdl-dd1993d7eb0b-lg.jpg?v=1797383423" />
-  </channel>
-  <channel id="od_mm-own-7e27989ac1_s1">
-    <display-name lang="id">⏳ 21:30 [S1] Al Fateh vs Al Kholood</display-name>
-    <display-name>⏳ 21:30 [S1] Al Fateh vs Al Kholood</display-name>
-    <icon src="https://damitv.st/img/cards/ksa.1/401900853.jpg?v=3nf" />
-  </channel>
-  <channel id="od_mm-own-7e27989ac1_s2">
-    <display-name lang="id">⏳ 21:30 [S2] Al Fateh vs Al Kholood</display-name>
-    <display-name>⏳ 21:30 [S2] Al Fateh vs Al Kholood</display-name>
-    <icon src="https://damitv.st/img/cards/ksa.1/401900853.jpg?v=3nf" />
   </channel>
   <channel id="od_tsdb-2561177_s1">
     <display-name lang="id">⏳ 22:00 [S1] Al-Mokawloon al-Arab vs Modern Sport</display-name>
@@ -215,7 +205,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261216191806 +0700" stop="20261217211806 +0700" channel="xr3ed-telegram">
+  <programme start="20261216192155 +0700" stop="20261217212155 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -223,24 +213,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261216191806 +0700" stop="20261217211806 +0700" channel="xr3ed-coffee">
+  <programme start="20261216192155 +0700" stop="20261217212155 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261216210000 +0700" stop="20261217003000 +0700" channel="kltra_liveevents_45016560_s1">
-    <title lang="id">EPL • LIVE</title>
-    <title>EPL • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Premier League
-⚔️ Pertandingan: Al Rayyan vs Al Wakrah
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261216210000 +0700" stop="20261217003000 +0700" channel="kltra_8140720d-3160-42f1-8502-6212791_s1">
     <title lang="id">Portuguese Football Cup • LIVE</title>
@@ -275,17 +254,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/916c46efaf6d262db49875a0c44d9e48.png" />
   </programme>
-  <programme start="20261216210000 +0700" stop="20261217003000 +0700" channel="kltra_liveevents_45020397_s1">
-    <title lang="id">Liga Pro • LIVE</title>
-    <title>Liga Pro • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Vitaly Demchenko vs Vladimir Slesarev
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 21:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
-  </programme>
   <programme start="20261216205500 +0700" stop="20261217002500 +0700" channel="kltra_liveevents_45075771_s1">
     <title lang="id">Women Cup • LIVE</title>
     <title>Women Cup • LIVE</title>
@@ -297,6 +265,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
+  <programme start="20261216213000 +0700" stop="20261217010000 +0700" channel="kltra_06b8aaff-78c9-4b6c-8f03-6212799_s1">
+    <title lang="id">Saudi Pro • Kickoff 21:30 WIB</title>
+    <title>Saudi Pro • Kickoff 21:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Saudi Pro League
+⚔️ Pertandingan: AL Fateh SC vs Al Kholood Club
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/17b02415bc33638846fa21d58dbc60c8.png" />
+  </programme>
+  <programme start="20261216213000 +0700" stop="20261217010000 +0700" channel="kltra_06b8aaff-78c9-4b6c-8f03-6212799_s2">
+    <title lang="id">Saudi Pro • Kickoff 21:30 WIB</title>
+    <title>Saudi Pro • Kickoff 21:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Saudi Pro League
+⚔️ Pertandingan: AL Fateh SC vs Al Kholood Club
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:30 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/17b02415bc33638846fa21d58dbc60c8.png" />
+  </programme>
   <programme start="20261216213000 +0700" stop="20261217010000 +0700" channel="od_espn-1557473_s1">
     <title lang="id">International League T20 • Kickoff 21:30 WIB</title>
     <title>International League T20 • Kickoff 21:30 WIB</title>
@@ -307,28 +297,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/chlogos/cricdl-dd1993d7eb0b-lg.jpg?v=1797383423" />
-  </programme>
-  <programme start="20261216213000 +0700" stop="20261217010000 +0700" channel="od_mm-own-7e27989ac1_s1">
-    <title lang="id">Saudi Pro • Kickoff 21:30 WIB</title>
-    <title>Saudi Pro • Kickoff 21:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Saudi Pro League
-⚔️ Pertandingan: Al Fateh vs Al Kholood
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 21:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/ksa.1/401900853.jpg?v=3nf" />
-  </programme>
-  <programme start="20261216213000 +0700" stop="20261217010000 +0700" channel="od_mm-own-7e27989ac1_s2">
-    <title lang="id">Saudi Pro • Kickoff 21:30 WIB</title>
-    <title>Saudi Pro • Kickoff 21:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Saudi Pro League
-⚔️ Pertandingan: Al Fateh vs Al Kholood
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 21:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/ksa.1/401900853.jpg?v=3nf" />
   </programme>
   <programme start="20261216220000 +0700" stop="20261217013000 +0700" channel="od_tsdb-2561177_s1">
     <title lang="id">Egyptian Premier League • Kickoff 22:00 WIB</title>
