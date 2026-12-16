@@ -70,6 +70,16 @@
     <display-name>⏳ 23:30 [S1] Turk Telekom vs Reyer Venezia</display-name>
     <icon src="https://s.312977.com/data/9ce53bc5519a953517d8e832d2b40775.png" />
   </channel>
+  <channel id="kltra_2b3d9ea3-6168-4049-bc19-6212769_s2">
+    <display-name lang="id">⏳ 23:30 [S2] Turk Telekom vs Reyer Venezia</display-name>
+    <display-name>⏳ 23:30 [S2] Turk Telekom vs Reyer Venezia</display-name>
+    <icon src="https://s.312977.com/data/9ce53bc5519a953517d8e832d2b40775.png" />
+  </channel>
+  <channel id="kltra_2210606f-e907-4cd7-8096-5993529_s1">
+    <display-name lang="id">⏳ 23:30 [S1] MBA Moscow vs BK Uralmash Yekaterinburg</display-name>
+    <display-name>⏳ 23:30 [S1] MBA Moscow vs BK Uralmash Yekaterinburg</display-name>
+    <icon src="https://s.312977.com/data/ae7164716fc15e5ea2c17d13673ea2b1.png" />
+  </channel>
   <channel id="kltra_liveevents_44163674_s1">
     <display-name lang="id">⏳ 17/12 00:00 [S1] Rzeszow (w) vs Conegliano (w)</display-name>
     <display-name>⏳ 17/12 00:00 [S1] Rzeszow (w) vs Conegliano (w)</display-name>
@@ -205,12 +215,42 @@
     <display-name>⏳ 17/12 02:30 [S2] Crystal Palace vs Sunderland</display-name>
     <icon src="https://damitv.st/img/cards/m/006dc1faaf0d20fe.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_tsdb-2593788_s1">
-    <display-name lang="id">⏳ 17/12 03:00 [S1] KK Krka vs KD Ilirija</display-name>
-    <display-name>⏳ 17/12 03:00 [S1] KK Krka vs KD Ilirija</display-name>
-    <icon src="https://damitv.st/img/cards/m/a7df4ab6a3c087d2.jpg?v=3nf.t4l" />
+  <channel id="od_247-nfl-network_s1">
+    <display-name lang="id">[S1] NFL Network</display-name>
+    <display-name>[S1] NFL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
   </channel>
-  <programme start="20261216212220 +0700" stop="20261217232220 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-willow_s1">
+    <display-name lang="id">[S1] Willow</display-name>
+    <display-name>[S1] Willow</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-cricket_s1">
+    <display-name lang="id">[S1] Fox Cricket</display-name>
+    <display-name>[S1] Fox Cricket</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </channel>
+  <channel id="od_247-nhl-network-29780_s1">
+    <display-name lang="id">[S1] NHL Network</display-name>
+    <display-name>[S1] NHL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </channel>
+  <channel id="od_247-247-fox-league_s1">
+    <display-name lang="id">[S1] Fox League</display-name>
+    <display-name>[S1] Fox League</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </channel>
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261216212714 +0700" stop="20261217232714 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -218,7 +258,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261216212220 +0700" stop="20261217232220 +0700" channel="xr3ed-coffee">
+  <programme start="20261216212714 +0700" stop="20261217232714 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -354,9 +394,31 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Turk Telekom vs Reyer Venezia
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 23:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/9ce53bc5519a953517d8e832d2b40775.png" />
+  </programme>
+  <programme start="20261216233000 +0700" stop="20261217030000 +0700" channel="kltra_2b3d9ea3-6168-4049-bc19-6212769_s2">
+    <title lang="id">European Basketball Cup • Kickoff 23:30 WIB</title>
+    <title>European Basketball Cup • Kickoff 23:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: European Basketball Cup
+⚔️ Pertandingan: Turk Telekom vs Reyer Venezia
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/9ce53bc5519a953517d8e832d2b40775.png" />
+  </programme>
+  <programme start="20261216233000 +0700" stop="20261217030000 +0700" channel="kltra_2210606f-e907-4cd7-8096-5993529_s1">
+    <title lang="id">VTB United League • Kickoff 23:30 WIB</title>
+    <title>VTB United League • Kickoff 23:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: VTB United League
+⚔️ Pertandingan: MBA Moscow vs BK Uralmash Yekaterinburg
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/ae7164716fc15e5ea2c17d13673ea2b1.png" />
   </programme>
   <programme start="20261217000000 +0700" stop="20261217033000 +0700" channel="kltra_liveevents_44163674_s1">
     <title lang="id">Women Champions League • Kickoff 00:00 WIB</title>
@@ -655,15 +717,81 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/006dc1faaf0d20fe.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261217030000 +0700" stop="20261217063000 +0700" channel="od_tsdb-2593788_s1">
-    <title lang="id">Slovenian Basketball League • Kickoff 03:00 WIB</title>
-    <title>Slovenian Basketball League • Kickoff 03:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Slovenian Basketball League
-⚔️ Pertandingan: KK Krka vs KD Ilirija
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 03:00 WIB
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-nfl-network_s1">
+    <title lang="id">NFL Network • 24/7 Sports</title>
+    <title>NFL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: American Football
+⚔️ Pertandingan: NFL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/a7df4ab6a3c087d2.jpg?v=3nf.t4l" />
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-247-willow_s1">
+    <title lang="id">Willow • 24/7 Sports</title>
+    <title>Willow • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Willow
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-willow.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-247-fox-cricket_s1">
+    <title lang="id">Fox Cricket • 24/7 Sports</title>
+    <title>Fox Cricket • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Cricket
+⚔️ Pertandingan: Fox Cricket
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-cricket.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-nhl-network-29780_s1">
+    <title lang="id">NHL Network • 24/7 Sports</title>
+    <title>NHL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Ice Hockey
+⚔️ Pertandingan: NHL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-247-fox-league_s1">
+    <title lang="id">Fox League • 24/7 Sports</title>
+    <title>Fox League • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Rugby League
+⚔️ Pertandingan: Fox League
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261216000000 +0700" stop="20261217000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
