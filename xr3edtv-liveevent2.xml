@@ -90,6 +90,11 @@
     <display-name>🔴 Castellon vs Albacete</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png!w80" />
   </channel>
+  <channel id="rbtv-2306146">
+    <display-name lang="id">🔴 Bristol Flyers vs Jonava</display-name>
+    <display-name>🔴 Bristol Flyers vs Jonava</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/0e1495f7cef548c3b46593e880db63c1.gif!w80" />
+  </channel>
   <channel id="rbtv-2303583">
     <display-name lang="id">🔴 Saski Baskonia vs FC Barcelona</display-name>
     <display-name>🔴 Saski Baskonia vs FC Barcelona</display-name>
@@ -156,8 +161,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/a1082c443f0b0dd693b02d4395136ab6.png!w80" />
   </channel>
   <channel id="rbtv-2303582">
-    <display-name lang="id">🔴 Panathinaikos vs KK Crvena zvezda</display-name>
-    <display-name>🔴 Panathinaikos vs KK Crvena zvezda</display-name>
+    <display-name lang="id">🔴 [S1] Panathinaikos vs KK Crvena zvezda</display-name>
+    <display-name>🔴 [S1] Panathinaikos vs KK Crvena zvezda</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/99c6ff2af503221910376dfe464811c2.png!w80" />
   </channel>
   <channel id="rbtv-2306132">
@@ -280,7 +285,7 @@
     <display-name>🔴 Día 3 vs 2ª ronda</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <programme start="20261217004223 +0700" stop="20261218024223 +0700" channel="xr3ed-telegram">
+  <programme start="20261217004747 +0700" stop="20261218024747 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +293,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217004223 +0700" stop="20261218024223 +0700" channel="xr3ed-coffee">
+  <programme start="20261217004747 +0700" stop="20261218024747 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -472,6 +477,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png!w80" />
   </programme>
+  <programme start="20261217024500 +0700" stop="20261217061500 +0700" channel="rbtv-2306146">
+    <title lang="id">Pertandingan negara • LIVE</title>
+    <title>Pertandingan negara • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Pertandingan negara (Basket)
+⚽ Pertandingan: Bristol Flyers vs Jonava
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 02:45 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/0e1495f7cef548c3b46593e880db63c1.gif!w80" />
+  </programme>
   <programme start="20261217023000 +0700" stop="20261217060000 +0700" channel="rbtv-2303583">
     <title lang="id">Euroleague • LIVE</title>
     <title>Euroleague • LIVE</title>
@@ -622,7 +638,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: Panathinaikos vs KK Crvena zvezda
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 02:15 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 4 Server (Auto-Failover)</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/99c6ff2af503221910376dfe464811c2.png!w80" />
   </programme>
@@ -879,7 +895,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/44f4759ae83721f90ab2ac689d184d3e.png!w80" />
   </programme>
-  <programme start="20261216200000 +0700" stop="20261217061223 +0700" channel="rbtv-1981280">
+  <programme start="20261216200000 +0700" stop="20261217061747 +0700" channel="rbtv-1981280">
     <title lang="id">Snooker Billar: Snooker • LIVE</title>
     <title>Snooker Billar: Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Snooker Billar: Snooker (Golf)
