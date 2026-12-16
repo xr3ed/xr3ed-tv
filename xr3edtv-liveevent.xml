@@ -135,6 +135,16 @@
     <display-name>🔴 [S1] Telekom Baskets Bonn vs Club Joventut Badalona</display-name>
     <icon src="https://s.312977.com/data/ca3d768ad4b60f68b705e0a21b39f342.png" />
   </channel>
+  <channel id="kltra_liveevents_45006984_s1">
+    <display-name lang="id">🔴 [S1] Ales Bayer vs Tomas Janata</display-name>
+    <display-name>🔴 [S1] Ales Bayer vs Tomas Janata</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_45008878_s1">
+    <display-name lang="id">🔴 [S1] Lubor Sulava vs Martin Stefek</display-name>
+    <display-name>🔴 [S1] Lubor Sulava vs Martin Stefek</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_ab561f66-cd9a-412c-9caf-6212739_s1">
     <display-name lang="id">🔴 [S1] PSV Eindhoven vs Vitesse Arnhem</display-name>
     <display-name>🔴 [S1] PSV Eindhoven vs Vitesse Arnhem</display-name>
@@ -204,16 +214,6 @@
     <display-name lang="id">🔴 [S1] Basket Zaragoza 2002 (W) vs ZKK Crvena Zvezda (W)</display-name>
     <display-name>🔴 [S1] Basket Zaragoza 2002 (W) vs ZKK Crvena Zvezda (W)</display-name>
     <icon src="https://s.312977.com/data/610487c90f01232a901032b9fe3620c9.png" />
-  </channel>
-  <channel id="kltra_liveevents_44796732_s1">
-    <display-name lang="id">🔴 [S1] Centrometal vs MOK Mursa Osijek</display-name>
-    <display-name>🔴 [S1] Centrometal vs MOK Mursa Osijek</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="kltra_liveevents_44578548_s1">
-    <display-name lang="id">🔴 [S1] Draisma Dynamo vs ZVH HS</display-name>
-    <display-name>🔴 [S1] Draisma Dynamo vs ZVH HS</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="od_tsdb-2631016_s1">
     <display-name lang="id">⏳ 03:45 [S1] Sporting CP vs Atlético CP</display-name>
@@ -460,7 +460,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261217012715 +0700" stop="20261218032715 +0700" channel="xr3ed-telegram">
+  <programme start="20261217013232 +0700" stop="20261218033232 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -468,7 +468,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217012715 +0700" stop="20261218032715 +0700" channel="xr3ed-coffee">
+  <programme start="20261217013232 +0700" stop="20261218033232 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -505,7 +505,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Arosa vs Atletico Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S1] - Kltra - HD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://www.gstatic.com/onebox/sports/logos/crest_48dp.png" />
   </programme>
@@ -516,7 +516,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Arosa vs Atletico Madrid
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 03:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://www.gstatic.com/onebox/sports/logos/crest_48dp.png" />
   </programme>
@@ -751,6 +751,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/ca3d768ad4b60f68b705e0a21b39f342.png" />
   </programme>
+  <programme start="20261217033000 +0700" stop="20261217070000 +0700" channel="kltra_liveevents_45006984_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Ales Bayer vs Tomas Janata
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 03:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261217033000 +0700" stop="20261217070000 +0700" channel="kltra_liveevents_45008878_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Lubor Sulava vs Martin Stefek
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 03:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
   <programme start="20261217030000 +0700" stop="20261217063000 +0700" channel="kltra_ab561f66-cd9a-412c-9caf-6212739_s1">
     <title lang="id">Royal Dutch Football Assoc Cup • LIVE</title>
     <title>Royal Dutch Football Assoc Cup • LIVE</title>
@@ -904,28 +926,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/610487c90f01232a901032b9fe3620c9.png" />
-  </programme>
-  <programme start="20261217020000 +0700" stop="20261217053000 +0700" channel="kltra_liveevents_44796732_s1">
-    <title lang="id">Cup • LIVE</title>
-    <title>Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Cup
-⚔️ Pertandingan: Centrometal vs MOK Mursa Osijek
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261217020000 +0700" stop="20261217053000 +0700" channel="kltra_liveevents_44578548_s1">
-    <title lang="id">Eredivisie • LIVE</title>
-    <title>Eredivisie • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Eredivisie
-⚔️ Pertandingan: Draisma Dynamo vs ZVH HS
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261217034500 +0700" stop="20261217071500 +0700" channel="od_tsdb-2631016_s1">
     <title lang="id">Taca de Portugal • Kickoff 03:45 WIB</title>
