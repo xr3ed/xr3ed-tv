@@ -40,6 +40,11 @@
     <display-name>🔴 [S1] Torino FC U20 vs Lazio U20</display-name>
     <icon src="https://s.312977.com/data/f05572175069d262243eaed580cfbb85.png" />
   </channel>
+  <channel id="kltra_liveevents_45132387_s1">
+    <display-name lang="id">🔴 [S1] Miko Wasserman vs Michal Novansky</display-name>
+    <display-name>🔴 [S1] Miko Wasserman vs Michal Novansky</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
+  </channel>
   <channel id="kltra_2a093731-8feb-45c7-8a5c-5943456_s1">
     <display-name lang="id">🔴 [S1] Dong A Thanh hoa vs Ha Noi FC</display-name>
     <display-name>🔴 [S1] Dong A Thanh hoa vs Ha Noi FC</display-name>
@@ -284,7 +289,12 @@
     <display-name>[S1] Fox League</display-name>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </channel>
-  <programme start="20261217160640 +0700" stop="20261218180640 +0700" channel="xr3ed-telegram">
+  <channel id="od_247-rally-tv_s1">
+    <display-name lang="id">[S1] Rally TV</display-name>
+    <display-name>[S1] Rally TV</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
+  </channel>
+  <programme start="20261217161143 +0700" stop="20261218181143 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -292,7 +302,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217160640 +0700" stop="20261218180640 +0700" channel="xr3ed-coffee">
+  <programme start="20261217161143 +0700" stop="20261218181143 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -366,6 +376,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/f05572175069d262243eaed580cfbb85.png" />
   </programme>
+  <programme start="20261217180000 +0700" stop="20261217213000 +0700" channel="kltra_liveevents_45132387_s1">
+    <title lang="id">Men Trnava Slovakia Clay • LIVE</title>
+    <title>Men Trnava Slovakia Clay • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Men Trnava Slovakia Clay
+⚔️ Pertandingan: Miko Wasserman vs Michal Novansky
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 18:00 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
+  </programme>
   <programme start="20261217170000 +0700" stop="20261217203000 +0700" channel="kltra_2a093731-8feb-45c7-8a5c-5943456_s1">
     <title lang="id">Vietnam National Football Champ • LIVE</title>
     <title>Vietnam National Football Champ • LIVE</title>
@@ -428,7 +449,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sydney Kings vs Cairns Taipans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S1] - Server 2 (SD | ESPN EN)</desc>
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/58abaa979fdad09bdffa380bd4eca24d.png" />
   </programme>
@@ -439,7 +460,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Sydney Kings vs Cairns Taipans
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/58abaa979fdad09bdffa380bd4eca24d.png" />
   </programme>
@@ -903,5 +924,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </programme>
+  <programme start="20261217000000 +0700" stop="20261218000000 +0700" channel="od_247-rally-tv_s1">
+    <title lang="id">Rally TV • 24/7 Sports</title>
+    <title>Rally TV • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Motorsport
+⚔️ Pertandingan: Rally TV
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </programme>
 </tv>
