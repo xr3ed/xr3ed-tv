@@ -10,6 +10,11 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
+  <channel id="kltra_3c75ca93-75ac-4a9a-8521-dfa7d8e74001_s1">
+    <display-name lang="id">🔴 [S1] PSM vs Garudayaksa</display-name>
+    <display-name>🔴 [S1] PSM vs Garudayaksa</display-name>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/1-PbIEfjB_RIrtqlxGEK7w_96x96.png" />
+  </channel>
   <channel id="kltra_8e997c68-f13b-4467-bca4-6240015_s1">
     <display-name lang="id">🔴 [S1] Sydney Kings vs Cairns Taipans</display-name>
     <display-name>🔴 [S1] Sydney Kings vs Cairns Taipans</display-name>
@@ -20,15 +25,15 @@
     <display-name>🔴 [S2] Sydney Kings vs Cairns Taipans</display-name>
     <icon src="https://s.312977.com/data/58abaa979fdad09bdffa380bd4eca24d.png" />
   </channel>
-  <channel id="kltra_liveevents_45070969_s1">
-    <display-name lang="id">🔴 [S1] Jiri Grohsgott vs Antonin Schneeberger</display-name>
-    <display-name>🔴 [S1] Jiri Grohsgott vs Antonin Schneeberger</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  <channel id="kltra_liveevents_45078608_s1">
+    <display-name lang="id">🔴 [S1] Amine Jamji vs Lorenzo Carboni</display-name>
+    <display-name>🔴 [S1] Amine Jamji vs Lorenzo Carboni</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
   </channel>
-  <channel id="kltra_liveevents_45071099_s1">
-    <display-name lang="id">🔴 [S1] Richard Skacelik vs Lukas Martinak</display-name>
-    <display-name>🔴 [S1] Richard Skacelik vs Lukas Martinak</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  <channel id="kltra_liveevents_45121144_s1">
+    <display-name lang="id">🔴 [S1] TsAS KhMAO-Yugra vs SUMUO PAO Gazprom Novi Urengoy</display-name>
+    <display-name>🔴 [S1] TsAS KhMAO-Yugra vs SUMUO PAO Gazprom Novi Urengoy</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="od_tsdb-2546631_s1">
     <display-name lang="id">⏳ 18:00 [S1] Sabah Baku vs Sumqayıt</display-name>
@@ -234,7 +239,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261217133146 +0700" stop="20261218153146 +0700" channel="xr3ed-telegram">
+  <programme start="20261217133653 +0700" stop="20261218153653 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -242,13 +247,24 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217133146 +0700" stop="20261218153146 +0700" channel="xr3ed-coffee">
+  <programme start="20261217133653 +0700" stop="20261218153653 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
+  </programme>
+  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="kltra_3c75ca93-75ac-4a9a-8521-dfa7d8e74001_s1">
+    <title lang="id">Indonesia Super League • LIVE</title>
+    <title>Indonesia Super League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Indonesia Super League
+⚔️ Pertandingan: PSM vs Garudayaksa
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 15:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/1-PbIEfjB_RIrtqlxGEK7w_96x96.png" />
   </programme>
   <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="kltra_8e997c68-f13b-4467-bca4-6240015_s1">
     <title lang="id">Australian National Basketball League • LIVE</title>
@@ -272,27 +288,27 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/58abaa979fdad09bdffa380bd4eca24d.png" />
   </programme>
-  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="kltra_liveevents_45070969_s1">
-    <title lang="id">Liga Pro • LIVE</title>
-    <title>Liga Pro • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Jiri Grohsgott vs Antonin Schneeberger
+  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="kltra_liveevents_45078608_s1">
+    <title lang="id">Monastir Tunisia Hard • LIVE</title>
+    <title>Monastir Tunisia Hard • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Monastir Tunisia Hard
+⚔️ Pertandingan: Amine Jamji vs Lorenzo Carboni
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 15:30 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Tennis.png" />
   </programme>
-  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="kltra_liveevents_45071099_s1">
-    <title lang="id">Liga Pro • LIVE</title>
-    <title>Liga Pro • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Pro
-⚔️ Pertandingan: Richard Skacelik vs Lukas Martinak
+  <programme start="20261217140000 +0700" stop="20261217173000 +0700" channel="kltra_liveevents_45121144_s1">
+    <title lang="id">League 1 • LIVE</title>
+    <title>League 1 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: League 1
+⚔️ Pertandingan: TsAS KhMAO-Yugra vs SUMUO PAO Gazprom Novi Urengoy
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:30 WIB
+⏰ Kickoff: 14:00 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261217180000 +0700" stop="20261217213000 +0700" channel="od_tsdb-2546631_s1">
     <title lang="id">Azerbaijani Premier League • Kickoff 18:00 WIB</title>
