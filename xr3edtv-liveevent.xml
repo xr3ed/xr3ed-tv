@@ -230,6 +230,11 @@
     <display-name>⏳ 18/12 03:00 [S2] Jablonec vs Iberia 1999</display-name>
     <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915621.jpg?v=6nf" />
   </channel>
+  <channel id="od_247-nfl-network_s1">
+    <display-name lang="id">[S1] NFL Network</display-name>
+    <display-name>[S1] NFL Network</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
+  </channel>
   <channel id="od_247-247-fox-footy_s1">
     <display-name lang="id">[S1] Fox Footy</display-name>
     <display-name>[S1] Fox Footy</display-name>
@@ -260,7 +265,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261217194829 +0700" stop="20261218214829 +0700" channel="xr3ed-telegram">
+  <programme start="20261217195259 +0700" stop="20261218215259 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -268,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217194829 +0700" stop="20261218214829 +0700" channel="xr3ed-coffee">
+  <programme start="20261217195259 +0700" stop="20261218215259 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -759,6 +764,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Paramount+ EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/uefa.europa.conf/401915621.jpg?v=6nf" />
+  </programme>
+  <programme start="20261217000000 +0700" stop="20261218000000 +0700" channel="od_247-nfl-network_s1">
+    <title lang="id">NFL Network • 24/7 Sports</title>
+    <title>NFL Network • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: American Football
+⚔️ Pertandingan: NFL Network
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
   </programme>
   <programme start="20261217000000 +0700" stop="20261218000000 +0700" channel="od_247-247-fox-footy_s1">
     <title lang="id">Fox Footy • 24/7 Sports</title>
