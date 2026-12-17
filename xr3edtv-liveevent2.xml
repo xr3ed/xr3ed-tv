@@ -10,16 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="rbtv-4541138">
-    <display-name lang="id">⏳ 15:30 persitara jakarta utara vs Pekanbaru FC</display-name>
-    <display-name>⏳ 15:30 persitara jakarta utara vs Pekanbaru FC</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
-  </channel>
-  <channel id="rbtv-4541139">
-    <display-name lang="id">⏳ 15:30 PERSIKOTA Kota Tangerang vs PESIK Kuningan</display-name>
-    <display-name>⏳ 15:30 PERSIKOTA Kota Tangerang vs PESIK Kuningan</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
-  </channel>
   <channel id="rbtv-4440416">
     <display-name lang="id">⏳ 19:00 Persib Bandung vs Johor Darul Ta'zim</display-name>
     <display-name>⏳ 19:00 Persib Bandung vs Johor Darul Ta'zim</display-name>
@@ -29,6 +19,11 @@
     <display-name lang="id">⏳ 19:00 Dewa United FC vs Isenmulang Kalteng</display-name>
     <display-name>⏳ 19:00 Dewa United FC vs Isenmulang Kalteng</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80" />
+  </channel>
+  <channel id="rbtv-2304641">
+    <display-name lang="id">⏳ 18/12 02:30 Perugia vs Jakarta Bhayangkara</display-name>
+    <display-name>⏳ 18/12 02:30 Perugia vs Jakarta Bhayangkara</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/e504e773cc6ef777381de0c47e5c8b45.png!w80" />
   </channel>
   <channel id="rbtv-4474811">
     <display-name lang="id">⏳ 18/12 15:30 Persatuan Sepak Bola Indonesia Kediri vs Java United F.C.</display-name>
@@ -59,6 +54,11 @@
     <display-name lang="id">🔴 MOIK Baku vs Qarabag Khankendi</display-name>
     <display-name>🔴 MOIK Baku vs Qarabag Khankendi</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/0cf592b401f347755712729a9001f154.png!w80" />
+  </channel>
+  <channel id="rbtv-4541058">
+    <display-name lang="id">🔴 Thể Công - Viettel U19 II vs Phu Dong Ninh Binh U19</display-name>
+    <display-name>🔴 Thể Công - Viettel U19 II vs Phu Dong Ninh Binh U19</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3f07dad61c0387923a4588b5c83c6c42.png!w80" />
   </channel>
   <channel id="rbtv-4537370">
     <display-name lang="id">🔴 Kasem Bundit University FC vs Police Tero</display-name>
@@ -255,7 +255,7 @@
     <display-name>⏳ 19:30 Menge Belashangul vs Yeka Sub City FC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ba105bb9a083cf2bc6398b7d1791df08.png!w80" />
   </channel>
-  <programme start="20261217154652 +0700" stop="20261218174652 +0700" channel="xr3ed-telegram">
+  <programme start="20261217155144 +0700" stop="20261218175144 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -263,35 +263,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217154652 +0700" stop="20261218174652 +0700" channel="xr3ed-coffee">
+  <programme start="20261217155144 +0700" stop="20261218175144 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="rbtv-4541138">
-    <title lang="id">Liga Nusantara 2026/27 • Kickoff 15:30 WIB</title>
-    <title>Liga Nusantara 2026/27 • Kickoff 15:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Liga Nusantara 2026/27 (Sepak Bola)
-⚽ Pertandingan: persitara jakarta utara vs Pekanbaru FC
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
-  </programme>
-  <programme start="20261217153000 +0700" stop="20261217190000 +0700" channel="rbtv-4541139">
-    <title lang="id">Liga Nusantara 2026/27 • Kickoff 15:30 WIB</title>
-    <title>Liga Nusantara 2026/27 • Kickoff 15:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Liga Nusantara 2026/27 (Sepak Bola)
-⚽ Pertandingan: PERSIKOTA Kota Tangerang vs PESIK Kuningan
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/football.png" />
   </programme>
   <programme start="20261217190000 +0700" stop="20261217223000 +0700" channel="rbtv-4440416">
     <title lang="id">Asean Club Championship Shopee Cup • Kickoff 19:00 WIB</title>
@@ -314,6 +292,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80" />
+  </programme>
+  <programme start="20261218023000 +0700" stop="20261218060000 +0700" channel="rbtv-2304641">
+    <title lang="id">Club World Championship • Kickoff 18/12 02:30 WIB</title>
+    <title>Club World Championship • Kickoff 18/12 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Club World Championship (Voli)
+⚽ Pertandingan: Perugia vs Jakarta Bhayangkara
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 18/12 02:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Voli</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/e504e773cc6ef777381de0c47e5c8b45.png!w80" />
   </programme>
   <programme start="20261218153000 +0700" stop="20261218190000 +0700" channel="rbtv-4474811">
     <title lang="id">Liga 1 Indonesia • Kickoff 18/12 15:30 WIB</title>
@@ -380,6 +369,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/0cf592b401f347755712729a9001f154.png!w80" />
+  </programme>
+  <programme start="20261217170000 +0700" stop="20261217203000 +0700" channel="rbtv-4541058">
+    <title lang="id">Kejuaraan U-19 Vietnam • LIVE</title>
+    <title>Kejuaraan U-19 Vietnam • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Kejuaraan U-19 Vietnam (Sepak Bola)
+⚽ Pertandingan: Thể Công - Viettel U19 II vs Phu Dong Ninh Binh U19
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 17:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3f07dad61c0387923a4588b5c83c6c42.png!w80" />
   </programme>
   <programme start="20261217150000 +0700" stop="20261217183000 +0700" channel="rbtv-4537370">
     <title lang="id">Piala FA Thai • LIVE</title>
@@ -535,7 +535,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261217140000 +0700" stop="20261217211652 +0700" channel="rbtv-2307419">
+  <programme start="20261217140000 +0700" stop="20261217212144 +0700" channel="rbtv-2307419">
     <title lang="id">Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <title>Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara (Voli)
@@ -546,7 +546,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261217070000 +0700" stop="20261217211652 +0700" channel="rbtv-2307648">
+  <programme start="20261217070000 +0700" stop="20261217212144 +0700" channel="rbtv-2307648">
     <title lang="id">S2026 E131 College Football Playoff First Round Preview • LIVE</title>
     <title>S2026 E131 College Football Playoff First Round Preview • LIVE</title>
     <desc lang="id">🏆 Kompetisi: S2026 E131 College Football Playoff First Round Preview (Am.Football)
