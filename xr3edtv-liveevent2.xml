@@ -10,11 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="rbtv-2304641">
-    <display-name lang="id">🔴 Perugia vs Jakarta Bhayangkara</display-name>
-    <display-name>🔴 Perugia vs Jakarta Bhayangkara</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/e504e773cc6ef777381de0c47e5c8b45.png!w80" />
-  </channel>
   <channel id="rbtv-4474811">
     <display-name lang="id">⏳ 15:30 Persatuan Sepak Bola Indonesia Kediri vs Java United F.C.</display-name>
     <display-name>⏳ 15:30 Persatuan Sepak Bola Indonesia Kediri vs Java United F.C.</display-name>
@@ -205,11 +200,6 @@
     <display-name>🔴 Monza W vs Fenerbahce W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/3c2ce369da1ba8d7a17e38fa610b4c37.png!w80" />
   </channel>
-  <channel id="rbtv-2304394">
-    <display-name lang="id">🔴 Fenerbahce vs Maccabi Tel Aviv</display-name>
-    <display-name>🔴 Fenerbahce vs Maccabi Tel Aviv</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/b99c6c65b9f824ea0457ae5f4e04763b.png!w80" />
-  </channel>
   <channel id="rbtv-1981282">
     <display-name lang="id">🔴 World Snooker Tour-Snooker</display-name>
     <display-name>🔴 World Snooker Tour-Snooker</display-name>
@@ -290,7 +280,12 @@
     <display-name>⏳ 06:00 Moncton Wildcats vs Halifax Mooseheads</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/233a6e619dabfb4ebead565bb0f9f2d9.png!w80" />
   </channel>
-  <programme start="20261218020846 +0700" stop="20261219040846 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2304912">
+    <display-name lang="id">⏳ 06:30 Valdivia vs Colegio Los Leones</display-name>
+    <display-name>⏳ 06:30 Valdivia vs Colegio Los Leones</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/9b61e46d4c84c43ab811453b56892831.png!w80" />
+  </channel>
+  <programme start="20261218021230 +0700" stop="20261219041230 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -298,24 +293,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218020846 +0700" stop="20261219040846 +0700" channel="xr3ed-coffee">
+  <programme start="20261218021230 +0700" stop="20261219041230 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261218023000 +0700" stop="20261218060000 +0700" channel="rbtv-2304641">
-    <title lang="id">Club World Championship • LIVE</title>
-    <title>Club World Championship • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Club World Championship (Voli)
-⚽ Pertandingan: Perugia vs Jakarta Bhayangkara
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Voli</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/e504e773cc6ef777381de0c47e5c8b45.png!w80" />
   </programme>
   <programme start="20261218153000 +0700" stop="20261218190000 +0700" channel="rbtv-4474811">
     <title lang="id">Liga 1 Indonesia • Kickoff 15:30 WIB</title>
@@ -735,17 +719,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/3c2ce369da1ba8d7a17e38fa610b4c37.png!w80" />
   </programme>
-  <programme start="20261218020000 +0700" stop="20261218053000 +0700" channel="rbtv-2304394">
-    <title lang="id">Euroleague • LIVE</title>
-    <title>Euroleague • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Euroleague (Basket)
-⚽ Pertandingan: Fenerbahce vs Maccabi Tel Aviv
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 02:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/b99c6c65b9f824ea0457ae5f4e04763b.png!w80" />
-  </programme>
   <programme start="20261218020000 +0700" stop="20261218053000 +0700" channel="rbtv-1981282">
     <title lang="id">World Snooker Tour-Snooker • LIVE</title>
     <title>World Snooker Tour-Snooker • LIVE</title>
@@ -779,7 +752,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/5943244c39e7bc5f0cb9e916b1a7aec5.png!w80" />
   </programme>
-  <programme start="20261218003500 +0700" stop="20261218073846 +0700" channel="rbtv-2306210">
+  <programme start="20261218003500 +0700" stop="20261218074230 +0700" channel="rbtv-2306210">
     <title lang="id">Ciclismo HG Cross • LIVE</title>
     <title>Ciclismo HG Cross • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Ciclismo HG Cross (Balap Sepeda)
@@ -790,7 +763,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Balap Sepeda</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cycling.png" />
   </programme>
-  <programme start="20261218000000 +0700" stop="20261218073846 +0700" channel="rbtv-1981289">
+  <programme start="20261218000000 +0700" stop="20261218074230 +0700" channel="rbtv-1981289">
     <title lang="id">Horse Racing • LIVE</title>
     <title>Horse Racing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Horse Racing (Golf)
@@ -801,7 +774,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261217225500 +0700" stop="20261218073846 +0700" channel="rbtv-2306209">
+  <programme start="20261217225500 +0700" stop="20261218074230 +0700" channel="rbtv-2306209">
     <title lang="id">UCI Cyclocross on Eurosport • LIVE</title>
     <title>UCI Cyclocross on Eurosport • LIVE</title>
     <desc lang="id">🏆 Kompetisi: UCI Cyclocross on Eurosport (Balap Sepeda)
@@ -921,5 +894,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Hoki Es</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/233a6e619dabfb4ebead565bb0f9f2d9.png!w80" />
+  </programme>
+  <programme start="20261218063000 +0700" stop="20261218100000 +0700" channel="rbtv-2304912">
+    <title lang="id">LNB Chili • Kickoff 06:30 WIB</title>
+    <title>LNB Chili • Kickoff 06:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: LNB Chili (Basket)
+⚽ Pertandingan: Valdivia vs Colegio Los Leones
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 06:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Basket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/9b61e46d4c84c43ab811453b56892831.png!w80" />
   </programme>
 </tv>
