@@ -10,25 +10,10 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="kltra_c4f354ca-5abd-4f48-8e88-3287c51d8c53_s1">
-    <display-name lang="id">🔴 [S1] Cadiz vs Sporting Gijon</display-name>
-    <display-name>🔴 [S1] Cadiz vs Sporting Gijon</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/H1vdTrUUqJBeUW1HfbW0nQ_96x96.png" />
-  </channel>
-  <channel id="kltra_c4f354ca-5abd-4f48-8e88-3287c51d8c53_s2">
-    <display-name lang="id">🔴 [S2] Cadiz vs Sporting Gijon</display-name>
-    <display-name>🔴 [S2] Cadiz vs Sporting Gijon</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/H1vdTrUUqJBeUW1HfbW0nQ_96x96.png" />
-  </channel>
-  <channel id="kltra_c04446d8-2ff3-45f4-a0d7-d59826df037a_s1">
-    <display-name lang="id">🔴 [S1] FC Andorra vs Tenerife</display-name>
-    <display-name>🔴 [S1] FC Andorra vs Tenerife</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IxBOdVGywq_1EIS83YhVmg_48x48.png" />
-  </channel>
-  <channel id="kltra_c04446d8-2ff3-45f4-a0d7-d59826df037a_s2">
-    <display-name lang="id">🔴 [S2] FC Andorra vs Tenerife</display-name>
-    <display-name>🔴 [S2] FC Andorra vs Tenerife</display-name>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IxBOdVGywq_1EIS83YhVmg_48x48.png" />
+  <channel id="kltra_57e0547d-daa5-4e44-bfaf-6225619_s1">
+    <display-name lang="id">🔴 [S1] Real Madrid vs Valencia Basket</display-name>
+    <display-name>🔴 [S1] Real Madrid vs Valencia Basket</display-name>
+    <icon src="https://s.312977.com/data/7dd3b43f34c7a5914504f72e56fba688.png" />
   </channel>
   <channel id="kltra_109f60b9-be47-4aea-8f0d-6220717_s1">
     <display-name lang="id">🔴 [S1] UD Leiria vs FC Porto</display-name>
@@ -55,20 +40,10 @@
     <display-name>🔴 [S1] Nanterre 92 vs Le Mans</display-name>
     <icon src="https://s.312977.com/ee63501838c5cdbfc07d3c0d93861c59.png" />
   </channel>
-  <channel id="kltra_c45fd943-5381-4b98-81dd-6225562_s1">
-    <display-name lang="id">🔴 [S1] Hapoel Tel Aviv vs BC Zalgiris Kaunas</display-name>
-    <display-name>🔴 [S1] Hapoel Tel Aviv vs BC Zalgiris Kaunas</display-name>
-    <icon src="https://s.312977.com/data/ffe120a6d555fb8f2f55dcd2c2e5ae0.png" />
-  </channel>
   <channel id="kltra_liveevents_45125927_s1">
     <display-name lang="id">🔴 [S1] Al-Zohour vs Talaea El Gaish</display-name>
     <display-name>🔴 [S1] Al-Zohour vs Talaea El Gaish</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="kltra_57e0547d-daa5-4e44-bfaf-6225619_s1">
-    <display-name lang="id">⏳ 02:45 [S1] Real Madrid vs Valencia Basket</display-name>
-    <display-name>⏳ 02:45 [S1] Real Madrid vs Valencia Basket</display-name>
-    <icon src="https://s.312977.com/data/7dd3b43f34c7a5914504f72e56fba688.png" />
   </channel>
   <channel id="od_tsdb-2550666_s1">
     <display-name lang="id">⏳ 03:00 [S1] US Dax vs FC Grenoble</display-name>
@@ -285,7 +260,12 @@
     <display-name>⏳ 07:00 [S1] Hamilton Havoc vs San Jose Sea Lions</display-name>
     <icon src="https://damitv.st/img/cards/m/99e41b98f63814a7.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261218004219 +0700" stop="20261219024219 +0700" channel="xr3ed-telegram">
+  <channel id="od_tsdb-2635235_s1">
+    <display-name lang="id">⏳ 07:00 [S1] PDC Darts Paddy Power World Darts Championship Day 8</display-name>
+    <display-name>⏳ 07:00 [S1] PDC Darts Paddy Power World Darts Championship Day 8</display-name>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/oum3151764594048.jpg/preview" />
+  </channel>
+  <programme start="20261218004701 +0700" stop="20261219024701 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -293,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218004219 +0700" stop="20261219024219 +0700" channel="xr3ed-coffee">
+  <programme start="20261218004701 +0700" stop="20261219024701 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -301,49 +281,16 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </programme>
-  <programme start="20261218010000 +0700" stop="20261218043000 +0700" channel="kltra_c4f354ca-5abd-4f48-8e88-3287c51d8c53_s1">
-    <title lang="id">Copa del Rey • LIVE</title>
-    <title>Copa del Rey • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Copa del Rey
-⚔️ Pertandingan: Cadiz vs Sporting Gijon
+  <programme start="20261218024500 +0700" stop="20261218061500 +0700" channel="kltra_57e0547d-daa5-4e44-bfaf-6225619_s1">
+    <title lang="id">European Basketball Tourn • LIVE</title>
+    <title>European Basketball Tourn • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: European Basketball Tournament
+⚔️ Pertandingan: Real Madrid vs Valencia Basket
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
+⏰ Kickoff: 02:45 WIB
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/H1vdTrUUqJBeUW1HfbW0nQ_96x96.png" />
-  </programme>
-  <programme start="20261218010000 +0700" stop="20261218043000 +0700" channel="kltra_c4f354ca-5abd-4f48-8e88-3287c51d8c53_s2">
-    <title lang="id">Copa del Rey • LIVE</title>
-    <title>Copa del Rey • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Copa del Rey
-⚔️ Pertandingan: Cadiz vs Sporting Gijon
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/H1vdTrUUqJBeUW1HfbW0nQ_96x96.png" />
-  </programme>
-  <programme start="20261218010000 +0700" stop="20261218043000 +0700" channel="kltra_c04446d8-2ff3-45f4-a0d7-d59826df037a_s1">
-    <title lang="id">Copa del Rey • LIVE</title>
-    <title>Copa del Rey • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Copa del Rey
-⚔️ Pertandingan: FC Andorra vs Tenerife
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IxBOdVGywq_1EIS83YhVmg_48x48.png" />
-  </programme>
-  <programme start="20261218010000 +0700" stop="20261218043000 +0700" channel="kltra_c04446d8-2ff3-45f4-a0d7-d59826df037a_s2">
-    <title lang="id">Copa del Rey • LIVE</title>
-    <title>Copa del Rey • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Copa del Rey
-⚔️ Pertandingan: FC Andorra vs Tenerife
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Kltra - HD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IxBOdVGywq_1EIS83YhVmg_48x48.png" />
+    <icon src="https://s.312977.com/data/7dd3b43f34c7a5914504f72e56fba688.png" />
   </programme>
   <programme start="20261218020000 +0700" stop="20261218053000 +0700" channel="kltra_109f60b9-be47-4aea-8f0d-6220717_s1">
     <title lang="id">Portuguese Football Cup • LIVE</title>
@@ -400,17 +347,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/ee63501838c5cdbfc07d3c0d93861c59.png" />
   </programme>
-  <programme start="20261218010000 +0700" stop="20261218043000 +0700" channel="kltra_c45fd943-5381-4b98-81dd-6225562_s1">
-    <title lang="id">European Basketball Tourn • LIVE</title>
-    <title>European Basketball Tourn • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: European Basketball Tournament
-⚔️ Pertandingan: Hapoel Tel Aviv vs BC Zalgiris Kaunas
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/ffe120a6d555fb8f2f55dcd2c2e5ae0.png" />
-  </programme>
   <programme start="20261218005500 +0700" stop="20261218042500 +0700" channel="kltra_liveevents_45125927_s1">
     <title lang="id">Volleyball League • LIVE</title>
     <title>Volleyball League • LIVE</title>
@@ -421,17 +357,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261218024500 +0700" stop="20261218061500 +0700" channel="kltra_57e0547d-daa5-4e44-bfaf-6225619_s1">
-    <title lang="id">European Basketball Tourn • Kickoff 02:45 WIB</title>
-    <title>European Basketball Tourn • Kickoff 02:45 WIB</title>
-    <desc lang="id">🏆 Kompetisi: European Basketball Tournament
-⚔️ Pertandingan: Real Madrid vs Valencia Basket
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 02:45 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/7dd3b43f34c7a5914504f72e56fba688.png" />
   </programme>
   <programme start="20261218030000 +0700" stop="20261218063000 +0700" channel="od_tsdb-2550666_s1">
     <title lang="id">French Pro D2 • Kickoff 03:00 WIB</title>
@@ -905,5 +830,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/99e41b98f63814a7.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261218070000 +0700" stop="20261218103000 +0700" channel="od_tsdb-2635235_s1">
+    <title lang="id">PDC Darts • Kickoff 07:00 WIB</title>
+    <title>PDC Darts • Kickoff 07:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: PDC Darts
+⚔️ Pertandingan: PDC Darts Paddy Power World Darts Championship Day 8
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 07:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://r2.thesportsdb.com/images/media/event/thumb/oum3151764594048.jpg/preview" />
   </programme>
 </tv>
