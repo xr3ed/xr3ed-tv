@@ -10,11 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="rbtv-4440416">
-    <display-name lang="id">🔴 Persib Bandung vs Johor Darul Ta'zim</display-name>
-    <display-name>🔴 Persib Bandung vs Johor Darul Ta'zim</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/b2004093bf25a5a8d1768970d6e49d71.png!w80" />
-  </channel>
   <channel id="rbtv-4474819">
     <display-name lang="id">🔴 Dewa United FC vs Isenmulang Kalteng</display-name>
     <display-name>🔴 Dewa United FC vs Isenmulang Kalteng</display-name>
@@ -39,6 +34,11 @@
     <display-name lang="id">⏳ 18/12 15:30 Cilegon United vs Persis Solo</display-name>
     <display-name>⏳ 18/12 15:30 Cilegon United vs Persis Solo</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2eb5db8b5b2ae29e26ad2b4fc567a43d.png!w80" />
+  </channel>
+  <channel id="rbtv-4497444">
+    <display-name lang="id">🔴 Cong An Nhan Dan vs Hai Phong</display-name>
+    <display-name>🔴 Cong An Nhan Dan vs Hai Phong</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png!w80" />
   </channel>
   <channel id="rbtv-4440419">
     <display-name lang="id">🔴 Svay Rieng vs Lion City</display-name>
@@ -160,11 +160,6 @@
     <display-name>🔴 The Joel Klatt Show: A College Football Podcast</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/american_football.png" />
   </channel>
-  <channel id="rbtv-4497444">
-    <display-name lang="id">⏳ 19:15 Cong An Nhan Dan vs Hai Phong</display-name>
-    <display-name>⏳ 19:15 Cong An Nhan Dan vs Hai Phong</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png!w80" />
-  </channel>
   <channel id="rbtv-1981301">
     <display-name lang="id">⏳ 19:20 Eslalon gigante paralelo</display-name>
     <display-name>⏳ 19:20 Eslalon gigante paralelo</display-name>
@@ -280,7 +275,7 @@
     <display-name>⏳ 22:10 Seeb vs Oman FC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/99436fc30d359790afbd11fe602a5a45.png!w80" />
   </channel>
-  <programme start="20261217171154 +0700" stop="20261218191154 +0700" channel="xr3ed-telegram">
+  <programme start="20261217171652 +0700" stop="20261218191652 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,24 +283,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261217171154 +0700" stop="20261218191154 +0700" channel="xr3ed-coffee">
+  <programme start="20261217171652 +0700" stop="20261218191652 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261217190000 +0700" stop="20261217223000 +0700" channel="rbtv-4440416">
-    <title lang="id">Asean Club Championship Shopee Cup • LIVE</title>
-    <title>Asean Club Championship Shopee Cup • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Asean Club Championship Shopee Cup (Sepak Bola)
-⚽ Pertandingan: Persib Bandung vs Johor Darul Ta'zim
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 19:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/b2004093bf25a5a8d1768970d6e49d71.png!w80" />
   </programme>
   <programme start="20261217190000 +0700" stop="20261217223000 +0700" channel="rbtv-4474819">
     <title lang="id">Liga 1 Indonesia • LIVE</title>
@@ -361,6 +345,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2eb5db8b5b2ae29e26ad2b4fc567a43d.png!w80" />
+  </programme>
+  <programme start="20261217191500 +0700" stop="20261217224500 +0700" channel="rbtv-4497444">
+    <title lang="id">V.League 1 • LIVE</title>
+    <title>V.League 1 • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: V.League 1 (Sepak Bola)
+⚽ Pertandingan: Cong An Nhan Dan vs Hai Phong
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 19:15 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png!w80" />
   </programme>
   <programme start="20261217190000 +0700" stop="20261217223000 +0700" channel="rbtv-4440419">
     <title lang="id">Asean Club Championship Shopee Cup • LIVE</title>
@@ -604,7 +599,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261217150000 +0700" stop="20261217224154 +0700" channel="rbtv-2303734">
+  <programme start="20261217150000 +0700" stop="20261217224652 +0700" channel="rbtv-2303734">
     <title lang="id">Test Series South Africa vs England • LIVE</title>
     <title>Test Series South Africa vs England • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Test Series South Africa vs England (Kriket)
@@ -615,7 +610,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80" />
   </programme>
-  <programme start="20261217070000 +0700" stop="20261217224154 +0700" channel="rbtv-2307648">
+  <programme start="20261217070000 +0700" stop="20261217224652 +0700" channel="rbtv-2307648">
     <title lang="id">S2026 E131 College Football Playoff First Round Preview • LIVE</title>
     <title>S2026 E131 College Football Playoff First Round Preview • LIVE</title>
     <desc lang="id">🏆 Kompetisi: S2026 E131 College Football Playoff First Round Preview (Am.Football)
@@ -625,17 +620,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Am.Football</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/american_football.png" />
-  </programme>
-  <programme start="20261217191500 +0700" stop="20261217224500 +0700" channel="rbtv-4497444">
-    <title lang="id">V.League 1 • Kickoff 19:15 WIB</title>
-    <title>V.League 1 • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: V.League 1 (Sepak Bola)
-⚽ Pertandingan: Cong An Nhan Dan vs Hai Phong
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png!w80" />
   </programme>
   <programme start="20261217192000 +0700" stop="20261217225000 +0700" channel="rbtv-1981301">
     <title lang="id">Snowboard Copa del mundo de snowboard • Kickoff 19:20 WIB</title>
