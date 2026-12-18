@@ -35,6 +35,16 @@
     <display-name>🔴 [S1] Brothers Union vs Bashundhara Kings</display-name>
     <icon src="https://s.312977.com/data/d5319914428f1db7ac9b6247c7afb138.png" />
   </channel>
+  <channel id="kltra_248a845a-7df9-4f73-8a2b-6228526_s1">
+    <display-name lang="id">🔴 [S1] Johor Darul Takzim FC vs Sabah FA</display-name>
+    <display-name>🔴 [S1] Johor Darul Takzim FC vs Sabah FA</display-name>
+    <icon src="https://s.312977.com/e376a2f717e9eefba29b78eb41272a.png" />
+  </channel>
+  <channel id="kltra_liveevents_45136796_s1">
+    <display-name lang="id">🔴 [S1] Jakub Pilch vs Radomir Revay</display-name>
+    <display-name>🔴 [S1] Jakub Pilch vs Radomir Revay</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_0c42e744-fa65-4097-8f1c-6228340_s1">
     <display-name lang="id">🔴 [S1] Lam Dong vs Thai Nguyen</display-name>
     <display-name>🔴 [S1] Lam Dong vs Thai Nguyen</display-name>
@@ -44,21 +54,6 @@
     <display-name lang="id">🔴 [S1] Bendigo Spirit (W) vs Sydney Flames (W)</display-name>
     <display-name>🔴 [S1] Bendigo Spirit (W) vs Sydney Flames (W)</display-name>
     <icon src="https://s.312977.com/data/72e402929c89b3299fe13dafd86f536c.png" />
-  </channel>
-  <channel id="od_espn-401875330_s1">
-    <display-name lang="id">⏳ 13:30 [S1] New Zealand Breakers vs Tasmania JackJumpers</display-name>
-    <display-name>⏳ 13:30 [S1] New Zealand Breakers vs Tasmania JackJumpers</display-name>
-    <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </channel>
-  <channel id="od_espn-401875330_s2">
-    <display-name lang="id">⏳ 13:30 [S2] New Zealand Breakers vs Tasmania JackJumpers</display-name>
-    <display-name>⏳ 13:30 [S2] New Zealand Breakers vs Tasmania JackJumpers</display-name>
-    <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </channel>
-  <channel id="kltra_248a845a-7df9-4f73-8a2b-6228526_s1">
-    <display-name lang="id">⏳ 16:30 [S1] Johor Darul Takzim FC vs Sabah FA</display-name>
-    <display-name>⏳ 16:30 [S1] Johor Darul Takzim FC vs Sabah FA</display-name>
-    <icon src="https://s.312977.com/e376a2f717e9eefba29b78eb41272a.png" />
   </channel>
   <channel id="od_tsdb-2633089_s1">
     <display-name lang="id">⏳ 19:00 [S1] World Snooker BetVictor Scottish Open, Quarterfinals</display-name>
@@ -203,7 +198,12 @@
     <display-name>⏳ 19/12 01:00 [S1] CFR Cluj vs Corvinul Hunedoara</display-name>
     <icon src="https://damitv.st/img/cards/m/01d12db627b3d73c.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261218142951 +0700" stop="20261219162951 +0700" channel="xr3ed-telegram">
+  <channel id="od_tsdb-2550665_s1">
+    <display-name lang="id">⏳ 19/12 01:00 [S1] Nevers vs Provence</display-name>
+    <display-name>⏳ 19/12 01:00 [S1] Nevers vs Provence</display-name>
+    <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
+  </channel>
+  <programme start="20261218143320 +0700" stop="20261219163320 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -211,7 +211,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218142951 +0700" stop="20261219162951 +0700" channel="xr3ed-coffee">
+  <programme start="20261218143320 +0700" stop="20261219163320 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -274,6 +274,28 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/d5319914428f1db7ac9b6247c7afb138.png" />
   </programme>
+  <programme start="20261218163000 +0700" stop="20261218200000 +0700" channel="kltra_248a845a-7df9-4f73-8a2b-6228526_s1">
+    <title lang="id">Malaysia Super League • LIVE</title>
+    <title>Malaysia Super League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Malaysia Super League
+⚔️ Pertandingan: Johor Darul Takzim FC vs Sabah FA
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:30 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/e376a2f717e9eefba29b78eb41272a.png" />
+  </programme>
+  <programme start="20261218163000 +0700" stop="20261218200000 +0700" channel="kltra_liveevents_45136796_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Jakub Pilch vs Radomir Revay
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
   <programme start="20261218153000 +0700" stop="20261218190000 +0700" channel="kltra_0c42e744-fa65-4097-8f1c-6228340_s1">
     <title lang="id">National First Division Football Tourn • LIVE</title>
     <title>National First Division Football Tourn • LIVE</title>
@@ -295,39 +317,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/72e402929c89b3299fe13dafd86f536c.png" />
-  </programme>
-  <programme start="20261218133000 +0700" stop="20261218170000 +0700" channel="od_espn-401875330_s1">
-    <title lang="id">National Basketball League • Kickoff 13:30 WIB</title>
-    <title>National Basketball League • Kickoff 13:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
-⚔️ Pertandingan: New Zealand Breakers vs Tasmania JackJumpers
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 13:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </programme>
-  <programme start="20261218133000 +0700" stop="20261218170000 +0700" channel="od_espn-401875330_s2">
-    <title lang="id">National Basketball League • Kickoff 13:30 WIB</title>
-    <title>National Basketball League • Kickoff 13:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Basketball League
-⚔️ Pertandingan: New Zealand Breakers vs Tasmania JackJumpers
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 13:30 WIB
-📡 Jalur: [S2] - Server 2 (SD | ESPN EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </programme>
-  <programme start="20261218163000 +0700" stop="20261218200000 +0700" channel="kltra_248a845a-7df9-4f73-8a2b-6228526_s1">
-    <title lang="id">Malaysia Super League • Kickoff 16:30 WIB</title>
-    <title>Malaysia Super League • Kickoff 16:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Malaysia Super League
-⚔️ Pertandingan: Johor Darul Takzim FC vs Sabah FA
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 16:30 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/e376a2f717e9eefba29b78eb41272a.png" />
   </programme>
   <programme start="20261218190000 +0700" stop="20261218223000 +0700" channel="od_tsdb-2633089_s1">
     <title lang="id">World Snooker • Kickoff 19:00 WIB</title>
@@ -645,5 +634,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/01d12db627b3d73c.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_tsdb-2550665_s1">
+    <title lang="id">French Pro D2 • Kickoff 01:00 WIB</title>
+    <title>French Pro D2 • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: French Pro D2
+⚔️ Pertandingan: Nevers vs Provence
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
   </programme>
 </tv>
