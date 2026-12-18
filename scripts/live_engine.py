@@ -68,7 +68,19 @@ ONDEMAND_API = clean_env(os.environ.get('XR3EDTV_ONDEMAND_API', ''))
 ONDEMAND_EXTRACT = clean_env(os.environ.get('XR3EDTV_ONDEMAND_EXTRACT', ''))
 ONDEMAND_REFERER = clean_env(os.environ.get('XR3EDTV_ONDEMAND_REFERER', ''))
 DEFAULT_REFERER = clean_env(os.environ.get('XR3EDTV_REFERER', ''))
-WORKER_BASE = clean_env(os.environ.get('WORKER_BASE_URL', '')).rstrip('/')
+_WORKER_RAW = clean_env(os.environ.get('WORKER_BASE_URLS', '') or os.environ.get('WORKER_BASE_URL', ''))
+WORKER_BASES = [u.strip().rstrip('/') for u in _WORKER_RAW.replace(';', ',').replace('\n', ',').split(',') if u.strip()]
+WORKER_BASE = WORKER_BASES[0] if WORKER_BASES else ''
+_worker_rr_idx = 0
+
+def next_worker_base() -> str:
+    global _worker_rr_idx
+    if not WORKER_BASES:
+        return ''
+    chosen = WORKER_BASES[_worker_rr_idx % len(WORKER_BASES)]
+    _worker_rr_idx += 1
+    return chosen
+
 WORKER_AUTH_KEY = clean_env(os.environ.get('WORKER_AUTH_KEY', ''))
 
 LIVEEVENT_SRC_URL = clean_env(os.environ.get('LIVEEVENT_SRC_URL', '')).rstrip('/')
@@ -613,10 +625,10 @@ def fetch_ondemand_matches() -> list:
         # Build servers (Empty referer: TikTok CDN / Worker blocks damitv.st with 403 Forbidden)
         servers = []
         seen_urls = set()
-        if WORKER_BASE and WORKER_AUTH_KEY:
+        if WORKER_BASES and WORKER_AUTH_KEY:
             # Server 1 HD
             enc_primary = encrypt_match_id(mid, WORKER_AUTH_KEY)
-            p_url = f"{WORKER_BASE}/live/{enc_primary}.m3u8"
+            p_url = f"{next_worker_base()}/live/{enc_primary}.m3u8"
             servers.append({'name': 'Server 1 (Worker HLS)', 'url': p_url, 'referer': '', 'source': 'ondemand'})
             seen_urls.add(p_url)
 
@@ -627,7 +639,7 @@ def fetch_ondemand_matches() -> list:
                 sub_loc = (sub.get('locale') or '').upper()
                 if sub_id:
                     enc_sub = encrypt_match_id(sub_id, WORKER_AUTH_KEY)
-                    s_url = f"{WORKER_BASE}/live/{enc_sub}.m3u8"
+                    s_url = f"{next_worker_base()}/live/{enc_sub}.m3u8"
                     if s_url not in seen_urls:
                         seen_urls.add(s_url)
                         label = f"Server {len(servers) + 1} ({sub_name} {sub_loc})".strip()
@@ -639,7 +651,7 @@ def fetch_ondemand_matches() -> list:
                 tv_name = tv.get('name') or 'TV Channel'
                 if tv_id and tv_id.isdigit():
                     enc_tv = encrypt_match_id(tv_id, WORKER_AUTH_KEY)
-                    t_url = f"{WORKER_BASE}/live/{enc_tv}.m3u8"
+                    t_url = f"{next_worker_base()}/live/{enc_tv}.m3u8"
                     if t_url not in seen_urls:
                         seen_urls.add(t_url)
                         label = f"Server {len(servers) + 1} ({tv_name})"
@@ -1374,7 +1386,7 @@ def probe_single_stream(target: tuple) -> tuple:
 def is_worker_stream(url: str) -> bool:
     if not url:
         return False
-    return (WORKER_BASE and url.startswith(WORKER_BASE)) or 'xr3ed-edge.workers.dev' in url
+    return any(url.startswith(wb) for wb in WORKER_BASES) or 'stream-cdn-box' in url or 'xr3ed-edge.workers.dev' in url
 
 def filter_and_rank_servers(matches_list: list, linear_channels: list, max_servers: int = MAX_SERVERS_PER_MATCH) -> tuple:
     probe_targets = []

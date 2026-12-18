@@ -57,7 +57,10 @@ RBTV_PATH_LIVE = clean_env(os.environ.get('RBTV_PATH_LIVE', ''))
 RBTV_PATH_DETAIL = clean_env(os.environ.get('RBTV_PATH_DETAIL', ''))
 RBTV_USER_AGENT = clean_env(os.environ.get('RBTV_USER_AGENT', ''))
 RBTV_STREAM_REFERER = clean_env(os.environ.get('RBTV_STREAM_REFERER', ''))
-RBTV_POSTER_URL = clean_env(os.environ.get('RBTV_POSTER_URL', ''))
+import hashlib
+import urllib.parse
+RBTV_POSTER_URL = clean_env(os.environ.get('RBTV_POSTER_URLS', '') or os.environ.get('RBTV_POSTER_URL', ''))
+RBTV_POSTER_URLS = [u.strip().rstrip('/') for u in RBTV_POSTER_URL.replace(';', ',').replace('\n', ',').split(',') if u.strip()]
 RBTV_RESOLVER_RAW = clean_env(os.environ.get('RBTV_RESOLVER_URL', ''))
 RBTV_RESOLVER_URLS = [u.strip().rstrip('/') for u in RBTV_RESOLVER_RAW.split(',') if u.strip()]
 RBTV_RESOLVER_URL = RBTV_RESOLVER_URLS[0] if RBTV_RESOLVER_URLS else ''
@@ -511,6 +514,16 @@ def select_match_poster(m: dict, api_host: str, main_url: str) -> str:
     # 3. Fallback sesuai jenis olahraga
     return get_sport_fallback_url(m.get('sport', 0))
 
+def pick_consistent_poster_base(base_url: str, qs: str) -> str:
+    urls = [u.strip().rstrip('/') for u in base_url.replace(';', ',').replace('\n', ',').split(',') if u.strip()]
+    if not urls:
+        return ""
+    if len(urls) == 1:
+        return urls[0]
+    digest = hashlib.sha256(qs.encode('utf-8')).digest()
+    idx = int.from_bytes(digest[:4], 'big') % len(urls)
+    return urls[idx]
+
 def build_poster_url(base_url: str, sport: str, league: str, home: str, away: str,
                      time_str: str, countdown: str, phase: str, is_live: bool,
                      is_indo: bool, is_solo: bool) -> str:
@@ -527,8 +540,9 @@ def build_poster_url(base_url: str, sport: str, league: str, home: str, away: st
     if is_indo: params.append(('indo', '1'))
     if is_solo: params.append(('solo', '1'))
     qs = urllib.parse.urlencode(params)
-    sep = '&' if '?' in base_url else '?'
-    return f"{base_url}{sep}{qs}"
+    chosen = pick_consistent_poster_base(base_url, qs)
+    sep = '&' if '?' in chosen else '?'
+    return f"{chosen}{sep}{qs}"
 
 def fetch_url(url: str, headers: dict = None, timeout: int = 15) -> bytes:
     h = {'User-Agent': RBTV_USER_AGENT or 'Mozilla/5.0'}

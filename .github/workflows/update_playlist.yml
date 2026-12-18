@@ -56,6 +56,7 @@ jobs:
           XR3EDTV_OUTPUT: 'xr3dtv.m3u8'
           WORKER_AUTH_KEY: ${{ secrets.WORKER_AUTH_KEY }}
           WORKER_BASE_URL: ${{ secrets.WORKER_BASE_URL }}
+          WORKER_BASE_URLS: ${{ secrets.WORKER_BASE_URLS }}
           NASIONAL_SOURCE_URL: ${{ secrets.NASIONAL_SOURCE_URL }}
           NASIONAL_OUTPUT: 'nasional.m3u'
           LIVEEVENT_SRC_URL: ${{ secrets.LIVEEVENT_SRC_URL }}
@@ -81,6 +82,7 @@ jobs:
           RBTV_USER_AGENT: ${{ secrets.RBTV_USER_AGENT }}
           RBTV_STREAM_REFERER: ${{ secrets.RBTV_STREAM_REFERER }}
           RBTV_POSTER_URL: ${{ secrets.RBTV_POSTER_URL }}
+          RBTV_POSTER_URLS: ${{ secrets.RBTV_POSTER_URLS }}
           RBTV_RESOLVER_URL: ${{ secrets.RBTV_RESOLVER_URL }}
           RBTV_RESOLVER_WEIGHTS: '1,1,3,3,3,3,3,3,3,3'
           WORKER_AUTH_KEY: ${{ secrets.WORKER_AUTH_KEY }}
