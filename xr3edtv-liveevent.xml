@@ -40,6 +40,11 @@
     <display-name>🔴 [S1] IBK W vs Hyundai E&amp;C Hillstate W</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/thumb/d/de/Hwaseong_IBK_Altos.svg/330px-Hwaseong_IBK_Altos.svg.png" />
   </channel>
+  <channel id="kltra_34ce1869-8040-437f-bb41-6002234_s1">
+    <display-name lang="id">🔴 [S1] Viettel FC vs Hoang Anh Gia Lai</display-name>
+    <display-name>🔴 [S1] Viettel FC vs Hoang Anh Gia Lai</display-name>
+    <icon src="https://s.312977.com/data/a0368ba0dbf096113650f564125b4714.png" />
+  </channel>
   <channel id="kltra_cd9c3081-d78e-45ae-a33d-6029746_s1">
     <display-name lang="id">🔴 [S1] Xinjiang Flying Tigers vs Ningbo Rockets</display-name>
     <display-name>🔴 [S1] Xinjiang Flying Tigers vs Ningbo Rockets</display-name>
@@ -109,11 +114,6 @@
     <display-name lang="id">🔴 [S1] Seahorses Mikawa vs Shimane Susanoo Magic</display-name>
     <display-name>🔴 [S1] Seahorses Mikawa vs Shimane Susanoo Magic</display-name>
     <icon src="https://s.312977.com/data/f447a2739536a3c04d28c2461b44ddb6.png" />
-  </channel>
-  <channel id="kltra_34ce1869-8040-437f-bb41-6002234_s1">
-    <display-name lang="id">⏳ 19:15 [S1] Viettel FC vs Hoang Anh Gia Lai</display-name>
-    <display-name>⏳ 19:15 [S1] Viettel FC vs Hoang Anh Gia Lai</display-name>
-    <icon src="https://s.312977.com/data/a0368ba0dbf096113650f564125b4714.png" />
   </channel>
   <channel id="od_tsdb-2493859_s1">
     <display-name lang="id">⏳ 20:00 [S1] Hapoel Akko vs Kafr Qasim</display-name>
@@ -259,7 +259,12 @@
     <display-name>⏳ 19/12 01:00 [S1] Nevers vs Provence</display-name>
     <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261218171353 +0700" stop="20261219191353 +0700" channel="xr3ed-telegram">
+  <channel id="od_tsdb-2622917_s1">
+    <display-name lang="id">⏳ 19/12 01:00 [S1] BM Granollers vs BM Torrelavega</display-name>
+    <display-name>⏳ 19/12 01:00 [S1] BM Granollers vs BM Torrelavega</display-name>
+    <icon src="https://damitv.st/img/cards/m/9ea9a7813533f730.jpg?v=3nf.t4l" />
+  </channel>
+  <programme start="20261218171909 +0700" stop="20261219191909 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -267,7 +272,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218171353 +0700" stop="20261219191353 +0700" channel="xr3ed-coffee">
+  <programme start="20261218171909 +0700" stop="20261219191909 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -340,6 +345,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://upload.wikimedia.org/wikipedia/id/thumb/d/de/Hwaseong_IBK_Altos.svg/330px-Hwaseong_IBK_Altos.svg.png" />
+  </programme>
+  <programme start="20261218191500 +0700" stop="20261218224500 +0700" channel="kltra_34ce1869-8040-437f-bb41-6002234_s1">
+    <title lang="id">Vietnam National Football Champ • LIVE</title>
+    <title>Vietnam National Football Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Vietnam National Football Championship
+⚔️ Pertandingan: Viettel FC vs Hoang Anh Gia Lai
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 19:15 WIB
+📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/a0368ba0dbf096113650f564125b4714.png" />
   </programme>
   <programme start="20261218190000 +0700" stop="20261218223000 +0700" channel="kltra_cd9c3081-d78e-45ae-a33d-6029746_s1">
     <title lang="id">Chinese men's professional basketball Tourn • LIVE</title>
@@ -494,17 +510,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/f447a2739536a3c04d28c2461b44ddb6.png" />
-  </programme>
-  <programme start="20261218191500 +0700" stop="20261218224500 +0700" channel="kltra_34ce1869-8040-437f-bb41-6002234_s1">
-    <title lang="id">Vietnam National Football Champ • Kickoff 19:15 WIB</title>
-    <title>Vietnam National Football Champ • Kickoff 19:15 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Vietnam National Football Championship
-⚔️ Pertandingan: Viettel FC vs Hoang Anh Gia Lai
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:15 WIB
-📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://s.312977.com/data/a0368ba0dbf096113650f564125b4714.png" />
   </programme>
   <programme start="20261218200000 +0700" stop="20261218233000 +0700" channel="od_tsdb-2493859_s1">
     <title lang="id">Israeli Liga Leumit • Kickoff 20:00 WIB</title>
@@ -823,5 +828,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_tsdb-2622917_s1">
+    <title lang="id">Spanish Liga ASOBAL • Kickoff 01:00 WIB</title>
+    <title>Spanish Liga ASOBAL • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Spanish Liga ASOBAL
+⚔️ Pertandingan: BM Granollers vs BM Torrelavega
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/9ea9a7813533f730.jpg?v=3nf.t4l" />
   </programme>
 </tv>
