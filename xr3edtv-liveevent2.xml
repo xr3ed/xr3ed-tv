@@ -60,6 +60,11 @@
     <display-name>🔴 Johor Darul Ta'zim vs Sabah</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80" />
   </channel>
+  <channel id="rbtv-1981291">
+    <display-name lang="id">🔴 King's Cup Races: Friday</display-name>
+    <display-name>🔴 King's Cup Races: Friday</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </channel>
   <channel id="rbtv-2307662">
     <display-name lang="id">🔴 Rajadamnern Knockout (18 December 2026)</display-name>
     <display-name>🔴 Rajadamnern Knockout (18 December 2026)</display-name>
@@ -145,11 +150,6 @@
     <display-name>🔴 Putra: Satria VC Mojokerto vs Squad 180</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </channel>
-  <channel id="rbtv-2304438">
-    <display-name lang="id">🔴 Toyama vs Nagasaki verka</display-name>
-    <display-name>🔴 Toyama vs Nagasaki verka</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/59e4cef4d8fefff596b7e767878416c6.png!w80" />
-  </channel>
   <channel id="rbtv-2304646">
     <display-name lang="id">🔴 Gunma Bank Green Wings W vs Himeji Victorina W</display-name>
     <display-name>🔴 Gunma Bank Green Wings W vs Himeji Victorina W</display-name>
@@ -174,11 +174,6 @@
     <display-name lang="id">🔴 South Africa A vs England Lions</display-name>
     <display-name>🔴 South Africa A vs England Lions</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/0871685268e53cc6faa437ff4bedd82f.png!w80" />
-  </channel>
-  <channel id="rbtv-1981291">
-    <display-name lang="id">⏳ 19:25 King's Cup Races: Friday</display-name>
-    <display-name>⏳ 19:25 King's Cup Races: Friday</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
   <channel id="rbtv-1981295">
     <display-name lang="id">⏳ 19:30 World Darts Championship vs Day 8 Session 1</display-name>
@@ -255,7 +250,17 @@
     <display-name>⏳ 21:30 Bel Air FC vs Foresters FC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/35c3bfe38e19b210d0c0c1f3d750b04b.png!w80" />
   </channel>
-  <programme start="20261218171913 +0700" stop="20261219191913 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2308242">
+    <display-name lang="id">⏳ 21:30 Gulf Giants vs Dubai Capitals</display-name>
+    <display-name>⏳ 21:30 Gulf Giants vs Dubai Capitals</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/c459f8529ad1ee162fb4df2dc87c974e.png!w80" />
+  </channel>
+  <channel id="rbtv-4455374">
+    <display-name lang="id">⏳ 21:45 Al-Taawon vs Al Faisaly</display-name>
+    <display-name>⏳ 21:45 Al-Taawon vs Al Faisaly</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/440da1fad5d16ada9a9742bf5d14c98e.png!w80" />
+  </channel>
+  <programme start="20261218172400 +0700" stop="20261219192400 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -263,7 +268,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218171913 +0700" stop="20261219191913 +0700" channel="xr3ed-coffee">
+  <programme start="20261218172400 +0700" stop="20261219192400 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -380,6 +385,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80" />
+  </programme>
+  <programme start="20261218185400 +0700" stop="20261218225500 +0700" channel="rbtv-1981291">
+    <title lang="id">Riyadh Season Horse Racing • LIVE</title>
+    <title>Riyadh Season Horse Racing • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Riyadh Season Horse Racing (Golf)
+⚽ Pertandingan: King's Cup Races: Friday
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 19:25 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Golf</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
   <programme start="20261218191000 +0700" stop="20261218224000 +0700" channel="rbtv-2307662">
     <title lang="id">Rajadamnern Knockout (18 December 2026) • LIVE</title>
@@ -568,17 +584,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261218170500 +0700" stop="20261218203500 +0700" channel="rbtv-2304438">
-    <title lang="id">B.League • LIVE</title>
-    <title>B.League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: B.League (Basket)
-⚽ Pertandingan: Toyama vs Nagasaki verka
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 17:05 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/59e4cef4d8fefff596b7e767878416c6.png!w80" />
-  </programme>
   <programme start="20261218163500 +0700" stop="20261218200500 +0700" channel="rbtv-2304646">
     <title lang="id">SV.League Women • LIVE</title>
     <title>SV.League Women • LIVE</title>
@@ -612,7 +617,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Tenis</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/tennis.png" />
   </programme>
-  <programme start="20261218155000 +0700" stop="20261218192000 +0700" channel="rbtv-2307443">
+  <programme start="20261218155000 +0700" stop="20261218225400 +0700" channel="rbtv-2307443">
     <title lang="id">Chit Muang Non Tournament 2026 Ep.46 • LIVE</title>
     <title>Chit Muang Non Tournament 2026 Ep.46 • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Chit Muang Non Tournament 2026 Ep.46 (Fighting)
@@ -623,7 +628,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261218150000 +0700" stop="20261218224913 +0700" channel="rbtv-2304521">
+  <programme start="20261218150000 +0700" stop="20261218225400 +0700" channel="rbtv-2304521">
     <title lang="id">First Class Series South Africa A vs England Lions • LIVE</title>
     <title>First Class Series South Africa A vs England Lions • LIVE</title>
     <desc lang="id">🏆 Kompetisi: First Class Series South Africa A vs England Lions (Kriket)
@@ -633,17 +638,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Kriket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/0871685268e53cc6faa437ff4bedd82f.png!w80" />
-  </programme>
-  <programme start="20261218192500 +0700" stop="20261218225500 +0700" channel="rbtv-1981291">
-    <title lang="id">Riyadh Season Horse Racing • Kickoff 19:25 WIB</title>
-    <title>Riyadh Season Horse Racing • Kickoff 19:25 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Riyadh Season Horse Racing (Golf)
-⚽ Pertandingan: King's Cup Races: Friday
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 19:25 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Golf</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
   <programme start="20261218193000 +0700" stop="20261218230000 +0700" channel="rbtv-1981295">
     <title lang="id">Paddy Power World Darts Championship • Kickoff 19:30 WIB</title>
@@ -809,5 +803,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/35c3bfe38e19b210d0c0c1f3d750b04b.png!w80" />
+  </programme>
+  <programme start="20261218213000 +0700" stop="20261219010000 +0700" channel="rbtv-2308242">
+    <title lang="id">International League T20 • Kickoff 21:30 WIB</title>
+    <title>International League T20 • Kickoff 21:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: International League T20 (Kriket)
+⚽ Pertandingan: Gulf Giants vs Dubai Capitals
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Kriket</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/c459f8529ad1ee162fb4df2dc87c974e.png!w80" />
+  </programme>
+  <programme start="20261218214500 +0700" stop="20261219011500 +0700" channel="rbtv-4455374">
+    <title lang="id">Liga Profesional Saudi • Kickoff 21:45 WIB</title>
+    <title>Liga Profesional Saudi • Kickoff 21:45 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Profesional Saudi (Sepak Bola)
+⚽ Pertandingan: Al-Taawon vs Al Faisaly
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:45 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/440da1fad5d16ada9a9742bf5d14c98e.png!w80" />
   </programme>
 </tv>
