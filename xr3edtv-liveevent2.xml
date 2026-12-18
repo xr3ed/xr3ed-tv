@@ -105,16 +105,6 @@
     <display-name>🔴 New Jersey Devils vs Toronto Maple Leafs</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/c3da51d33741ddfd2cbca2b36b18a1fc.png!w80" />
   </channel>
-  <channel id="rbtv-2304408">
-    <display-name lang="id">🔴 Indiana Pacers vs Portland Trail Blazers</display-name>
-    <display-name>🔴 Indiana Pacers vs Portland Trail Blazers</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
-  </channel>
-  <channel id="rbtv-2304573">
-    <display-name lang="id">🔴 Boston Bruins vs St. Louis Blues</display-name>
-    <display-name>🔴 Boston Bruins vs St. Louis Blues</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/2870dfc56e0ad0a189016930d11c993e.png!w80" />
-  </channel>
   <channel id="rbtv-2304574">
     <display-name lang="id">🔴 Tampa Bay Lightning vs Calgary Flames</display-name>
     <display-name>🔴 Tampa Bay Lightning vs Calgary Flames</display-name>
@@ -265,7 +255,12 @@
     <display-name>⏳ 16:15 FIS Alpine Ski World Cup-Alpine skiing</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <programme start="20261218073147 +0700" stop="20261219093147 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-4455119">
+    <display-name lang="id">⏳ 16:30 Johor Darul Ta'zim vs Sabah</display-name>
+    <display-name>⏳ 16:30 Johor Darul Ta'zim vs Sabah</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80" />
+  </channel>
+  <programme start="20261218073641 +0700" stop="20261219093641 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -273,7 +268,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218073147 +0700" stop="20261219093147 +0700" channel="xr3ed-coffee">
+  <programme start="20261218073641 +0700" stop="20261219093641 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -490,28 +485,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Hoki Es</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/c3da51d33741ddfd2cbca2b36b18a1fc.png!w80" />
   </programme>
-  <programme start="20261218070000 +0700" stop="20261218103000 +0700" channel="rbtv-2304408">
-    <title lang="id">NBA • LIVE</title>
-    <title>NBA • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: NBA (Basket)
-⚽ Pertandingan: Indiana Pacers vs Portland Trail Blazers
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 07:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Basket</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80" />
-  </programme>
-  <programme start="20261218070000 +0700" stop="20261218103000 +0700" channel="rbtv-2304573">
-    <title lang="id">National Hockey League • LIVE</title>
-    <title>National Hockey League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: National Hockey League (Hoki Es)
-⚽ Pertandingan: Boston Bruins vs St. Louis Blues
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 07:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Hoki Es</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/2870dfc56e0ad0a189016930d11c993e.png!w80" />
-  </programme>
   <programme start="20261218070000 +0700" stop="20261218103000 +0700" channel="rbtv-2304574">
     <title lang="id">National Hockey League • LIVE</title>
     <title>National Hockey League • LIVE</title>
@@ -567,7 +540,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261218060000 +0700" stop="20261218130147 +0700" channel="rbtv-2304498">
+  <programme start="20261218060000 +0700" stop="20261218130641 +0700" channel="rbtv-2304498">
     <title lang="id">LVBP • LIVE</title>
     <title>LVBP • LIVE</title>
     <desc lang="id">🏆 Kompetisi: LVBP (Bisbol)
@@ -578,7 +551,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Bisbol</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/baseball/team/7ba188b0efa55d46efb0c7f47587c4ef.png!w80" />
   </programme>
-  <programme start="20261218050000 +0700" stop="20261218130147 +0700" channel="rbtv-2304510">
+  <programme start="20261218050000 +0700" stop="20261218130641 +0700" channel="rbtv-2304510">
     <title lang="id">ODI Series New Zealand vs Bangladesh • LIVE</title>
     <title>ODI Series New Zealand vs Bangladesh • LIVE</title>
     <desc lang="id">🏆 Kompetisi: ODI Series New Zealand vs Bangladesh (Kriket)
@@ -589,7 +562,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/2fbdcf65cdd2318ff7b852a55d43c14d.png!w80" />
   </programme>
-  <programme start="20261218020000 +0700" stop="20261218130147 +0700" channel="rbtv-1981282">
+  <programme start="20261218020000 +0700" stop="20261218130641 +0700" channel="rbtv-1981282">
     <title lang="id">World Snooker Tour-Snooker • LIVE</title>
     <title>World Snooker Tour-Snooker • LIVE</title>
     <desc lang="id">🏆 Kompetisi: World Snooker Tour-Snooker (Golf)
@@ -600,7 +573,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261218003500 +0700" stop="20261218130147 +0700" channel="rbtv-2306210">
+  <programme start="20261218003500 +0700" stop="20261218130641 +0700" channel="rbtv-2306210">
     <title lang="id">Ciclismo HG Cross • LIVE</title>
     <title>Ciclismo HG Cross • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Ciclismo HG Cross (Balap Sepeda)
@@ -841,5 +814,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </programme>
+  <programme start="20261218163000 +0700" stop="20261218200000 +0700" channel="rbtv-4455119">
+    <title lang="id">Liga Super Malaysia • Kickoff 16:30 WIB</title>
+    <title>Liga Super Malaysia • Kickoff 16:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Liga Super Malaysia (Sepak Bola)
+⚽ Pertandingan: Johor Darul Ta'zim vs Sabah
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 16:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80" />
   </programme>
 </tv>
