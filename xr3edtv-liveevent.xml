@@ -15,6 +15,16 @@
     <display-name>⏳ 19/12 01:00 [S1] Viktoria Köln vs Waldhof Mannheim</display-name>
     <icon src="https://damitv.st/img/cards/m/fbb9a687cedde223.jpg?v=3nf.t4l" />
   </channel>
+  <channel id="kltra_liveevents_45187253_s1">
+    <display-name lang="id">🔴 [S1] Maksim Lomakin vs Oleg Butorin</display-name>
+    <display-name>🔴 [S1] Maksim Lomakin vs Oleg Butorin</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
+  <channel id="kltra_liveevents_45187255_s1">
+    <display-name lang="id">🔴 [S1] Gennady Karpovkin vs Igor Rokhlin</display-name>
+    <display-name>🔴 [S1] Gennady Karpovkin vs Igor Rokhlin</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </channel>
   <channel id="kltra_liveevents_45184849_s1">
     <display-name lang="id">🔴 [S1] Saphire-Pro (w) vs Malahit-Pro (w)</display-name>
     <display-name>🔴 [S1] Saphire-Pro (w) vs Malahit-Pro (w)</display-name>
@@ -29,16 +39,6 @@
     <display-name lang="id">⏳ 13:30 [S2] New Zealand Breakers vs Tasmania JackJumpers</display-name>
     <display-name>⏳ 13:30 [S2] New Zealand Breakers vs Tasmania JackJumpers</display-name>
     <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </channel>
-  <channel id="od_espn-1525671_s1">
-    <display-name lang="id">⏳ 15:00 [S1] South Africa vs England</display-name>
-    <display-name>⏳ 15:00 [S1] South Africa vs England</display-name>
-    <icon src="https://mena-img-cdn-lb.aws.playco.com/criclife/17122026SAVSENG1STTESTY2026M/17122026SAVSENG1STTESTY2026M-hero-v2-en.jpg" />
-  </channel>
-  <channel id="od_espn-1525671_s2">
-    <display-name lang="id">⏳ 15:00 [S2] South Africa vs England</display-name>
-    <display-name>⏳ 15:00 [S2] South Africa vs England</display-name>
-    <icon src="https://mena-img-cdn-lb.aws.playco.com/criclife/17122026SAVSENG1STTESTY2026M/17122026SAVSENG1STTESTY2026M-hero-v2-en.jpg" />
   </channel>
   <channel id="od_espn-1545502_s1">
     <display-name lang="id">⏳ 15:15 [S1] Melbourne Stars vs Adelaide Strikers</display-name>
@@ -178,7 +178,17 @@
     <display-name>⏳ 19/12 00:30 [S1] Energie Cottbus vs Holstein Kiel</display-name>
     <icon src="https://damitv.st/img/cards/ger.2/401885012.jpg?v=3nf" />
   </channel>
-  <programme start="20261218124839 +0700" stop="20261219144839 +0700" channel="xr3ed-telegram">
+  <channel id="od_espn-401891810_s1">
+    <display-name lang="id">⏳ 19/12 01:00 [S1] Ottawa Senators vs Chicago Blackhawks</display-name>
+    <display-name>⏳ 19/12 01:00 [S1] Ottawa Senators vs Chicago Blackhawks</display-name>
+    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
+  </channel>
+  <channel id="od_espn-401891810_s2">
+    <display-name lang="id">⏳ 19/12 01:00 [S2] Ottawa Senators vs Chicago Blackhawks</display-name>
+    <display-name>⏳ 19/12 01:00 [S2] Ottawa Senators vs Chicago Blackhawks</display-name>
+    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
+  </channel>
+  <programme start="20261218125357 +0700" stop="20261219145357 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -186,7 +196,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218124839 +0700" stop="20261219144839 +0700" channel="xr3ed-coffee">
+  <programme start="20261218125357 +0700" stop="20261219145357 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -204,6 +214,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/fbb9a687cedde223.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261218144500 +0700" stop="20261218181500 +0700" channel="kltra_liveevents_45187253_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Maksim Lomakin vs Oleg Butorin
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 14:45 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
+  </programme>
+  <programme start="20261218144500 +0700" stop="20261218181500 +0700" channel="kltra_liveevents_45187255_s1">
+    <title lang="id">Liga Pro • LIVE</title>
+    <title>Liga Pro • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Pro
+⚔️ Pertandingan: Gennady Karpovkin vs Igor Rokhlin
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 14:45 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Table_Tennis.png" />
   </programme>
   <programme start="20261218135500 +0700" stop="20261218172500 +0700" channel="kltra_liveevents_45184849_s1">
     <title lang="id">Women Pro League • LIVE</title>
@@ -237,28 +269,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | ESPN EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nbl/401875330.jpg?v=3nf" />
-  </programme>
-  <programme start="20261218150000 +0700" stop="20261218183000 +0700" channel="od_espn-1525671_s1">
-    <title lang="id">England tour of South Africa 2026/27 • Kickoff 15:00 WIB</title>
-    <title>England tour of South Africa 2026/27 • Kickoff 15:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: England tour of South Africa 2026/27
-⚔️ Pertandingan: South Africa vs England
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://mena-img-cdn-lb.aws.playco.com/criclife/17122026SAVSENG1STTESTY2026M/17122026SAVSENG1STTESTY2026M-hero-v2-en.jpg" />
-  </programme>
-  <programme start="20261218150000 +0700" stop="20261218183000 +0700" channel="od_espn-1525671_s2">
-    <title lang="id">England tour of South Africa 2026/27 • Kickoff 15:00 WIB</title>
-    <title>England tour of South Africa 2026/27 • Kickoff 15:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: England tour of South Africa 2026/27
-⚔️ Pertandingan: South Africa vs England
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 15:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://mena-img-cdn-lb.aws.playco.com/criclife/17122026SAVSENG1STTESTY2026M/17122026SAVSENG1STTESTY2026M-hero-v2-en.jpg" />
   </programme>
   <programme start="20261218151500 +0700" stop="20261218184500 +0700" channel="od_espn-1545502_s1">
     <title lang="id">Big Bash League • Kickoff 15:15 WIB</title>
@@ -565,5 +575,27 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ger.2/401885012.jpg?v=3nf" />
+  </programme>
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_espn-401891810_s1">
+    <title lang="id">NHL • Kickoff 01:00 WIB</title>
+    <title>NHL • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Ottawa Senators vs Chicago Blackhawks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
+  </programme>
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_espn-401891810_s2">
+    <title lang="id">NHL • Kickoff 01:00 WIB</title>
+    <title>NHL • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: National Hockey League
+⚔️ Pertandingan: Ottawa Senators vs Chicago Blackhawks
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S2] - Server 2 (SD | CHSN EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
   </programme>
 </tv>
