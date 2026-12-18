@@ -50,14 +50,14 @@
     <display-name>🔴 [S1] Partizan Bac vs Jagodina</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
+  <channel id="kltra_liveevents_45184726_s1">
+    <display-name lang="id">🔴 [S1] Anorthosis Famagusta vs Pafiakos Paphos</display-name>
+    <display-name>🔴 [S1] Anorthosis Famagusta vs Pafiakos Paphos</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </channel>
   <channel id="kltra_liveevents_45184729_s1">
     <display-name lang="id">🔴 [S1] Apoel Nicosia vs Foinikas Pylas</display-name>
     <display-name>🔴 [S1] Apoel Nicosia vs Foinikas Pylas</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="kltra_liveevents_45184730_s1">
-    <display-name lang="id">🔴 [S1] A.E. Karava vs Nea Salamis Famagusta</display-name>
-    <display-name>🔴 [S1] A.E. Karava vs Nea Salamis Famagusta</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="kltra_liveevents_45192435_s1">
@@ -65,19 +65,9 @@
     <display-name>🔴 [S1] Andalos Okaibe vs Hboub</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
-  <channel id="kltra_liveevents_45184726_s1">
-    <display-name lang="id">🔴 [S1] Anorthosis Famagusta vs Pafiakos Paphos</display-name>
-    <display-name>🔴 [S1] Anorthosis Famagusta vs Pafiakos Paphos</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
   <channel id="kltra_liveevents_44706971_s1">
     <display-name lang="id">🔴 [S1] Kladno B vs Lvy Praha-2</display-name>
     <display-name>🔴 [S1] Kladno B vs Lvy Praha-2</display-name>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="kltra_liveevents_45215896_s1">
-    <display-name lang="id">🔴 [S1] CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19</display-name>
-    <display-name>🔴 [S1] CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="kltra_94cc6f2d-6c68-4ecc-bd9d-6230361_s1">
@@ -134,16 +124,6 @@
     <display-name lang="id">🔴 [S1] Cs Mosavo Turda W U19 vs Acs Volleyball Forever W U19</display-name>
     <display-name>🔴 [S1] Cs Mosavo Turda W U19 vs Acs Volleyball Forever W U19</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </channel>
-  <channel id="od_espn-401891810_s1">
-    <display-name lang="id">⏳ 01:00 [S1] Ottawa Senators vs Chicago Blackhawks</display-name>
-    <display-name>⏳ 01:00 [S1] Ottawa Senators vs Chicago Blackhawks</display-name>
-    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
-  </channel>
-  <channel id="od_espn-401891810_s2">
-    <display-name lang="id">⏳ 01:00 [S2] Ottawa Senators vs Chicago Blackhawks</display-name>
-    <display-name>⏳ 01:00 [S2] Ottawa Senators vs Chicago Blackhawks</display-name>
-    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
   </channel>
   <channel id="kltra_65545cc3-7323-4484-ab0d-6076119_s1">
     <display-name lang="id">⏳ 01:30 [S1] FC Stade Nyonnais vs Yverdon Sport FC</display-name>
@@ -305,7 +285,12 @@
     <display-name>⏳ 02:30 [S1] Hellas Verona vs Cremonese</display-name>
     <icon src="https://damitv.st/img/cards/ita.2/401899484.jpg?v=3nf" />
   </channel>
-  <programme start="20261218231838 +0700" stop="20261220011838 +0700" channel="xr3ed-telegram">
+  <channel id="od_mm-own-2e8e1a7b89_s1">
+    <display-name lang="id">⏳ 02:30 [S1] Queen's Park vs Raith Rovers</display-name>
+    <display-name>⏳ 02:30 [S1] Queen's Park vs Raith Rovers</display-name>
+    <icon src="https://damitv.st/img/cards/m/ecec52e3df190d66.jpg?v=3nf.t4l" />
+  </channel>
+  <programme start="20261218232342 +0700" stop="20261220012342 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -313,7 +298,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218231838 +0700" stop="20261220011838 +0700" channel="xr3ed-coffee">
+  <programme start="20261218232342 +0700" stop="20261220012342 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -409,22 +394,22 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_liveevents_45184729_s1">
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_liveevents_45184726_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
-⚔️ Pertandingan: Apoel Nicosia vs Foinikas Pylas
+⚔️ Pertandingan: Anorthosis Famagusta vs Pafiakos Paphos
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_liveevents_45184730_s1">
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_liveevents_45184729_s1">
     <title lang="id">Champ • LIVE</title>
     <title>Champ • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Championship
-⚔️ Pertandingan: A.E. Karava vs Nea Salamis Famagusta
+⚔️ Pertandingan: Apoel Nicosia vs Foinikas Pylas
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 01:00 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
@@ -442,17 +427,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_liveevents_45184726_s1">
-    <title lang="id">Champ • LIVE</title>
-    <title>Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Championship
-⚔️ Pertandingan: Anorthosis Famagusta vs Pafiakos Paphos
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
   <programme start="20261219005800 +0700" stop="20261219042800 +0700" channel="kltra_liveevents_44706971_s1">
     <title lang="id">1 Liga • LIVE</title>
     <title>1 Liga • LIVE</title>
@@ -460,17 +434,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Kladno B vs Lvy Praha-2
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 00:58 WIB
-📡 Jalur: [S1] - Kltra - S1</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261219004300 +0700" stop="20261219041300 +0700" channel="kltra_liveevents_45215896_s1">
-    <title lang="id">Women U19 Champ • LIVE</title>
-    <title>Women U19 Champ • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Women U19 Championship
-⚔️ Pertandingan: CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 00:43 WIB
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
@@ -595,28 +558,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
-  </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_espn-401891810_s1">
-    <title lang="id">NHL • Kickoff 01:00 WIB</title>
-    <title>NHL • Kickoff 01:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Hockey League
-⚔️ Pertandingan: Ottawa Senators vs Chicago Blackhawks
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_espn-401891810_s2">
-    <title lang="id">NHL • Kickoff 01:00 WIB</title>
-    <title>NHL • Kickoff 01:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: National Hockey League
-⚔️ Pertandingan: Ottawa Senators vs Chicago Blackhawks
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | CHSN EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/nhl/401891810.jpg?v=spl2nf" />
   </programme>
   <programme start="20261219013000 +0700" stop="20261219050000 +0700" channel="kltra_65545cc3-7323-4484-ab0d-6076119_s1">
     <title lang="id">Swiss Second Division • Kickoff 01:30 WIB</title>
@@ -969,5 +910,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ita.2/401899484.jpg?v=3nf" />
+  </programme>
+  <programme start="20261219023000 +0700" stop="20261219060000 +0700" channel="od_mm-own-2e8e1a7b89_s1">
+    <title lang="id">Scottish Champ • Kickoff 02:30 WIB</title>
+    <title>Scottish Champ • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Scottish Championship
+⚔️ Pertandingan: Queen's Park vs Raith Rovers
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/m/ecec52e3df190d66.jpg?v=3nf.t4l" />
   </programme>
 </tv>
