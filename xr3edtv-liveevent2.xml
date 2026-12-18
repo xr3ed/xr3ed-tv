@@ -81,8 +81,8 @@
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/v2/team/c459f8529ad1ee162fb4df2dc87c974e.png!w80" />
   </channel>
   <channel id="rbtv-2307441">
-    <display-name lang="id">🔴 ONE Friday Fights 183</display-name>
-    <display-name>🔴 ONE Friday Fights 183</display-name>
+    <display-name lang="id">🔴 [S1] ONE Friday Fights 183</display-name>
+    <display-name>🔴 [S1] ONE Friday Fights 183</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </channel>
   <channel id="rbtv-2307425">
@@ -139,11 +139,6 @@
     <display-name lang="id">🔴 FIS Alpine Ski World Cup-Alpine skiing</display-name>
     <display-name>🔴 FIS Alpine Ski World Cup-Alpine skiing</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </channel>
-  <channel id="rbtv-2307443">
-    <display-name lang="id">🔴 Chit Muang Non Tournament 2026 Ep.46</display-name>
-    <display-name>🔴 Chit Muang Non Tournament 2026 Ep.46</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </channel>
   <channel id="rbtv-2304521">
     <display-name lang="id">🔴 South Africa A vs England Lions</display-name>
@@ -265,7 +260,12 @@
     <display-name>⏳ 23:30 America's Day At the Races</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <programme start="20261218194941 +0700" stop="20261219214941 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-1981294">
+    <display-name lang="id">⏳ 23:30 Kingston, Ontario : Day 4 vs Draw 13</display-name>
+    <display-name>⏳ 23:30 Kingston, Ontario : Day 4 vs Draw 13</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </channel>
+  <programme start="20261218195329 +0700" stop="20261219215329 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -273,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218194941 +0700" stop="20261219214941 +0700" channel="xr3ed-coffee">
+  <programme start="20261218195329 +0700" stop="20261219215329 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -442,7 +442,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚽ Pertandingan: ONE Friday Fights 183
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 20:30 WIB
-📡 Jalur: Server 1</desc>
+📡 Jalur: 2 Server (Auto-Failover)</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
@@ -534,7 +534,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261218180000 +0700" stop="20261219011941 +0700" channel="rbtv-2307424">
+  <programme start="20261218180000 +0700" stop="20261219012329 +0700" channel="rbtv-2307424">
     <title lang="id">Vietnam Pro-Am Basketball Championship 2026 Group Stage • LIVE</title>
     <title>Vietnam Pro-Am Basketball Championship 2026 Group Stage • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Vietnam Pro-Am Basketball Championship 2026 Group Stage (Basket)
@@ -545,7 +545,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Basket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/basketball.png" />
   </programme>
-  <programme start="20261218180000 +0700" stop="20261219011941 +0700" channel="rbtv-2307654">
+  <programme start="20261218180000 +0700" stop="20261219012329 +0700" channel="rbtv-2307654">
     <title lang="id">Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <title>Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara (Voli)
@@ -556,7 +556,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/volleyball.png" />
   </programme>
-  <programme start="20261218161500 +0700" stop="20261219011941 +0700" channel="rbtv-1981297">
+  <programme start="20261218161500 +0700" stop="20261219012329 +0700" channel="rbtv-1981297">
     <title lang="id">FIS Alpine Ski World Cup-Alpine skiing • LIVE</title>
     <title>FIS Alpine Ski World Cup-Alpine skiing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: FIS Alpine Ski World Cup-Alpine skiing (Golf)
@@ -567,18 +567,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261218155000 +0700" stop="20261219011941 +0700" channel="rbtv-2307443">
-    <title lang="id">Chit Muang Non Tournament 2026 Ep.46 • LIVE</title>
-    <title>Chit Muang Non Tournament 2026 Ep.46 • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Chit Muang Non Tournament 2026 Ep.46 (Fighting)
-⚽ Pertandingan: Chit Muang Non Tournament 2026 Ep.46
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:50 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Fighting</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
-  </programme>
-  <programme start="20261218150000 +0700" stop="20261219011941 +0700" channel="rbtv-2304521">
+  <programme start="20261218150000 +0700" stop="20261219012329 +0700" channel="rbtv-2304521">
     <title lang="id">First Class Series South Africa A vs England Lions • LIVE</title>
     <title>First Class Series South Africa A vs England Lions • LIVE</title>
     <desc lang="id">🏆 Kompetisi: First Class Series South Africa A vs England Lions (Kriket)
@@ -836,6 +825,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <title>Horse Racing • Kickoff 23:30 WIB</title>
     <desc lang="id">🏆 Kompetisi: Horse Racing (Golf)
 ⚽ Pertandingan: America's Day At the Races
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 23:30 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Golf</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
+  </programme>
+  <programme start="20261218233000 +0700" stop="20261219030000 +0700" channel="rbtv-1981294">
+    <title lang="id">Grand Slam of Curling • Kickoff 23:30 WIB</title>
+    <title>Grand Slam of Curling • Kickoff 23:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Grand Slam of Curling (Golf)
+⚽ Pertandingan: Kingston, Ontario : Day 4 vs Draw 13
 ⚡ Status: AKAN DATANG (UPCOMING)
 ⏰ Kickoff: 23:30 WIB
 📡 Jalur: Server 1</desc>
