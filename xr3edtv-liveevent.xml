@@ -120,11 +120,6 @@
     <display-name>⏳ 01:00 [S1] CFR Cluj vs Corvinul Hunedoara</display-name>
     <icon src="https://damitv.st/img/cards/m/01d12db627b3d73c.jpg?v=3nf.t4l" />
   </channel>
-  <channel id="od_tsdb-2550665_s1">
-    <display-name lang="id">⏳ 01:00 [S1] Nevers vs Provence</display-name>
-    <display-name>⏳ 01:00 [S1] Nevers vs Provence</display-name>
-    <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="od_tsdb-2622917_s1">
     <display-name lang="id">⏳ 01:00 [S1] BM Granollers vs BM Torrelavega</display-name>
     <display-name>⏳ 01:00 [S1] BM Granollers vs BM Torrelavega</display-name>
@@ -149,21 +144,6 @@
     <display-name lang="id">⏳ 01:30 [S1] Stade Nyonnais vs Yverdon Sport</display-name>
     <display-name>⏳ 01:30 [S1] Stade Nyonnais vs Yverdon Sport</display-name>
     <icon src="https://damitv.st/img/cards/m/0dc05ae0e52b6ffe.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2550661_s1">
-    <display-name lang="id">⏳ 01:30 [S1] Aurillac vs Narbonne</display-name>
-    <display-name>⏳ 01:30 [S1] Aurillac vs Narbonne</display-name>
-    <icon src="https://damitv.st/img/cards/m/ca908f6cac3ef7f2.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2550664_s1">
-    <display-name lang="id">⏳ 01:30 [S1] US Montauban vs Nissa Rugby</display-name>
-    <display-name>⏳ 01:30 [S1] US Montauban vs Nissa Rugby</display-name>
-    <icon src="https://damitv.st/img/cards/m/276d4263f01756ba.jpg?v=3nf.t4l" />
-  </channel>
-  <channel id="od_tsdb-2550664_s2">
-    <display-name lang="id">⏳ 01:30 [S2] US Montauban vs Nissa Rugby</display-name>
-    <display-name>⏳ 01:30 [S2] US Montauban vs Nissa Rugby</display-name>
-    <icon src="https://damitv.st/img/cards/m/276d4263f01756ba.jpg?v=3nf.t4l" />
   </channel>
   <channel id="od_mm-el-E2026-180_s1">
     <display-name lang="id">⏳ 01:30 [S1] Olympiacos Piraeus vs Partizan Mozzart Bet Belgrade</display-name>
@@ -265,7 +245,27 @@
     <display-name>⏳ 02:30 [S2] Team Altamura vs Salernitana</display-name>
     <icon src="https://damitv.st/img/cards/m/500809aa3bfbcc62.jpg?v=3nf.t4l" />
   </channel>
-  <programme start="20261218223842 +0700" stop="20261220003842 +0700" channel="xr3ed-telegram">
+  <channel id="od_mm-el-E2026-177_s1">
+    <display-name lang="id">⏳ 02:30 [S1] Kosner Baskonia Vitoria-Gasteiz vs Paris Basketball</display-name>
+    <display-name>⏳ 02:30 [S1] Kosner Baskonia Vitoria-Gasteiz vs Paris Basketball</display-name>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-177.jpg" />
+  </channel>
+  <channel id="od_mm-el-E2026-175_s1">
+    <display-name lang="id">⏳ 02:30 [S1] Crvena Zvezda Meridianbet Belgrade vs Besiktas Fuzul Istanbul</display-name>
+    <display-name>⏳ 02:30 [S1] Crvena Zvezda Meridianbet Belgrade vs Besiktas Fuzul Istanbul</display-name>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-175.jpg" />
+  </channel>
+  <channel id="od_mm-own-19c64dbcc2_s1">
+    <display-name lang="id">⏳ 02:30 [S1] Bayern Munich vs Werder Bremen</display-name>
+    <display-name>⏳ 02:30 [S1] Bayern Munich vs Werder Bremen</display-name>
+    <icon src="https://damitv.st/img/cards/ger.1/401884700.jpg?v=3nf" />
+  </channel>
+  <channel id="od_mm-own-19c64dbcc2_s2">
+    <display-name lang="id">⏳ 02:30 [S2] Bayern Munich vs Werder Bremen</display-name>
+    <display-name>⏳ 02:30 [S2] Bayern Munich vs Werder Bremen</display-name>
+    <icon src="https://damitv.st/img/cards/ger.1/401884700.jpg?v=3nf" />
+  </channel>
+  <programme start="20261218224336 +0700" stop="20261220004336 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -273,7 +273,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218223842 +0700" stop="20261220003842 +0700" channel="xr3ed-coffee">
+  <programme start="20261218224336 +0700" stop="20261220004336 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -523,17 +523,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/01d12db627b3d73c.jpg?v=3nf.t4l" />
   </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_tsdb-2550665_s1">
-    <title lang="id">French Pro D2 • Kickoff 01:00 WIB</title>
-    <title>French Pro D2 • Kickoff 01:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: French Pro D2
-⚔️ Pertandingan: Nevers vs Provence
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/33dcfcf6b7b62b4a.jpg?v=3nf.t4l" />
-  </programme>
   <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_tsdb-2622917_s1">
     <title lang="id">Spanish Liga ASOBAL • Kickoff 01:00 WIB</title>
     <title>Spanish Liga ASOBAL • Kickoff 01:00 WIB</title>
@@ -588,39 +577,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/0dc05ae0e52b6ffe.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261219013000 +0700" stop="20261219050000 +0700" channel="od_tsdb-2550661_s1">
-    <title lang="id">French Pro D2 • Kickoff 01:30 WIB</title>
-    <title>French Pro D2 • Kickoff 01:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: French Pro D2
-⚔️ Pertandingan: Aurillac vs Narbonne
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/ca908f6cac3ef7f2.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261219013000 +0700" stop="20261219050000 +0700" channel="od_tsdb-2550664_s1">
-    <title lang="id">French Pro D2 • Kickoff 01:30 WIB</title>
-    <title>French Pro D2 • Kickoff 01:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: French Pro D2
-⚔️ Pertandingan: US Montauban vs Nissa Rugby
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:30 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/276d4263f01756ba.jpg?v=3nf.t4l" />
-  </programme>
-  <programme start="20261219013000 +0700" stop="20261219050000 +0700" channel="od_tsdb-2550664_s2">
-    <title lang="id">French Pro D2 • Kickoff 01:30 WIB</title>
-    <title>French Pro D2 • Kickoff 01:30 WIB</title>
-    <desc lang="id">🏆 Kompetisi: French Pro D2
-⚔️ Pertandingan: US Montauban vs Nissa Rugby
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:30 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/276d4263f01756ba.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261219013000 +0700" stop="20261219050000 +0700" channel="od_mm-el-E2026-180_s1">
     <title lang="id">EuroLeague • Kickoff 01:30 WIB</title>
@@ -841,5 +797,49 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/m/500809aa3bfbcc62.jpg?v=3nf.t4l" />
+  </programme>
+  <programme start="20261219023000 +0700" stop="20261219060000 +0700" channel="od_mm-el-E2026-177_s1">
+    <title lang="id">EuroLeague • Kickoff 02:30 WIB</title>
+    <title>EuroLeague • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: EuroLeague
+⚔️ Pertandingan: Kosner Baskonia Vitoria-Gasteiz vs Paris Basketball
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-177.jpg" />
+  </programme>
+  <programme start="20261219023000 +0700" stop="20261219060000 +0700" channel="od_mm-el-E2026-175_s1">
+    <title lang="id">EuroLeague • Kickoff 02:30 WIB</title>
+    <title>EuroLeague • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: EuroLeague
+⚔️ Pertandingan: Crvena Zvezda Meridianbet Belgrade vs Besiktas Fuzul Istanbul
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/chlogos/el4-E2026-175.jpg" />
+  </programme>
+  <programme start="20261219023000 +0700" stop="20261219060000 +0700" channel="od_mm-own-19c64dbcc2_s1">
+    <title lang="id">Bundesliga • Kickoff 02:30 WIB</title>
+    <title>Bundesliga • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Bundesliga
+⚔️ Pertandingan: Bayern Munich vs Werder Bremen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ger.1/401884700.jpg?v=3nf" />
+  </programme>
+  <programme start="20261219023000 +0700" stop="20261219060000 +0700" channel="od_mm-own-19c64dbcc2_s2">
+    <title lang="id">Bundesliga • Kickoff 02:30 WIB</title>
+    <title>Bundesliga • Kickoff 02:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Bundesliga
+⚔️ Pertandingan: Bayern Munich vs Werder Bremen
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 02:30 WIB
+📡 Jalur: [S2] - Server 2 (SD | Fandango EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ger.1/401884700.jpg?v=3nf" />
   </programme>
 </tv>
