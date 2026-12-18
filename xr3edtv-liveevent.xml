@@ -10,11 +10,6 @@
     <display-name>☕ Traktir Kopi: lynk.id/xr3ed</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
   </channel>
-  <channel id="od_tsdb-2525496_s1">
-    <display-name lang="id">⏳ 01:00 [S1] Viktoria Köln vs Waldhof Mannheim</display-name>
-    <display-name>⏳ 01:00 [S1] Viktoria Köln vs Waldhof Mannheim</display-name>
-    <icon src="https://damitv.st/img/cards/m/fbb9a687cedde223.jpg?v=3nf.t4l" />
-  </channel>
   <channel id="kltra_e3a794d2-1cd0-489a-9ee4-b255ba1100ba_s1">
     <display-name lang="id">🔴 [S1] Frosinone vs Lazio</display-name>
     <display-name>🔴 [S1] Frosinone vs Lazio</display-name>
@@ -34,6 +29,11 @@
     <display-name lang="id">🔴 [S1] Energie Cottbus vs Holstein Kiel</display-name>
     <display-name>🔴 [S1] Energie Cottbus vs Holstein Kiel</display-name>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/da6yLgymTTiPpW01tJL25g_96x96.png" />
+  </channel>
+  <channel id="kltra_liveevents_45215896_s1">
+    <display-name lang="id">🔴 [S1] CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19</display-name>
+    <display-name>🔴 [S1] CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </channel>
   <channel id="kltra_94cc6f2d-6c68-4ecc-bd9d-6230361_s1">
     <display-name lang="id">🔴 [S1] Anadolu Efes SK vs Olimpia Milano</display-name>
@@ -85,10 +85,20 @@
     <display-name>🔴 [S1] KK Borac Cacak vs KK Cibona</display-name>
     <icon src="https://s.312977.com/data/fe99df87e962fd9945b1fd25c7651eb.png" />
   </channel>
+  <channel id="kltra_liveevents_44706967_s1">
+    <display-name lang="id">🔴 [S1] Rudolfov (w) vs Tatran Stresovice (w)</display-name>
+    <display-name>🔴 [S1] Rudolfov (w) vs Tatran Stresovice (w)</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </channel>
   <channel id="kltra_liveevents_45213065_s1">
     <display-name lang="id">🔴 [S1] Cs Mosavo Turda W U19 vs Acs Volleyball Forever W U19</display-name>
     <display-name>🔴 [S1] Cs Mosavo Turda W U19 vs Acs Volleyball Forever W U19</display-name>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </channel>
+  <channel id="kltra_06b95626-bad0-435a-81ec-6066333_s1">
+    <display-name lang="id">⏳ 01:00 [S1] FC Viktoria Cologne vs SV Waldhof Mannheim 07</display-name>
+    <display-name>⏳ 01:00 [S1] FC Viktoria Cologne vs SV Waldhof Mannheim 07</display-name>
+    <icon src="https://s.312977.com/data/dd310dc1e76a5aefe23c5850f74e7473.png" />
   </channel>
   <channel id="od_espn-401891810_s1">
     <display-name lang="id">⏳ 01:00 [S1] Ottawa Senators vs Chicago Blackhawks</display-name>
@@ -250,7 +260,7 @@
     <display-name>⏳ 02:30 [S2] Bayern Munich vs Werder Bremen</display-name>
     <icon src="https://damitv.st/img/cards/ger.1/401884700.jpg?v=3nf" />
   </channel>
-  <programme start="20261218224956 +0700" stop="20261220004956 +0700" channel="xr3ed-telegram">
+  <programme start="20261218225403 +0700" stop="20261220005403 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -258,24 +268,13 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261218224956 +0700" stop="20261220004956 +0700" channel="xr3ed-coffee">
+  <programme start="20261218225403 +0700" stop="20261220005403 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
 Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/coffee.png" />
-  </programme>
-  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_tsdb-2525496_s1">
-    <title lang="id">Germany Liga 3 • Kickoff 01:00 WIB</title>
-    <title>Germany Liga 3 • Kickoff 01:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Germany Liga 3
-⚔️ Pertandingan: Viktoria Köln vs Waldhof Mannheim
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 01:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/cards/m/fbb9a687cedde223.jpg?v=3nf.t4l" />
   </programme>
   <programme start="20261219003000 +0700" stop="20261219040000 +0700" channel="kltra_e3a794d2-1cd0-489a-9ee4-b255ba1100ba_s1">
     <title lang="id">Serie A • LIVE</title>
@@ -320,6 +319,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/da6yLgymTTiPpW01tJL25g_96x96.png" />
+  </programme>
+  <programme start="20261219004300 +0700" stop="20261219041300 +0700" channel="kltra_liveevents_45215896_s1">
+    <title lang="id">Women U19 Champ • LIVE</title>
+    <title>Women U19 Champ • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Women U19 Championship
+⚔️ Pertandingan: CSM Bucuresti U19 (w) vs Liceul Mircea Eliade W U19
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 00:43 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261219003000 +0700" stop="20261219040000 +0700" channel="kltra_94cc6f2d-6c68-4ecc-bd9d-6230361_s1">
     <title lang="id">European Basketball Tourn • LIVE</title>
@@ -431,6 +441,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/fe99df87e962fd9945b1fd25c7651eb.png" />
   </programme>
+  <programme start="20261219000000 +0700" stop="20261219033000 +0700" channel="kltra_liveevents_44706967_s1">
+    <title lang="id">Women 1 Liga • LIVE</title>
+    <title>Women 1 Liga • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Women 1 Liga
+⚔️ Pertandingan: Rudolfov (w) vs Tatran Stresovice (w)
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </programme>
   <programme start="20261218225500 +0700" stop="20261219022500 +0700" channel="kltra_liveevents_45213065_s1">
     <title lang="id">Women U19 Champ • LIVE</title>
     <title>Women U19 Champ • LIVE</title>
@@ -441,6 +462,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - S1</desc>
     <category lang="id">Sports</category>
     <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </programme>
+  <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="kltra_06b95626-bad0-435a-81ec-6066333_s1">
+    <title lang="id">Germany 3. Liga • Kickoff 01:00 WIB</title>
+    <title>Germany 3. Liga • Kickoff 01:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Germany 3. Liga
+⚔️ Pertandingan: FC Viktoria Cologne vs SV Waldhof Mannheim 07
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 01:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://s.312977.com/data/dd310dc1e76a5aefe23c5850f74e7473.png" />
   </programme>
   <programme start="20261219010000 +0700" stop="20261219043000 +0700" channel="od_espn-401891810_s1">
     <title lang="id">NHL • Kickoff 01:00 WIB</title>
