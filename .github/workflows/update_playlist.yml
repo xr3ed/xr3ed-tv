@@ -131,7 +131,8 @@ jobs:
           python scripts/sync_dtv.py
 
       - name: Sync BoneTV Playlist (xr3ed-btv.m3u)
-        if: github.event_name != 'repository_dispatch'
+        # Dinonaktifkan sementara agar bot scraper xr3ed-btv.m3u tidak memicu 403 ke worker BTV
+        if: false
         continue-on-error: true
         env:
           BTV_WORKER_URLS: ${{ secrets.BTV_WORKER_URLS }}
