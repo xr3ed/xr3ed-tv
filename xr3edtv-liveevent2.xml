@@ -85,16 +85,6 @@
     <display-name>🔴 Taichung Sakura Women vs New Taipei W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/0559cb372d75e23616ffdac20aedef84.png!w80" />
   </channel>
-  <channel id="rbtv-4445440">
-    <display-name lang="id">🔴 Melbourne City vs Melbourne Victory</display-name>
-    <display-name>🔴 Melbourne City vs Melbourne Victory</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/c24f327d053d80fe6584b4c42d5cca13.png!w80" />
-  </channel>
-  <channel id="rbtv-4455120">
-    <display-name lang="id">🔴 Penang FA vs Negeri Sembilan</display-name>
-    <display-name>🔴 Penang FA vs Negeri Sembilan</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/66b3836d1ca52c4aa07cecac8ae89f35.png!w80" />
-  </channel>
   <channel id="rbtv-2308495">
     <display-name lang="id">🔴 Road to Sharjah GP of Sharjah: Sprint Races</display-name>
     <display-name>🔴 Road to Sharjah GP of Sharjah: Sprint Races</display-name>
@@ -125,15 +115,15 @@
     <display-name>🔴 W Super-G: St. Moritz</display-name>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </channel>
-  <channel id="rbtv-2305800">
-    <display-name lang="id">🔴 Fragolad Kagoshima vs Toray Arrows</display-name>
-    <display-name>🔴 Fragolad Kagoshima vs Toray Arrows</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80" />
-  </channel>
   <channel id="rbtv-2305272">
     <display-name lang="id">🔴 Ryukyu vs Kobe Stokes</display-name>
     <display-name>🔴 Ryukyu vs Kobe Stokes</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/2f50bb1376a9bac9e8f23f0d0a0cfc6b.png!w80" />
+  </channel>
+  <channel id="rbtv-2305800">
+    <display-name lang="id">🔴 Fragolad Kagoshima vs Toray Arrows</display-name>
+    <display-name>🔴 Fragolad Kagoshima vs Toray Arrows</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80" />
   </channel>
   <channel id="rbtv-2305268">
     <display-name lang="id">🔴 South East Melbourne vs Sydney</display-name>
@@ -215,11 +205,6 @@
     <display-name>⏳ 18:00 Mielec W vs Wroclaw W</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/c7aa5462b31ed8caa7c86afd973a4d03.png!w80" />
   </channel>
-  <channel id="rbtv-1981318">
-    <display-name lang="id">⏳ 18:00 M Downhill: Val Gardena</display-name>
-    <display-name>⏳ 18:00 M Downhill: Val Gardena</display-name>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </channel>
   <channel id="rbtv-4412010">
     <display-name lang="id">⏳ 18:30 Rudes vs Gorica</display-name>
     <display-name>⏳ 18:30 Rudes vs Gorica</display-name>
@@ -285,7 +270,12 @@
     <display-name>⏳ 19:00 Sisaket United vs Sukhothai</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/49fd8e61435ffb68f10b8e9353f948fc.png!w80" />
   </channel>
-  <programme start="20261219153226 +0700" stop="20261220173226 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-4449392">
+    <display-name lang="id">⏳ 19:00 Karlsruher SC vs Dresden</display-name>
+    <display-name>⏳ 19:00 Karlsruher SC vs Dresden</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1d2fde8b4cbd9adc503dc5351e24513d.png!w80" />
+  </channel>
+  <programme start="20261219153723 +0700" stop="20261220173723 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -293,7 +283,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261219153226 +0700" stop="20261220173226 +0700" channel="xr3ed-coffee">
+  <programme start="20261219153723 +0700" stop="20261220173723 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -466,28 +456,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/0559cb372d75e23616ffdac20aedef84.png!w80" />
   </programme>
-  <programme start="20261219154000 +0700" stop="20261219191000 +0700" channel="rbtv-4445440">
-    <title lang="id">A-League Australia • LIVE</title>
-    <title>A-League Australia • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: A-League Australia (Sepak Bola)
-⚽ Pertandingan: Melbourne City vs Melbourne Victory
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:40 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/c24f327d053d80fe6584b4c42d5cca13.png!w80" />
-  </programme>
-  <programme start="20261219153000 +0700" stop="20261219190000 +0700" channel="rbtv-4455120">
-    <title lang="id">Liga Super Malaysia • LIVE</title>
-    <title>Liga Super Malaysia • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Super Malaysia (Sepak Bola)
-⚽ Pertandingan: Penang FA vs Negeri Sembilan
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 15:30 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/66b3836d1ca52c4aa07cecac8ae89f35.png!w80" />
-  </programme>
   <programme start="20261219173000 +0700" stop="20261219210000 +0700" channel="rbtv-2308495">
     <title lang="id">F1H2O UIM World Championship • LIVE</title>
     <title>F1H2O UIM World Championship • LIVE</title>
@@ -554,17 +522,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Golf</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
   </programme>
-  <programme start="20261219160500 +0700" stop="20261219193500 +0700" channel="rbtv-2305800">
-    <title lang="id">SV.League • LIVE</title>
-    <title>SV.League • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: SV.League (Voli)
-⚽ Pertandingan: Fragolad Kagoshima vs Toray Arrows
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 16:05 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Voli</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80" />
-  </programme>
   <programme start="20261219160500 +0700" stop="20261219193500 +0700" channel="rbtv-2305272">
     <title lang="id">B.League • LIVE</title>
     <title>B.League • LIVE</title>
@@ -575,6 +532,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/2f50bb1376a9bac9e8f23f0d0a0cfc6b.png!w80" />
+  </programme>
+  <programme start="20261219160500 +0700" stop="20261219193500 +0700" channel="rbtv-2305800">
+    <title lang="id">SV.League • LIVE</title>
+    <title>SV.League • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: SV.League (Voli)
+⚽ Pertandingan: Fragolad Kagoshima vs Toray Arrows
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 16:05 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Voli</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80" />
   </programme>
   <programme start="20261219160000 +0700" stop="20261219193000 +0700" channel="rbtv-2305268">
     <title lang="id">NBL Australia • LIVE</title>
@@ -752,17 +720,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Voli</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/volleyball/team/c7aa5462b31ed8caa7c86afd973a4d03.png!w80" />
   </programme>
-  <programme start="20261219180000 +0700" stop="20261219213000 +0700" channel="rbtv-1981318">
-    <title lang="id">Alpine Skiing • Kickoff 18:00 WIB</title>
-    <title>Alpine Skiing • Kickoff 18:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: Alpine Skiing (Golf)
-⚽ Pertandingan: M Downhill: Val Gardena
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 18:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Golf</category>
-    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/golf.png" />
-  </programme>
   <programme start="20261219183000 +0700" stop="20261219220000 +0700" channel="rbtv-4412010">
     <title lang="id">Liga Sepakbola 1 Kroasia • Kickoff 18:30 WIB</title>
     <title>Liga Sepakbola 1 Kroasia • Kickoff 18:30 WIB</title>
@@ -905,5 +862,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/49fd8e61435ffb68f10b8e9353f948fc.png!w80" />
+  </programme>
+  <programme start="20261219190000 +0700" stop="20261219223000 +0700" channel="rbtv-4449392">
+    <title lang="id">Bundesliga 2 Jerman • Kickoff 19:00 WIB</title>
+    <title>Bundesliga 2 Jerman • Kickoff 19:00 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Bundesliga 2 Jerman (Sepak Bola)
+⚽ Pertandingan: Karlsruher SC vs Dresden
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 19:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/1d2fde8b4cbd9adc503dc5351e24513d.png!w80" />
   </programme>
 </tv>
