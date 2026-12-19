@@ -60,11 +60,6 @@
     <display-name>🔴 Wellington Phoenix vs Auckland FC</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/bd2e5251a95a8006067d443d020d64e8.png!w80" />
   </channel>
-  <channel id="rbtv-4483316">
-    <display-name lang="id">🔴 Yokogawa Musashino vs J-Lease FC</display-name>
-    <display-name>🔴 Yokogawa Musashino vs J-Lease FC</display-name>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e2473e30597b13682634eee883fc7799.png!w80" />
-  </channel>
   <channel id="rbtv-4483332">
     <display-name lang="id">🔴 VONDS Ichihara vs Honda FC</display-name>
     <display-name>🔴 VONDS Ichihara vs Honda FC</display-name>
@@ -74,6 +69,11 @@
     <display-name lang="id">🔴 Yokohama SCC vs Maruyasu Okazaki</display-name>
     <display-name>🔴 Yokohama SCC vs Maruyasu Okazaki</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ea53743f7d56c2bdff6b594fa6d0d833.png!w80" />
+  </channel>
+  <channel id="rbtv-4483316">
+    <display-name lang="id">🔴 Yokogawa Musashino vs J-Lease FC</display-name>
+    <display-name>🔴 Yokogawa Musashino vs J-Lease FC</display-name>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e2473e30597b13682634eee883fc7799.png!w80" />
   </channel>
   <channel id="rbtv-2305228">
     <display-name lang="id">🔴 Saga Ballooners vs Kyoto</display-name>
@@ -280,7 +280,12 @@
     <display-name>⏳ 13:05 Gunma vs Sun Rockers Shibuya</display-name>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/cee19ecfd84956bf744d0807e1817889.png!w80" />
   </channel>
-  <programme start="20261219101745 +0700" stop="20261220121745 +0700" channel="xr3ed-telegram">
+  <channel id="rbtv-2308494">
+    <display-name lang="id">⏳ 13:05 Road to Sharjah GP of Sharjah: Qualifying</display-name>
+    <display-name>⏳ 13:05 Road to Sharjah GP of Sharjah: Qualifying</display-name>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/motorsport.png" />
+  </channel>
+  <programme start="20261219102240 +0700" stop="20261220122240 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -288,7 +293,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261219101745 +0700" stop="20261220121745 +0700" channel="xr3ed-coffee">
+  <programme start="20261219102240 +0700" stop="20261220122240 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -406,17 +411,6 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/bd2e5251a95a8006067d443d020d64e8.png!w80" />
   </programme>
-  <programme start="20261219110000 +0700" stop="20261219143000 +0700" channel="rbtv-4483316">
-    <title lang="id">Liga Sepak Bola Jepang • LIVE</title>
-    <title>Liga Sepak Bola Jepang • LIVE</title>
-    <desc lang="id">🏆 Kompetisi: Liga Sepak Bola Jepang (Sepak Bola)
-⚽ Pertandingan: Yokogawa Musashino vs J-Lease FC
-⚡ Status: SEDANG BERLANGSUNG (LIVE)
-⏰ Kickoff: 11:00 WIB
-📡 Jalur: Server 1</desc>
-    <category lang="id">Sepak Bola</category>
-    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e2473e30597b13682634eee883fc7799.png!w80" />
-  </programme>
   <programme start="20261219110000 +0700" stop="20261219143000 +0700" channel="rbtv-4483332">
     <title lang="id">Liga Sepak Bola Jepang • LIVE</title>
     <title>Liga Sepak Bola Jepang • LIVE</title>
@@ -438,6 +432,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Sepak Bola</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/ea53743f7d56c2bdff6b594fa6d0d833.png!w80" />
+  </programme>
+  <programme start="20261219110000 +0700" stop="20261219143000 +0700" channel="rbtv-4483316">
+    <title lang="id">Liga Sepak Bola Jepang • LIVE</title>
+    <title>Liga Sepak Bola Jepang • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Liga Sepak Bola Jepang (Sepak Bola)
+⚽ Pertandingan: Yokogawa Musashino vs J-Lease FC
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 11:00 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Sepak Bola</category>
+    <icon src="https://logos1.tcxru135mdqf.ru/aelogo/football/team/e2473e30597b13682634eee883fc7799.png!w80" />
   </programme>
   <programme start="20261219120500 +0700" stop="20261219153500 +0700" channel="rbtv-2305228">
     <title lang="id">B.League • LIVE</title>
@@ -703,7 +708,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261219080000 +0700" stop="20261219154745 +0700" channel="rbtv-2308510">
+  <programme start="20261219080000 +0700" stop="20261219155240 +0700" channel="rbtv-2308510">
     <title lang="id">Misfits Boxing • LIVE</title>
     <title>Misfits Boxing • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Misfits Boxing (Fighting)
@@ -714,7 +719,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Fighting</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/fighting.png" />
   </programme>
-  <programme start="20261219073000 +0700" stop="20261219154745 +0700" channel="rbtv-2308499">
+  <programme start="20261219073000 +0700" stop="20261219155240 +0700" channel="rbtv-2308499">
     <title lang="id">Test Cricket • LIVE</title>
     <title>Test Cricket • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Test Cricket (Kriket)
@@ -725,7 +730,7 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Kriket</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/cricket.png" />
   </programme>
-  <programme start="20261219073000 +0700" stop="20261219154745 +0700" channel="rbtv-2308520">
+  <programme start="20261219073000 +0700" stop="20261219155240 +0700" channel="rbtv-2308520">
     <title lang="id">Legacy Fighting Alliance 248: Costa vs. Hartshorn • LIVE</title>
     <title>Legacy Fighting Alliance 248: Costa vs. Hartshorn • LIVE</title>
     <desc lang="id">🏆 Kompetisi: Legacy Fighting Alliance 248: Costa vs. Hartshorn (Fighting)
@@ -889,5 +894,16 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: Server 1</desc>
     <category lang="id">Basket</category>
     <icon src="https://logos1.tcxru135mdqf.ru/aelogo/basketball/team/cee19ecfd84956bf744d0807e1817889.png!w80" />
+  </programme>
+  <programme start="20261219130500 +0700" stop="20261219163500 +0700" channel="rbtv-2308494">
+    <title lang="id">F1H2O UIM World Championship • Kickoff 13:05 WIB</title>
+    <title>F1H2O UIM World Championship • Kickoff 13:05 WIB</title>
+    <desc lang="id">🏆 Kompetisi: F1H2O UIM World Championship (Motorsport)
+⚽ Pertandingan: Road to Sharjah GP of Sharjah: Qualifying
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 13:05 WIB
+📡 Jalur: Server 1</desc>
+    <category lang="id">Motorsport</category>
+    <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/sports/motorsport.png" />
   </programme>
 </tv>
