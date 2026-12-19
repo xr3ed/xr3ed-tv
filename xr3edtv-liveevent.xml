@@ -190,16 +190,6 @@
     <display-name>⏳ 08:00 [S2] Minnesota Wild vs Anaheim Ducks</display-name>
     <icon src="https://damitv.st/img/cards/nhl/401892958.jpg?v=spl2nf" />
   </channel>
-  <channel id="od_mm-fight-ppv-33844_s1">
-    <display-name lang="id">⏳ 08:00 [S1] WWE Friday Night Smackdown</display-name>
-    <display-name>⏳ 08:00 [S1] WWE Friday Night Smackdown</display-name>
-    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
-  </channel>
-  <channel id="od_mm-fight-ppv-33844_s2">
-    <display-name lang="id">⏳ 08:00 [S2] WWE Friday Night Smackdown</display-name>
-    <display-name>⏳ 08:00 [S2] WWE Friday Night Smackdown</display-name>
-    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
-  </channel>
   <channel id="od_espn-401918837_s1">
     <display-name lang="id">⏳ 08:30 [S1] Vanderbilt Commodores vs Belmont Bruins</display-name>
     <display-name>⏳ 08:30 [S1] Vanderbilt Commodores vs Belmont Bruins</display-name>
@@ -359,6 +349,16 @@
     <display-name>⏳ 21:30 [S2] Bayer Leverkusen vs Eintracht Frankfurt</display-name>
     <icon src="https://damitv.st/img/cards/ger.1/401884698.jpg?v=3nf" />
   </channel>
+  <channel id="od_mm-own-c551a9d298_s1">
+    <display-name lang="id">⏳ 21:30 [S1] FC Augsburg vs SC Paderborn 07</display-name>
+    <display-name>⏳ 21:30 [S1] FC Augsburg vs SC Paderborn 07</display-name>
+    <icon src="https://damitv.st/img/cards/ger.1/401884696.jpg?v=3nf" />
+  </channel>
+  <channel id="od_mm-own-c551a9d298_s2">
+    <display-name lang="id">⏳ 21:30 [S2] FC Augsburg vs SC Paderborn 07</display-name>
+    <display-name>⏳ 21:30 [S2] FC Augsburg vs SC Paderborn 07</display-name>
+    <icon src="https://damitv.st/img/cards/ger.1/401884696.jpg?v=3nf" />
+  </channel>
   <channel id="od_247-nfl-network_s1">
     <display-name lang="id">[S1] NFL Network</display-name>
     <display-name>[S1] NFL Network</display-name>
@@ -384,7 +384,7 @@
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261219060239 +0700" stop="20261220080239 +0700" channel="xr3ed-telegram">
+  <programme start="20261219060742 +0700" stop="20261220080742 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -392,7 +392,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261219060239 +0700" stop="20261220080239 +0700" channel="xr3ed-coffee">
+  <programme start="20261219060742 +0700" stop="20261220080742 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -418,7 +418,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Miami Heat vs LA Clippers
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/0nQXN6OF7wnLY3hJz8lZJQ_96x96.png" />
   </programme>
@@ -440,7 +440,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Memphis Grizzlies vs Houston Rockets
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/cPBaon0tDBPu6Wqu-JkGzQ_96x96.png" />
   </programme>
@@ -451,7 +451,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Milwaukee Bucks vs Phoenix Suns
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S1] - Server 3 (HD | Away EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Wd6xIEIXpfqg9EZC6PAepQ_96x96.png" />
   </programme>
@@ -462,7 +462,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Milwaukee Bucks vs Phoenix Suns
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/Wd6xIEIXpfqg9EZC6PAepQ_96x96.png" />
   </programme>
@@ -506,7 +506,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: New Orleans Pelicans vs Sacramento Kings
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/JCQO978-AWbg00TQUNPUVg_96x96.png" />
   </programme>
@@ -528,7 +528,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: San Antonio Spurs vs Chicago Bulls
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
+📡 Jalur: [S2] - Kltra - HD AUTO</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/FKwMB_85FlZ_7PTt1f7hjQ_96x96.png" />
   </programme>
@@ -638,7 +638,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: Washington Wizards vs New York Knicks
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Kltra - HD AUTO</desc>
+📡 Jalur: [S2] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://ssl.gstatic.com/onebox/media/sports/logos/NBkMJapxft4V5kvufec4Jg_96x96.png" />
   </programme>
@@ -704,7 +704,7 @@ Link alternatif: lynk.id/xr3ed</desc>
 ⚔️ Pertandingan: New York Rangers vs Nashville Predators
 ⚡ Status: SEDANG BERLANGSUNG (LIVE)
 ⏰ Kickoff: 07:00 WIB
-📡 Jalur: [S2] - Server 1 (Worker HLS)</desc>
+📡 Jalur: [S2] - Server 2 (SD | MSG2 EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892955.jpg?v=spl2nf" />
   </programme>
@@ -795,28 +795,6 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | MINNHL EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/nhl/401892958.jpg?v=spl2nf" />
-  </programme>
-  <programme start="20261219080000 +0700" stop="20261219113000 +0700" channel="od_mm-fight-ppv-33844_s1">
-    <title lang="id">WWE • Kickoff 08:00 WIB</title>
-    <title>WWE • Kickoff 08:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: WWE
-⚔️ Pertandingan: WWE Friday Night Smackdown
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
-  </programme>
-  <programme start="20261219080000 +0700" stop="20261219113000 +0700" channel="od_mm-fight-ppv-33844_s2">
-    <title lang="id">WWE • Kickoff 08:00 WIB</title>
-    <title>WWE • Kickoff 08:00 WIB</title>
-    <desc lang="id">🏆 Kompetisi: WWE
-⚔️ Pertandingan: WWE Friday Night Smackdown
-⚡ Status: AKAN DATANG (UPCOMING)
-⏰ Kickoff: 08:00 WIB
-📡 Jalur: [S2] - Server 2 (SD | USA EN)</desc>
-    <category lang="id">Sports</category>
-    <icon src="https://damitv.st/img/x/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
   </programme>
   <programme start="20261219083000 +0700" stop="20261219120000 +0700" channel="od_espn-401918837_s1">
     <title lang="id">NCAA Women's Basketball • Kickoff 08:30 WIB</title>
@@ -1168,6 +1146,28 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S2] - Server 2 (SD | Bundesliga EN)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/ger.1/401884698.jpg?v=3nf" />
+  </programme>
+  <programme start="20261219213000 +0700" stop="20261220010000 +0700" channel="od_mm-own-c551a9d298_s1">
+    <title lang="id">Bundesliga • Kickoff 21:30 WIB</title>
+    <title>Bundesliga • Kickoff 21:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Bundesliga
+⚔️ Pertandingan: FC Augsburg vs SC Paderborn 07
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:30 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ger.1/401884696.jpg?v=3nf" />
+  </programme>
+  <programme start="20261219213000 +0700" stop="20261220010000 +0700" channel="od_mm-own-c551a9d298_s2">
+    <title lang="id">Bundesliga • Kickoff 21:30 WIB</title>
+    <title>Bundesliga • Kickoff 21:30 WIB</title>
+    <desc lang="id">🏆 Kompetisi: Bundesliga
+⚔️ Pertandingan: FC Augsburg vs SC Paderborn 07
+⚡ Status: AKAN DATANG (UPCOMING)
+⏰ Kickoff: 21:30 WIB
+📡 Jalur: [S2] - Server 2 (SD | Bundesliga EN)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/ger.1/401884696.jpg?v=3nf" />
   </programme>
   <programme start="20261219000000 +0700" stop="20261220000000 +0700" channel="od_247-nfl-network_s1">
     <title lang="id">NFL Network • 24/7 Sports</title>
