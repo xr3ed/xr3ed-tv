@@ -60,6 +60,11 @@
     <display-name>🔴 [S1] V Varen Nagasaki vs Urawa Red Diamonds</display-name>
     <icon src="https://s.312977.com/data/bf2fe307726adb40fd0919ddb6109558.png" />
   </channel>
+  <channel id="kltra_liveevents_45195202_s1">
+    <display-name lang="id">🔴 [S1] Hsinchu Collie Engineers vs Taoyuan Leopards</display-name>
+    <display-name>🔴 [S1] Hsinchu Collie Engineers vs Taoyuan Leopards</display-name>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
+  </channel>
   <channel id="kltra_eef1c215-e6ca-4b7b-afd2-6238549_s1">
     <display-name lang="id">🔴 [S1] Saga Ballooners vs Kyoto Hannaryz</display-name>
     <display-name>🔴 [S1] Saga Ballooners vs Kyoto Hannaryz</display-name>
@@ -319,6 +324,11 @@
     <display-name>[S1] NFL Network</display-name>
     <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
   </channel>
+  <channel id="od_247-247-fox-footy_s1">
+    <display-name lang="id">[S1] Fox Footy</display-name>
+    <display-name>[S1] Fox Footy</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </channel>
   <channel id="od_247-247-fox-cricket_s1">
     <display-name lang="id">[S1] Fox Cricket</display-name>
     <display-name>[S1] Fox Cricket</display-name>
@@ -329,12 +339,17 @@
     <display-name>[S1] NHL Network</display-name>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
   </channel>
+  <channel id="od_247-247-fox-league_s1">
+    <display-name lang="id">[S1] Fox League</display-name>
+    <display-name>[S1] Fox League</display-name>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
+  </channel>
   <channel id="od_247-rally-tv_s1">
     <display-name lang="id">[S1] Rally TV</display-name>
     <display-name>[S1] Rally TV</display-name>
     <icon src="https://damitv.st/img/cards/247/247-rally-tv.jpg?v=6" />
   </channel>
-  <programme start="20261219103350 +0700" stop="20261220123350 +0700" channel="xr3ed-telegram">
+  <programme start="20261219103749 +0700" stop="20261220123749 +0700" channel="xr3ed-telegram">
     <title lang="id">Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <title>Scan QR • Update Playlist &amp; Diskusi (t.me/CloudstreamXR)</title>
     <desc lang="id">Putar channel ini untuk scan QR grup Telegram CloudStreamXR.
@@ -342,7 +357,7 @@ Dapatkan update playlist TV, live sports terbaru, dan info domain aktif.</desc>
     <category lang="id">Info</category>
     <icon src="https://raw.githubusercontent.com/xr3ed/xr3ed-tv/main/assets/telegram.png" />
   </programme>
-  <programme start="20261219103350 +0700" stop="20261220123350 +0700" channel="xr3ed-coffee">
+  <programme start="20261219103749 +0700" stop="20261220123749 +0700" channel="xr3ed-coffee">
     <title lang="id">Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <title>Scan QRIS • Dukung Server xr3ed-tv Tetap Gratis</title>
     <desc lang="id">Putar channel ini untuk scan QRIS donasi via GoPay, OVO, DANA, ShopeePay, BCA, atau mobile banking.
@@ -459,6 +474,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Kltra - SD V [IOS]</desc>
     <category lang="id">Sports</category>
     <icon src="https://s.312977.com/data/bf2fe307726adb40fd0919ddb6109558.png" />
+  </programme>
+  <programme start="20261219123000 +0700" stop="20261219160000 +0700" channel="kltra_liveevents_45195202_s1">
+    <title lang="id">Tvl • LIVE</title>
+    <title>Tvl • LIVE</title>
+    <desc lang="id">🏆 Kompetisi: Tvl
+⚔️ Pertandingan: Hsinchu Collie Engineers vs Taoyuan Leopards
+⚡ Status: SEDANG BERLANGSUNG (LIVE)
+⏰ Kickoff: 12:30 WIB
+📡 Jalur: [S1] - Kltra - S1</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://kltraid.pages.dev/images/sportsicon/Volleyball.png" />
   </programme>
   <programme start="20261219120500 +0700" stop="20261219153500 +0700" channel="kltra_eef1c215-e6ca-4b7b-afd2-6238549_s1">
     <title lang="id">Japan B. League Premier • LIVE</title>
@@ -1031,6 +1057,17 @@ Link alternatif: lynk.id/xr3ed</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-nfl-network.jpg?v=6" />
   </programme>
+  <programme start="20261219000000 +0700" stop="20261220000000 +0700" channel="od_247-247-fox-footy_s1">
+    <title lang="id">Fox Footy • 24/7 Sports</title>
+    <title>Fox Footy • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Australian Football
+⚔️ Pertandingan: Fox Footy
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-footy.jpg?v=6" />
+  </programme>
   <programme start="20261219000000 +0700" stop="20261220000000 +0700" channel="od_247-247-fox-cricket_s1">
     <title lang="id">Fox Cricket • 24/7 Sports</title>
     <title>Fox Cricket • 24/7 Sports</title>
@@ -1052,6 +1089,17 @@ Link alternatif: lynk.id/xr3ed</desc>
 📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
     <category lang="id">Sports</category>
     <icon src="https://damitv.st/img/cards/247/247-nhl-network-29780.jpg?v=6" />
+  </programme>
+  <programme start="20261219000000 +0700" stop="20261220000000 +0700" channel="od_247-247-fox-league_s1">
+    <title lang="id">Fox League • 24/7 Sports</title>
+    <title>Fox League • 24/7 Sports</title>
+    <desc lang="id">🏆 Kompetisi: Rugby League
+⚔️ Pertandingan: Fox League
+⚡ Status: SIARAN 24/7
+⏰ Kickoff: 00:00 WIB
+📡 Jalur: [S1] - Server 1 (Worker HLS)</desc>
+    <category lang="id">Sports</category>
+    <icon src="https://damitv.st/img/cards/247/247-247-fox-league.jpg?v=6" />
   </programme>
   <programme start="20261219000000 +0700" stop="20261220000000 +0700" channel="od_247-rally-tv_s1">
     <title lang="id">Rally TV • 24/7 Sports</title>
